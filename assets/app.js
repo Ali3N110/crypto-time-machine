@@ -110,7 +110,7 @@ function settled() {
 }
 function heads() {
   const c = coin(S.c);
-  $('coin').firstElementChild.textContent = c[1]; $('coin').children[1].textContent = c[2]; $('coin').setAttribute('aria-label', `Coin: ${c[2]}. Change coin`); $('miniCoin').textContent = c[1];
+  $('coin').firstElementChild.textContent = c[1]; $('coin').children[1].textContent = c[2]; $('coin').setAttribute('aria-label', `${c[1]} ${c[2]}, change coin`); $('miniCoin').textContent = c[1]; $('miniCoin').setAttribute('aria-label', `${c[1]}, change coin`);
   $('quick').replaceChildren(...['btc', 'eth', 'sol', 'avax'].filter(i => i !== S.c).slice(0, 3).map(i => h('button', { type: 'button', class: 'btn', onclick: () => pickCoin(i) }, coin(i)[1])));
   $('unit').replaceChildren(...['', 'btc', 'eth', 'avax'].map(u => h('button', { type: 'button', 'aria-pressed': String(S.unit === u), disabled: u === S.c, title: u === S.c ? 'Same coin' : null, onclick: () => set({ unit: u }) }, u ? UNITS[u] : 'USD')));
   $('occ').value = S.occ || (D.occ.fixed.some(f => f.md === md()) ? 'f' + md() : '');
