@@ -1,0 +1,53 @@
+01-03|2009|The first Bitcoin block, the genesis block, is dated 3 January 2009.|https://mempool.space/block/0|block:0
+01-10|2024|The US SEC approves the first spot Bitcoin exchange-traded products.|https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023|January 10, 2024~Jan. 10, 2024|spot bitcoin
+01-12|2009|Satoshi Nakamoto sends the first Bitcoin transaction, to Hal Finney.|https://en.wikipedia.org/wiki/Hal_Finney_(computer_scientist)|January 12, 2009|first Bitcoin transaction
+01-17|2025|The Official Trump memecoin (TRUMP) launches on Solana.|https://en.wikipedia.org/wiki/$Trump|January 17, 2025|Solana
+02-08|2021|Tesla discloses that it bought $1.5 billion of Bitcoin.|https://en.wikipedia.org/wiki/History_of_bitcoin|February 8, 2021~8 February 2021|Tesla
+02-21|2025|Exchange Bybit is hacked for about $1.5 billion of Ether, the largest crypto theft on record at the time.|https://en.wikipedia.org/wiki/Bybit|February 21, 2025, Bybit|hacked
+02-28|2014|Mt. Gox, once the largest Bitcoin exchange, files for bankruptcy protection in Tokyo.|https://en.wikipedia.org/wiki/Mt._Gox|28 February|bankruptcy
+03-06|2024|The Durango upgrade activates on Avalanche Mainnet.|https://raw.githubusercontent.com/ava-labs/avalanchego/master/upgrade/upgrade.go|DurangoTime|2024, time\.March, 6
+03-11|2021|Beeple's NFT collage Everydays sells for $69.3 million at Christie's.|https://en.wikipedia.org/wiki/Everydays:_the_First_5000_Days|11 March 2021|69|69
+03-11|2023|USDC falls below its dollar peg after Circle says part of its reserves are at Silicon Valley Bank.|https://en.wikipedia.org/wiki/USDC_(cryptocurrency)|March 11, 2023|Silicon Valley Bank
+03-13|2024|Ethereum's Dencun upgrade goes live, adding cheaper data space for rollups.|https://ethereum.org/en/ethereum-forks/|Mar(ch)? 13, 2024|Dencun
+03-28|2024|FTX founder Sam Bankman-Fried is sentenced to 25 years in prison.|https://en.wikipedia.org/wiki/Sam_Bankman-Fried|March 28, 2024|25 years
+04-08|2025|The Fortuna upgrade activates on Avalanche Mainnet.|https://raw.githubusercontent.com/ava-labs/avalanchego/master/upgrade/upgrade.go|FortunaTime|2025, time\.April, 8
+04-12|2023|Ethereum's Shapella upgrade opens withdrawals of staked ETH.|https://ethereum.org/en/ethereum-forks/|Apr(il)? 12, 2023|withdrawals
+04-14|2021|Coinbase shares start trading on Nasdaq.|https://en.wikipedia.org/wiki/Coinbase|April 14, 2021|Nasdaq
+04-20|2024|The fourth Bitcoin halving cuts the block reward to 3.125 BTC.|https://mempool.space/block/840000|block:840000
+04-25|2023|The Cortina upgrade activates on Avalanche Mainnet.|https://raw.githubusercontent.com/ava-labs/avalanchego/master/upgrade/upgrade.go|CortinaTime|2023, time\.April, 25
+05-07|2025|Ethereum's Pectra upgrade goes live.|https://ethereum.org/en/ethereum-forks/|May 0?7, 2025|Pectra
+05-09|2022|TerraUSD (UST) loses its dollar peg and the Terra collapse begins.|https://en.wikipedia.org/wiki/Terra_(blockchain)|9 May 2022~May 9, 2022|peg
+05-11|2020|The third Bitcoin halving cuts the block reward to 6.25 BTC.|https://mempool.space/block/630000|block:630000
+05-12|2021|Tesla stops accepting Bitcoin, citing the energy used by mining.|https://en.wikipedia.org/wiki/History_of_bitcoin|May 12, 2021~12 May 2021|Tesla
+05-22|2010|Bitcoin Pizza Day: Laszlo Hanyecz pays 10,000 BTC for two pizzas.|https://mempool.space/block/57043|block:57043
+06-17|2016|An attacker drains about 3.6 million ETH from The DAO.|https://en.wikipedia.org/wiki/The_DAO|June 17, 2016, the DAO|3.6
+06-18|2019|Facebook announces the Libra digital currency.|https://en.wikipedia.org/wiki/Diem_(digital_currency)|June 18, 2019|Libra
+07-09|2016|The second Bitcoin halving cuts the block reward to 12.5 BTC.|https://mempool.space/block/420000|block:420000
+07-13|2022|Celsius files for Chapter 11 bankruptcy.|https://en.wikipedia.org/wiki/Celsius_Network|July 13, 2022|Chapter 11
+07-13|2023|A US judge rules that XRP sold on public exchanges was not an offer of securities.|https://en.wikipedia.org/wiki/Ripple_Labs|July 13, 2023|XRP
+07-18|2025|The GENIUS Act, a US law on payment stablecoins, is signed.|https://en.wikipedia.org/wiki/GENIUS_Act|July 18, 2025|stablecoin
+07-20|2016|Ethereum forks to undo The DAO theft. The original chain continues as Ethereum Classic.|https://en.wikipedia.org/wiki/Ethereum_Classic|20 July 2016|DAO
+07-30|2015|The Ethereum mainnet launches.|https://en.wikipedia.org/wiki/Ethereum|30 July 2015|
+08-01|2017|Bitcoin Cash splits from Bitcoin.|https://en.wikipedia.org/wiki/Bitcoin_Cash|1 August 2017|
+08-05|2021|Ethereum's London upgrade starts burning part of every transaction fee.|https://ethereum.org/en/ethereum-forks/|Aug(ust)? 0?5, 2021|London
+08-10|2021|A hacker takes about $610 million from Poly Network, then returns it.|https://en.wikipedia.org/wiki/Poly_Network_exploit|August 10?, ?2021|61[0-9]
+08-24|2017|Segregated Witness (SegWit) activates on Bitcoin.|https://mempool.space/block/481824|block:481824
+08-24|2021|Apricot Phase 3 activates on Avalanche Mainnet.|https://raw.githubusercontent.com/ava-labs/avalanchego/master/upgrade/upgrade.go|ApricotPhase3Time|2021, time\.August, 24
+09-07|2021|Bitcoin becomes legal tender in El Salvador.|https://en.wikipedia.org/wiki/Bitcoin_Law|7 September 2021|legal tender
+09-15|2022|The Merge: Ethereum switches from proof of work to proof of stake.|https://ethereum.org/en/ethereum-forks/|Sep(tember)? 15, 2022|Paris
+09-21|2020|Avalanche Mainnet launches.|https://en.wikipedia.org/wiki/Avalanche_(blockchain_platform)|2020.09.21|launched in September 2020
+09-22|2026|The Helicon upgrade activates on Avalanche Mainnet.|https://raw.githubusercontent.com/ava-labs/avalanchego/master/upgrade/upgrade.go|HeliconTime|2026, time\.September, 22
+10-01|2013|Ross Ulbricht is arrested in San Francisco and the Silk Road market is shut down.|https://en.wikipedia.org/wiki/Ross_Ulbricht|October 1, 2013|Silk Road
+10-18|2022|The Banff upgrade activates on Avalanche Mainnet.|https://raw.githubusercontent.com/ava-labs/avalanchego/master/upgrade/upgrade.go|BanffTime|2022, time\.October, 18
+10-31|2008|Satoshi Nakamoto publishes the Bitcoin white paper.|https://en.wikipedia.org/wiki/Bitcoin|31 October 2008|
+11-11|2022|FTX files for bankruptcy.|https://en.wikipedia.org/wiki/FTX|November 11, 2022|bankruptcy
+11-14|2021|The Taproot upgrade activates on Bitcoin.|https://mempool.space/block/709632|block:709632
+11-19|2025|The Granite upgrade activates on Avalanche Mainnet.|https://raw.githubusercontent.com/ava-labs/avalanchego/master/upgrade/upgrade.go|GraniteTime|2025, time\.November, 19
+11-21|2023|Binance pleads guilty in the US and Changpeng Zhao steps down as CEO.|https://en.wikipedia.org/wiki/Binance|November 21, 2023|guilty
+11-28|2012|The first Bitcoin halving cuts the block reward from 50 to 25 BTC.|https://mempool.space/block/210000|block:210000
+12-01|2020|Ethereum's proof-of-stake Beacon Chain starts.|https://ethereum.org/en/ethereum-forks/|Dec(ember)? 0?1, 2020|Beacon Chain genesis
+12-02|2021|Apricot Phase 5 activates on Avalanche Mainnet.|https://raw.githubusercontent.com/ava-labs/avalanchego/master/upgrade/upgrade.go|ApricotPhase5Time|2021, time\.December, 2,
+12-05|2024|Bitcoin trades above $100,000 for the first time.|https://en.wikipedia.org/wiki/Bitcoin|December 5, 2024~5 December 2024|100,000
+12-06|2013|Dogecoin launches.|https://en.wikipedia.org/wiki/Dogecoin|December 6, 2013|
+12-12|2022|Sam Bankman-Fried is arrested in the Bahamas.|https://en.wikipedia.org/wiki/Sam_Bankman-Fried|December 12, 2022|Bahamas
+12-16|2024|The Etna upgrade (Avalanche9000) activates on Avalanche Mainnet.|https://raw.githubusercontent.com/ava-labs/avalanchego/master/upgrade/upgrade.go|EtnaTime|2024, time\.December, 16

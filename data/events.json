@@ -1,0 +1,314 @@
+[
+ {
+  "md": "01-03",
+  "y": 2009,
+  "text": "The first Bitcoin block, the genesis block, is dated 3 January 2009.",
+  "url": "https://mempool.space/block/000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f"
+ },
+ {
+  "md": "01-12",
+  "y": 2009,
+  "text": "Satoshi Nakamoto sends the first Bitcoin transaction, to Hal Finney.",
+  "url": "https://en.wikipedia.org/wiki/Hal_Finney_(computer_scientist)"
+ },
+ {
+  "md": "01-17",
+  "y": 2025,
+  "text": "The Official Trump memecoin (TRUMP) launches on Solana.",
+  "url": "https://en.wikipedia.org/wiki/$Trump"
+ },
+ {
+  "md": "02-08",
+  "y": 2021,
+  "text": "Tesla discloses that it bought $1.5 billion of Bitcoin.",
+  "url": "https://en.wikipedia.org/wiki/History_of_bitcoin"
+ },
+ {
+  "md": "02-21",
+  "y": 2025,
+  "text": "Exchange Bybit is hacked for about $1.5 billion of Ether, the largest crypto theft on record at the time.",
+  "url": "https://en.wikipedia.org/wiki/Bybit"
+ },
+ {
+  "md": "02-28",
+  "y": 2014,
+  "text": "Mt. Gox, once the largest Bitcoin exchange, files for bankruptcy protection in Tokyo.",
+  "url": "https://en.wikipedia.org/wiki/Mt._Gox"
+ },
+ {
+  "md": "03-06",
+  "y": 2024,
+  "text": "The Durango upgrade activates on Avalanche Mainnet.",
+  "url": "https://github.com/ava-labs/avalanchego/blob/master/upgrade/upgrade.go"
+ },
+ {
+  "md": "03-11",
+  "y": 2021,
+  "text": "Beeple's NFT collage Everydays sells for $69.3 million at Christie's.",
+  "url": "https://en.wikipedia.org/wiki/Everydays:_the_First_5000_Days"
+ },
+ {
+  "md": "03-11",
+  "y": 2023,
+  "text": "USDC falls below its dollar peg after Circle says part of its reserves are at Silicon Valley Bank.",
+  "url": "https://en.wikipedia.org/wiki/USDC_(cryptocurrency)"
+ },
+ {
+  "md": "03-13",
+  "y": 2024,
+  "text": "Ethereum's Dencun upgrade goes live, adding cheaper data space for rollups.",
+  "url": "https://ethereum.org/en/ethereum-forks/"
+ },
+ {
+  "md": "03-28",
+  "y": 2024,
+  "text": "FTX founder Sam Bankman-Fried is sentenced to 25 years in prison.",
+  "url": "https://en.wikipedia.org/wiki/Sam_Bankman-Fried"
+ },
+ {
+  "md": "04-08",
+  "y": 2025,
+  "text": "The Fortuna upgrade activates on Avalanche Mainnet.",
+  "url": "https://github.com/ava-labs/avalanchego/blob/master/upgrade/upgrade.go"
+ },
+ {
+  "md": "04-12",
+  "y": 2023,
+  "text": "Ethereum's Shapella upgrade opens withdrawals of staked ETH.",
+  "url": "https://ethereum.org/en/ethereum-forks/"
+ },
+ {
+  "md": "04-14",
+  "y": 2021,
+  "text": "Coinbase shares start trading on Nasdaq.",
+  "url": "https://en.wikipedia.org/wiki/Coinbase"
+ },
+ {
+  "md": "04-20",
+  "y": 2024,
+  "text": "The fourth Bitcoin halving cuts the block reward to 3.125 BTC.",
+  "url": "https://mempool.space/block/0000000000000000000320283a032748cef8227873ff4872689bf23f1cda83a5"
+ },
+ {
+  "md": "04-25",
+  "y": 2023,
+  "text": "The Cortina upgrade activates on Avalanche Mainnet.",
+  "url": "https://github.com/ava-labs/avalanchego/blob/master/upgrade/upgrade.go"
+ },
+ {
+  "md": "05-07",
+  "y": 2025,
+  "text": "Ethereum's Pectra upgrade goes live.",
+  "url": "https://ethereum.org/en/ethereum-forks/"
+ },
+ {
+  "md": "05-09",
+  "y": 2022,
+  "text": "TerraUSD (UST) loses its dollar peg and the Terra collapse begins.",
+  "url": "https://en.wikipedia.org/wiki/Terra_(blockchain)"
+ },
+ {
+  "md": "05-11",
+  "y": 2020,
+  "text": "The third Bitcoin halving cuts the block reward to 6.25 BTC.",
+  "url": "https://mempool.space/block/000000000000000000024bead8df69990852c202db0e0097c1a12ea637d7e96d"
+ },
+ {
+  "md": "05-12",
+  "y": 2021,
+  "text": "Tesla stops accepting Bitcoin, citing the energy used by mining.",
+  "url": "https://en.wikipedia.org/wiki/History_of_bitcoin"
+ },
+ {
+  "md": "05-22",
+  "y": 2010,
+  "text": "Bitcoin Pizza Day: Laszlo Hanyecz pays 10,000 BTC for two pizzas.",
+  "url": "https://mempool.space/block/00000000152340ca42227603908689183edc47355204e7aca59383b0aaac1fd8"
+ },
+ {
+  "md": "06-17",
+  "y": 2016,
+  "text": "An attacker drains about 3.6 million ETH from The DAO.",
+  "url": "https://en.wikipedia.org/wiki/The_DAO"
+ },
+ {
+  "md": "06-18",
+  "y": 2019,
+  "text": "Facebook announces the Libra digital currency.",
+  "url": "https://en.wikipedia.org/wiki/Diem_(digital_currency)"
+ },
+ {
+  "md": "07-09",
+  "y": 2016,
+  "text": "The second Bitcoin halving cuts the block reward to 12.5 BTC.",
+  "url": "https://mempool.space/block/000000000000000002cce816c0ab2c5c269cb081896b7dcb34b8422d6b74ffa1"
+ },
+ {
+  "md": "07-13",
+  "y": 2022,
+  "text": "Celsius files for Chapter 11 bankruptcy.",
+  "url": "https://en.wikipedia.org/wiki/Celsius_Network"
+ },
+ {
+  "md": "07-13",
+  "y": 2023,
+  "text": "A US judge rules that XRP sold on public exchanges was not an offer of securities.",
+  "url": "https://en.wikipedia.org/wiki/Ripple_Labs"
+ },
+ {
+  "md": "07-18",
+  "y": 2025,
+  "text": "The GENIUS Act, a US law on payment stablecoins, is signed.",
+  "url": "https://en.wikipedia.org/wiki/GENIUS_Act"
+ },
+ {
+  "md": "07-20",
+  "y": 2016,
+  "text": "Ethereum forks to undo The DAO theft. The original chain continues as Ethereum Classic.",
+  "url": "https://en.wikipedia.org/wiki/Ethereum_Classic"
+ },
+ {
+  "md": "07-30",
+  "y": 2015,
+  "text": "The Ethereum mainnet launches.",
+  "url": "https://en.wikipedia.org/wiki/Ethereum"
+ },
+ {
+  "md": "08-01",
+  "y": 2017,
+  "text": "Bitcoin Cash splits from Bitcoin.",
+  "url": "https://en.wikipedia.org/wiki/Bitcoin_Cash"
+ },
+ {
+  "md": "08-05",
+  "y": 2021,
+  "text": "Ethereum's London upgrade starts burning part of every transaction fee.",
+  "url": "https://ethereum.org/en/ethereum-forks/"
+ },
+ {
+  "md": "08-10",
+  "y": 2021,
+  "text": "A hacker takes about $610 million from Poly Network, then returns it.",
+  "url": "https://en.wikipedia.org/wiki/Poly_Network_exploit"
+ },
+ {
+  "md": "08-24",
+  "y": 2017,
+  "text": "Segregated Witness (SegWit) activates on Bitcoin.",
+  "url": "https://mempool.space/block/0000000000000000001c8018d9cb3b742ef25114f27563e3fc4a1902167f9893"
+ },
+ {
+  "md": "08-24",
+  "y": 2021,
+  "text": "Apricot Phase 3 activates on Avalanche Mainnet.",
+  "url": "https://github.com/ava-labs/avalanchego/blob/master/upgrade/upgrade.go"
+ },
+ {
+  "md": "09-07",
+  "y": 2021,
+  "text": "Bitcoin becomes legal tender in El Salvador.",
+  "url": "https://en.wikipedia.org/wiki/Bitcoin_Law"
+ },
+ {
+  "md": "09-15",
+  "y": 2022,
+  "text": "The Merge: Ethereum switches from proof of work to proof of stake.",
+  "url": "https://ethereum.org/en/ethereum-forks/"
+ },
+ {
+  "md": "09-21",
+  "y": 2020,
+  "text": "Avalanche Mainnet launches.",
+  "url": "https://en.wikipedia.org/wiki/Avalanche_(blockchain_platform)"
+ },
+ {
+  "md": "09-22",
+  "y": 2026,
+  "text": "The Helicon upgrade activates on Avalanche Mainnet.",
+  "url": "https://github.com/ava-labs/avalanchego/blob/master/upgrade/upgrade.go"
+ },
+ {
+  "md": "10-01",
+  "y": 2013,
+  "text": "Ross Ulbricht is arrested in San Francisco and the Silk Road market is shut down.",
+  "url": "https://en.wikipedia.org/wiki/Ross_Ulbricht"
+ },
+ {
+  "md": "10-18",
+  "y": 2022,
+  "text": "The Banff upgrade activates on Avalanche Mainnet.",
+  "url": "https://github.com/ava-labs/avalanchego/blob/master/upgrade/upgrade.go"
+ },
+ {
+  "md": "10-31",
+  "y": 2008,
+  "text": "Satoshi Nakamoto publishes the Bitcoin white paper.",
+  "url": "https://en.wikipedia.org/wiki/Bitcoin"
+ },
+ {
+  "md": "11-11",
+  "y": 2022,
+  "text": "FTX files for bankruptcy.",
+  "url": "https://en.wikipedia.org/wiki/FTX"
+ },
+ {
+  "md": "11-14",
+  "y": 2021,
+  "text": "The Taproot upgrade activates on Bitcoin.",
+  "url": "https://mempool.space/block/0000000000000000000687bca986194dc2c1f949318629b44bb54ec0a94d8244"
+ },
+ {
+  "md": "11-19",
+  "y": 2025,
+  "text": "The Granite upgrade activates on Avalanche Mainnet.",
+  "url": "https://github.com/ava-labs/avalanchego/blob/master/upgrade/upgrade.go"
+ },
+ {
+  "md": "11-21",
+  "y": 2023,
+  "text": "Binance pleads guilty in the US and Changpeng Zhao steps down as CEO.",
+  "url": "https://en.wikipedia.org/wiki/Binance"
+ },
+ {
+  "md": "11-28",
+  "y": 2012,
+  "text": "The first Bitcoin halving cuts the block reward from 50 to 25 BTC.",
+  "url": "https://mempool.space/block/000000000000048b95347e83192f69cf0366076336c639f9b7228e9ba171342e"
+ },
+ {
+  "md": "12-01",
+  "y": 2020,
+  "text": "Ethereum's proof-of-stake Beacon Chain starts.",
+  "url": "https://ethereum.org/en/ethereum-forks/"
+ },
+ {
+  "md": "12-02",
+  "y": 2021,
+  "text": "Apricot Phase 5 activates on Avalanche Mainnet.",
+  "url": "https://github.com/ava-labs/avalanchego/blob/master/upgrade/upgrade.go"
+ },
+ {
+  "md": "12-05",
+  "y": 2024,
+  "text": "Bitcoin trades above $100,000 for the first time.",
+  "url": "https://en.wikipedia.org/wiki/Bitcoin"
+ },
+ {
+  "md": "12-06",
+  "y": 2013,
+  "text": "Dogecoin launches.",
+  "url": "https://en.wikipedia.org/wiki/Dogecoin"
+ },
+ {
+  "md": "12-12",
+  "y": 2022,
+  "text": "Sam Bankman-Fried is arrested in the Bahamas.",
+  "url": "https://en.wikipedia.org/wiki/Sam_Bankman-Fried"
+ },
+ {
+  "md": "12-16",
+  "y": 2024,
+  "text": "The Etna upgrade (Avalanche9000) activates on Avalanche Mainnet.",
+  "url": "https://github.com/ava-labs/avalanchego/blob/master/upgrade/upgrade.go"
+ }
+]

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>loading</title>
+<link rel="stylesheet" href="assets/style.css"><style>html,body{margin:0;background:#FFC21A;overflow:hidden}canvas{display:block}</style></head>
+<body><script type="module">
+// Draws one share card for a coin on today's UTC date (or ?d=MM-DD). ?og=1 draws the social preview. The daily Action takes the picture.
+import * as K from './assets/core.js';
+import { cardCanvas, ogCanvas } from './assets/card.js';
+const q = new URLSearchParams(location.search), id = q.get('c') || 'avax', j = u => fetch(u).then(r => r.json());
+const [list, live, file] = await Promise.all([j('data/coins.json'), j('data/live.json'), j(`data/coins/${id}.json`)]);
+const s = K.makeSeries(file), coin = list.coins.find(c => c[0] === id), md = q.get('d') || new Date().toISOString().slice(5, 10), a = live[id], n = a ? Math.floor(a[1] / 86400) : 0;
+const sel = { md }, rows = K.yearRows(s, sel, a && n > s.end ? { n, p: a[0], t: a[1] } : null);
+const o = { coin, rows, unit: '$', usd: s, sel, dayText: K.dayName(md).replace(' ', '\u00A0'), moving: false, slot: K.slotOf(md) };
+document.body.replaceChildren(await (q.get('og') ? ogCanvas(o) : cardCanvas(o))); document.title = 'ready';
+</script></body></html>

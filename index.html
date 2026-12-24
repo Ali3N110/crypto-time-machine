@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same Day, Every Year: The Crypto Time Machine</title>
+<meta name="description" content="Pick a coin, turn the wheel to a calendar day, and see its price on that day in every year, what changed, and what a buyer that day would have now.">
+<link rel="canonical" href="https://ali3n110.github.io/crypto-time-machine/">
+<meta name="theme-color" content="#FFC21A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Same Day, Every Year: The Crypto Time Machine">
+<meta property="og:description" content="Turn the wheel to any day and see 228 coins on that day in every year. UTC daily closes, checked against a second source.">
+<meta property="og:url" content="https://ali3n110.github.io/crypto-time-machine/">
+<meta property="og:image" content="https://ali3n110.github.io/crypto-time-machine/og.png?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A date wheel turned to 24 December above the AVAX price on that day in every year">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@0x_Ali3N">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="assets/core.js">
+<link rel="modulepreload" href="assets/dial.js">
+<link rel="modulepreload" href="assets/charts.js">
+<link rel="stylesheet" href="assets/style.css">
+<script type="module" src="assets/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar" id="bar">
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 24A24 24 0 0 0 0 28V13a20 20 0 0 1 24 0v15" fill="#161A2B"/><path d="M8 2h8l-4 9z" fill="#D9371F"/></svg><span>Same Day, Every Year</span></a>
+  <div class="mini" id="mini" inert>
+    <button type="button" class="btn" id="miniCoin" aria-label="Change coin"></button>
+    <button type="button" class="btn sq" data-turn="-1" aria-label="Previous day"><svg class="i" aria-hidden="true"><use href="#i-l"/></svg></button>
+    <span id="miniDay"></span>
+    <button type="button" class="btn sq" data-turn="1" aria-label="Next day"><svg class="i" aria-hidden="true"><use href="#i-r"/></svg></button>
+  </div>
+  <div class="tools">
+    <button type="button" class="btn" id="copy"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg><span>Copy link</span></button>
+    <button type="button" class="btn ink" id="save"><svg class="i" aria-hidden="true"><use href="#i-down"/></svg><span>Save card</span></button>
+  </div>
+</header>
+
+<main id="main">
+<div id="stale" class="stale" hidden></div>
+<section class="hero" id="hero" aria-label="Time machine controls">
+  <h1>The Crypto Time Machine: one calendar day, every year</h1>
+  <div class="coins">
+    <button type="button" class="coinbtn" id="coin" aria-haspopup="dialog"><b>AVAX</b><span>Avalanche</span><svg class="i" aria-hidden="true"><use href="#i-search"/></svg></button>
+    <div class="quick" id="quick" role="group" aria-label="Quick coins"></div>
+  </div>
+  <p class="find" id="find">Loading prices</p>
+  <p class="fact" id="fact">&nbsp;</p>
+  <div class="wheel">
+    <div class="dial" id="dial" role="slider" tabindex="0" aria-label="Day of the year" aria-valuemin="1" aria-valuemax="366" aria-valuenow="1"><canvas id="rim" aria-hidden="true"></canvas></div>
+    <div class="face">
+      <div class="date">
+        <button type="button" class="btn sq dark" data-turn="-1" aria-label="Previous day"><svg class="i" aria-hidden="true"><use href="#i-l"/></svg></button>
+        <span class="pick"><select id="dsel" aria-label="Day"></select><select id="msel" aria-label="Month"></select></span>
+        <button type="button" class="btn sq dark" data-turn="1" aria-label="Next day"><svg class="i" aria-hidden="true"><use href="#i-r"/></svg></button>
+      </div>
+      <div class="acts">
+        <button type="button" class="btn dark" id="today">Today</button>
+        <button type="button" class="btn sun" id="surprise">Surprise me</button>
+        <button type="button" class="btn dark" id="play"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg><span>Play the years</span></button>
+        <button type="button" class="btn dark" id="bday">Your birthday</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="years" aria-label="Price on this day in every year">
+  <div class="wrap">
+    <div class="opts">
+      <label class="jump">Jump to <select id="occ"><option value="">an occasion</option></select></label>
+      <div class="seg" id="unit" role="group" aria-label="Price unit"></div>
+    </div>
+    <p class="occnote" id="occnote" hidden></p>
+    <ol class="cards" id="cards"></ol>
+    <div class="notes" id="notes"></div>
+  </div>
+</section>
+
+<div class="wrap body" id="sections">
+  <section id="s-chart"><h2>Price by year</h2></section>
+  <section id="s-bought"><h2>If you bought</h2></section>
+  <section id="s-compare"><h2>Compare coins</h2></section>
+  <section id="s-next"><h2>What came next</h2></section>
+  <section id="s-heat"><h2>Every day of the year</h2></section>
+  <section id="s-board"><h2>Best and worst</h2></section>
+  <section id="s-avax"><h2>Avalanche spotlight</h2></section>
+  <section id="s-play"><h2>Play</h2></section>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <h2>How the numbers work</h2>
+    <div class="how">
+      <div><h3>One date rule</h3><p>Every price is the UTC daily close of the date shown, meaning the price at 24:00 UTC. Sources stamp days differently, so each one was matched to this rule on eight volatile days before use. Today has no close yet, so it shows the latest price with its own time.</p></div>
+      <div><h3>Two sources</h3><p>Each coin has one main source, and its full history was compared with a second one. A close that differs by 10 to 25 percent is marked. One that differs by more is left out as a gap, unless Coinbase backs it. Gaps are never filled in.</p></div>
+      <div><h3>What it cannot tell you</h3><p>These are past prices. A pattern across a few years is not a forecast. Results leave out fees, taxes and staking rewards. The list holds coins that are still tracked today, so many coins that failed are missing.</p></div>
+    </div>
+    <p id="checks"></p>
+    <p>Prices: <a href="https://coinmetrics.io/community-network-data/">Coin Metrics Community Data</a>, used under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>, reshaped into one file per coin. Some Avalanche tokens, latest prices and cross-checks: <a href="https://defillama.com/">DefiLlama</a>. Extra cross-check: Coinbase Exchange. Fear and Greed Index: <a href="https://alternative.me/crypto/fear-and-greed-index/">alternative.me</a>.</p>
+    <p>Independent, non-commercial project by <a href="https://x.com/0x_Ali3N">@0x_Ali3N</a>. Historical data, not financial advice. <a href="https://github.com/Ali3N110/crypto-time-machine">Code, data and decisions on GitHub</a>.</p>
+  </div>
+</footer>
+
+<dialog id="picker" aria-label="Choose a coin"></dialog>
+<dialog id="modal"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="say" class="vh" aria-live="polite"></div>
+<noscript><p class="stale">This page needs JavaScript to draw the prices. The raw data is in the data folder of the GitHub repository.</p></noscript>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-l" viewBox="0 0 18 18"><path d="M11 4 6 9l5 5"/></symbol>
+  <symbol id="i-r" viewBox="0 0 18 18"><path d="m7 4 5 5-5 5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 18 18"><path d="m5 5 8 8M13 5l-8 8"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 18 18"><path d="M9 4v10M4 9h10"/></symbol>
+  <symbol id="i-search" viewBox="0 0 18 18"><circle cx="8" cy="8" r="4.5"/><path d="m11.5 11.5 3.5 3.5"/></symbol>
+  <symbol id="i-link" viewBox="0 0 18 18"><path d="M7.5 10.5a3 3 0 0 0 4.2 0l2.4-2.4a3 3 0 0 0-4.2-4.2l-.9.9M10.500 7.500a3 3 0 0 0-4.200 0L3.900 9.900a3 3 0 0 0 4.200 4.200l.9-.9"/></symbol>
+  <symbol id="i-down" viewBox="0 0 18 18"><path d="M9 3v8M5.500 8 9 11.500 12.500 8M4 15h10"/></symbol>
+  <symbol id="i-play" viewBox="0 0 18 18"><path d="M6 4v10l8-5z"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 18 18"><path d="M5 5h8v8H5z"/></symbol>
+</defs></svg>
+</body>
+</html>

@@ -1,0 +1,5253 @@
+{
+ "generated": "2026-12-24T09:50:08Z",
+ "last_close": "2026-12-23",
+ "tolerance": {
+  "flag": "10 percent against the second source",
+  "withhold": "25 percent, unless Coinbase backs the primary source within 10 percent"
+ },
+ "checks": [
+  {
+   "id": "ids",
+   "name": "Every coin id, source id and price id is used once",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "id": "positive",
+   "name": "No zero or negative prices",
+   "status": "pass",
+   "detail": "[]"
+  },
+  {
+   "id": "dates",
+   "name": "One slot per calendar day, no duplicate dates, nothing after the last close",
+   "status": "pass",
+   "detail": "[]"
+  },
+  {
+   "id": "jumps",
+   "name": "No unexplained move above 10x between closes",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "id": "reference",
+   "name": "13 reference closes for BTC and AVAX on 24 December match to 0.01 percent",
+   "status": "pass",
+   "detail": "[]"
+  },
+  {
+   "id": "fresh",
+   "name": "At least 95 percent of tracked coins have a close for 2026-12-23",
+   "status": "pass",
+   "detail": "missing: yak"
+  },
+  {
+   "id": "core",
+   "name": "BTC, ETH, SOL and AVAX have a close for 2026-12-23",
+   "status": "pass",
+   "detail": "[]"
+  },
+  {
+   "id": "gaps",
+   "name": "No coin has gaps on more than 15 percent of its days",
+   "status": "pass",
+   "detail": ""
+  },
+  {
+   "id": "forward",
+   "name": "The data never moves backwards",
+   "status": "pass",
+   "detail": "2026-12-23 to 2026-12-23"
+  },
+  {
+   "id": "shift",
+   "name": "Every coin fits its second source best with no date shift",
+   "status": "pass",
+   "detail": "[]"
+  },
+  {
+   "id": "mapping",
+   "name": "Every Coin Metrics series has a median gap under 1 percent to its DefiLlama id (right token)",
+   "status": "pass",
+   "detail": ""
+  }
+ ],
+ "onchain": {
+  "date": "2026-12-24",
+  "coins": {
+   "coq": {
+    "contract": "0x420fca0121dc28039145009570975747295f2329",
+    "method": "deepest WAVAX pool reserves x AVAX close (Pangolin, Trader Joe, Arena)",
+    "onchain_days": 24,
+    "median_diff_pct": 0.47,
+    "within_10pct": 100.0,
+    "worst": {
+     "date": "2026-11-10",
+     "site": 8.964547e-08,
+     "onchain": 9e-08
+    },
+    "geckoterminal": {
+     "pool": "COQ / WAVAX",
+     "days": 179,
+     "median_diff_pct": 1.26,
+     "within_10pct": 98.3
+    }
+   },
+   "savax": {
+    "contract": "0x2b2c81e08f1af8835a78bb2a90ae924ace0ea4be",
+    "method": "staking contract rate x AVAX close",
+    "onchain_days": 24,
+    "median_diff_pct": 0.28,
+    "within_10pct": 100.0,
+    "worst": {
+     "date": "2023-12-11",
+     "site": 42.59,
+     "onchain": 42.98938226
+    },
+    "geckoterminal": {
+     "pool": "sAVAX / WAVAX 0.01%",
+     "days": 179,
+     "median_diff_pct": 0.22,
+     "within_10pct": 100.0
+    }
+   },
+   "png": {
+    "contract": "0x60781c2586d68229fde47564546784ab3faca982",
+    "method": "deepest WAVAX pool reserves x AVAX close (Pangolin, Trader Joe)",
+    "onchain_days": 24,
+    "median_diff_pct": 0.39,
+    "within_10pct": 100.0,
+    "worst": {
+     "date": "2022-01-26",
+     "site": 0.3154812,
+     "onchain": 0.33132969
+    },
+    "geckoterminal": {
+     "pool": "PNG / WAVAX",
+     "days": 179,
+     "median_diff_pct": 0.38,
+     "within_10pct": 100.0
+    }
+   },
+   "arena": {
+    "contract": "0xb8d7710f7d8349a506b75dd184f05777c82dad0c",
+    "method": "deepest WAVAX pool reserves x AVAX close (Pangolin, Trader Joe, Arena)",
+    "onchain_days": 24,
+    "median_diff_pct": 0.32,
+    "within_10pct": 100.0,
+    "worst": {
+     "date": "2025-01-12",
+     "site": 0.0066281,
+     "onchain": 0.00710625
+    },
+    "geckoterminal": {
+     "pool": "ARENA / WAVAX",
+     "days": 176,
+     "median_diff_pct": 0.38,
+     "within_10pct": 100.0
+    }
+   },
+   "black": {
+    "contract": "0xcd94a87696fac69edae3a70fe5725307ae1c43f6",
+    "method": "deepest WAVAX pool reserves x AVAX close (Trader Joe, Arena)",
+    "onchain_days": 0,
+    "geckoterminal": {
+     "pool": "SUPER / BLACK",
+     "days": 156,
+     "median_diff_pct": 0.55,
+     "within_10pct": 100.0
+    }
+   },
+   "alot": {
+    "contract": "0x093783055f9047c2bff99c4e414501f8a147bc69",
+    "method": "deepest WAVAX pool reserves x AVAX close (Pangolin, Trader Joe)",
+    "onchain_days": 15,
+    "median_diff_pct": 0.28,
+    "within_10pct": 100.0,
+    "worst": {
+     "date": "2023-07-02",
+     "site": 0.317499,
+     "onchain": 0.31196429
+    },
+    "geckoterminal": {
+     "pool": "ALOT / WAVAX",
+     "days": 142,
+     "median_diff_pct": 2.27,
+     "within_10pct": 81.0
+    }
+   },
+   "yak": {
+    "contract": "0x59414b3089ce2af0010e7523dea7e2b35d776ec7",
+    "method": "deepest WAVAX pool reserves x AVAX close (Pangolin, Trader Joe)",
+    "onchain_days": 23,
+    "median_diff_pct": 0.26,
+    "within_10pct": 95.7,
+    "worst": {
+     "date": "2022-01-23",
+     "site": 1473.99,
+     "onchain": 1662.01947742
+    },
+    "geckoterminal": {
+     "pool": "YAK / WAVAX",
+     "days": 115,
+     "median_diff_pct": 0.67,
+     "within_10pct": 99.1
+    }
+   },
+   "xava": {
+    "contract": "0xd1c3f94de7e5b45fa4edbba472491a9f4b166fc4",
+    "method": "deepest WAVAX pool reserves x AVAX close (Pangolin, Trader Joe)",
+    "onchain_days": 24,
+    "median_diff_pct": 0.2,
+    "within_10pct": 100.0,
+    "worst": {
+     "date": "2026-08-12",
+     "site": 0.1959838,
+     "onchain": 0.19393483
+    },
+    "geckoterminal": {
+     "pool": "USDC / XAVA",
+     "days": 179,
+     "median_diff_pct": 0.43,
+     "within_10pct": 100.0
+    }
+   },
+   "ket": {
+    "contract": "0xffff003a6bad9b743d658048742935fffe2b6ed7",
+    "method": "deepest WAVAX pool reserves x AVAX close (Pangolin, Trader Joe, Arena)",
+    "onchain_days": 0,
+    "geckoterminal": {
+     "pool": "KET / WAVAX",
+     "days": 170,
+     "median_diff_pct": 0.57,
+     "within_10pct": 100.0
+    }
+   }
+  }
+ },
+ "recompute": {
+  "date": "2026-12-24",
+  "results": 340,
+  "coins": 57,
+  "numbers": 22493,
+  "mismatches": 0,
+  "tolerance": "2 parts per million",
+  "how": "scripts/recompute.py downloads the histories again and repeats the page's maths in separate Python code"
+ },
+ "full_audit": {
+  "date": "2026-12-24",
+  "coins": 218,
+  "dates_compared": 465302,
+  "coinbase_dates_compared": 232819,
+  "withheld": 725,
+  "flagged": 2833,
+  "median_of_medians_pct": 0.17,
+  "per_coin": {
+   "btc": {
+    "defillama": {
+     "dates": 4971,
+     "median_diff_pct": 0.229,
+     "p95_diff_pct": 5.81,
+     "within_5pct": 93.64,
+     "median_if_shifted_pct": [
+      1.0,
+      1.73
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 4175,
+     "median_diff_pct": 0.1,
+     "p95_diff_pct": 0.65,
+     "within_5pct": 99.98,
+     "median_if_shifted_pct": [
+      1.39,
+      1.41
+     ],
+     "aligned": true
+    },
+    "withheld": 2,
+    "flagged": 50
+   },
+   "eth": {
+    "defillama": {
+     "dates": 4138,
+     "median_diff_pct": 0.195,
+     "p95_diff_pct": 7.16,
+     "within_5pct": 92.65,
+     "median_if_shifted_pct": [
+      1.59,
+      2.36
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 3870,
+     "median_diff_pct": 0.127,
+     "p95_diff_pct": 0.81,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.06,
+      2.07
+     ],
+     "aligned": true
+    },
+    "withheld": 6,
+    "flagged": 59
+   },
+   "xrp": {
+    "defillama": {
+     "dates": 4498,
+     "median_diff_pct": 0.285,
+     "p95_diff_pct": 6.37,
+     "within_5pct": 93.2,
+     "median_if_shifted_pct": [
+      1.76,
+      2.16
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1954,
+     "median_diff_pct": 0.1,
+     "p95_diff_pct": 0.59,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      1.7,
+      1.71
+     ],
+     "aligned": true
+    },
+    "withheld": 25,
+    "flagged": 115
+   },
+   "bnb": {
+    "defillama": {
+     "dates": 3358,
+     "median_diff_pct": 0.134,
+     "p95_diff_pct": 1.89,
+     "within_5pct": 96.99,
+     "median_if_shifted_pct": [
+      1.77,
+      1.84
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 428,
+     "median_diff_pct": 0.063,
+     "p95_diff_pct": 0.26,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      1.15,
+      1.19
+     ],
+     "aligned": true
+    },
+    "withheld": 50,
+    "flagged": 24
+   },
+   "sol": {
+    "defillama": {
+     "dates": 2437,
+     "median_diff_pct": 0.146,
+     "p95_diff_pct": 0.86,
+     "within_5pct": 99.88,
+     "median_if_shifted_pct": [
+      2.93,
+      2.91
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2016,
+     "median_diff_pct": 0.149,
+     "p95_diff_pct": 0.69,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.66,
+      2.69
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "doge": {
+    "defillama": {
+     "dates": 4700,
+     "median_diff_pct": 0.463,
+     "p95_diff_pct": 8.39,
+     "within_5pct": 90.26,
+     "median_if_shifted_pct": [
+      1.84,
+      2.57
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2030,
+     "median_diff_pct": 0.125,
+     "p95_diff_pct": 0.61,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.21,
+      2.24
+     ],
+     "aligned": true
+    },
+    "withheld": 24,
+    "flagged": 172
+   },
+   "ada": {
+    "defillama": {
+     "dates": 3296,
+     "median_diff_pct": 0.182,
+     "p95_diff_pct": 1.58,
+     "within_5pct": 98.85,
+     "median_if_shifted_pct": [
+      2.53,
+      2.53
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2107,
+     "median_diff_pct": 0.129,
+     "p95_diff_pct": 0.68,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.25,
+      2.29
+     ],
+     "aligned": true
+    },
+    "withheld": 5,
+    "flagged": 13
+   },
+   "trx": {
+    "defillama": {
+     "dates": 3083,
+     "median_diff_pct": 0.112,
+     "p95_diff_pct": 1.13,
+     "within_5pct": 99.84,
+     "median_if_shifted_pct": [
+      1.47,
+      1.46
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "avax": {
+    "defillama": {
+     "dates": 2268,
+     "median_diff_pct": 0.129,
+     "p95_diff_pct": 0.8,
+     "within_5pct": 99.87,
+     "median_if_shifted_pct": [
+      2.76,
+      2.79
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1911,
+     "median_diff_pct": 0.141,
+     "p95_diff_pct": 0.67,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.54,
+      2.58
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "link": {
+    "defillama": {
+     "dates": 3314,
+     "median_diff_pct": 0.172,
+     "p95_diff_pct": 1.62,
+     "within_5pct": 98.34,
+     "median_if_shifted_pct": [
+      2.88,
+      3.0
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2737,
+     "median_diff_pct": 0.167,
+     "p95_diff_pct": 0.87,
+     "within_5pct": 99.89,
+     "median_if_shifted_pct": [
+      2.72,
+      2.79
+     ],
+     "aligned": true
+    },
+    "withheld": 9,
+    "flagged": 19
+   },
+   "xlm": {
+    "defillama": {
+     "dates": 4076,
+     "median_diff_pct": 0.277,
+     "p95_diff_pct": 6.74,
+     "within_5pct": 92.66,
+     "median_if_shifted_pct": [
+      1.76,
+      2.48
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2842,
+     "median_diff_pct": 0.144,
+     "p95_diff_pct": 0.73,
+     "within_5pct": 99.96,
+     "median_if_shifted_pct": [
+      2.14,
+      2.17
+     ],
+     "aligned": true
+    },
+    "withheld": 30,
+    "flagged": 101
+   },
+   "ltc": {
+    "defillama": {
+     "dates": 4963,
+     "median_diff_pct": 0.28,
+     "p95_diff_pct": 7.85,
+     "within_5pct": 91.09,
+     "median_if_shifted_pct": [
+      1.54,
+      2.43
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 3780,
+     "median_diff_pct": 0.16,
+     "p95_diff_pct": 0.96,
+     "within_5pct": 99.89,
+     "median_if_shifted_pct": [
+      2.14,
+      2.18
+     ],
+     "aligned": true
+    },
+    "withheld": 21,
+    "flagged": 102
+   },
+   "bch": {
+    "defillama": {
+     "dates": 3415,
+     "median_diff_pct": 0.163,
+     "p95_diff_pct": 2.08,
+     "within_5pct": 97.22,
+     "median_if_shifted_pct": [
+      2.21,
+      2.34
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 3287,
+     "median_diff_pct": 0.139,
+     "p95_diff_pct": 0.8,
+     "within_5pct": 99.85,
+     "median_if_shifted_pct": [
+      2.24,
+      2.26
+     ],
+     "aligned": true
+    },
+    "withheld": 11,
+    "flagged": 32
+   },
+   "bsv": {
+    "defillama": {
+     "dates": 2908,
+     "median_diff_pct": 0.201,
+     "p95_diff_pct": 1.14,
+     "within_5pct": 99.66,
+     "median_if_shifted_pct": [
+      2.2,
+      2.16
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 4
+   },
+   "dot": {
+    "defillama": {
+     "dates": 2301,
+     "median_diff_pct": 0.132,
+     "p95_diff_pct": 0.69,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.48,
+      2.47
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2017,
+     "median_diff_pct": 0.13,
+     "p95_diff_pct": 0.65,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.41,
+      2.41
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "hbar": {
+    "defillama": {
+     "dates": 2638,
+     "median_diff_pct": 0.193,
+     "p95_diff_pct": 1.12,
+     "within_5pct": 99.62,
+     "median_if_shifted_pct": [
+      2.49,
+      2.52
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1533,
+     "median_diff_pct": 0.129,
+     "p95_diff_pct": 0.59,
+     "within_5pct": 99.93,
+     "median_if_shifted_pct": [
+      2.21,
+      2.23
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 2
+   },
+   "shib": {
+    "defillama": {
+     "dates": 2046,
+     "median_diff_pct": 0.129,
+     "p95_diff_pct": 0.64,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.3,
+      2.23
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1932,
+     "median_diff_pct": 0.135,
+     "p95_diff_pct": 0.66,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.21,
+      2.2
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "gram": {
+    "defillama": {
+     "dates": 1691,
+     "median_diff_pct": 0.13,
+     "p95_diff_pct": 0.59,
+     "within_5pct": 99.82,
+     "median_if_shifted_pct": [
+      1.92,
+      1.93
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "sui": {
+    "defillama": {
+     "dates": 1225,
+     "median_diff_pct": 0.143,
+     "p95_diff_pct": 0.59,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.91,
+      2.9
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1225,
+     "median_diff_pct": 0.147,
+     "p95_diff_pct": 0.66,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.88,
+      2.9
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "uni": {
+    "defillama": {
+     "dates": 2272,
+     "median_diff_pct": 0.15,
+     "p95_diff_pct": 0.83,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.82,
+      2.78
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2288,
+     "median_diff_pct": 0.175,
+     "p95_diff_pct": 0.87,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.82,
+      2.86
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "aave": {
+    "defillama": {
+     "dates": 2251,
+     "median_diff_pct": 0.144,
+     "p95_diff_pct": 0.84,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      3.0,
+      2.97
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2200,
+     "median_diff_pct": 0.171,
+     "p95_diff_pct": 0.81,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.9,
+      2.93
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "xmr": {
+    "defillama": {
+     "dates": 4573,
+     "median_diff_pct": 0.292,
+     "p95_diff_pct": 9.43,
+     "within_5pct": 88.59,
+     "median_if_shifted_pct": [
+      1.48,
+      2.68
+     ],
+     "aligned": true
+    },
+    "withheld": 23,
+    "flagged": 203
+   },
+   "zec": {
+    "defillama": {
+     "dates": 3672,
+     "median_diff_pct": 0.259,
+     "p95_diff_pct": 5.32,
+     "within_5pct": 94.72,
+     "median_if_shifted_pct": [
+      2.46,
+      3.07
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2207,
+     "median_diff_pct": 0.199,
+     "p95_diff_pct": 1.07,
+     "within_5pct": 99.68,
+     "median_if_shifted_pct": [
+      2.82,
+      2.87
+     ],
+     "aligned": true
+    },
+    "withheld": 15,
+    "flagged": 68
+   },
+   "dash": {
+    "defillama": {
+     "dates": 4680,
+     "median_diff_pct": 0.327,
+     "p95_diff_pct": 8.18,
+     "within_5pct": 90.88,
+     "median_if_shifted_pct": [
+      1.69,
+      2.89
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2655,
+     "median_diff_pct": 0.182,
+     "p95_diff_pct": 0.85,
+     "within_5pct": 99.89,
+     "median_if_shifted_pct": [
+      2.41,
+      2.5
+     ],
+     "aligned": true
+    },
+    "withheld": 31,
+    "flagged": 157
+   },
+   "etc": {
+    "defillama": {
+     "dates": 3686,
+     "median_diff_pct": 0.243,
+     "p95_diff_pct": 5.74,
+     "within_5pct": 94.0,
+     "median_if_shifted_pct": [
+      2.07,
+      2.47
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 3060,
+     "median_diff_pct": 0.169,
+     "p95_diff_pct": 1.67,
+     "within_5pct": 97.97,
+     "median_if_shifted_pct": [
+      2.28,
+      2.25
+     ],
+     "aligned": true
+    },
+    "withheld": 17,
+    "flagged": 71
+   },
+   "atom": {
+    "defillama": {
+     "dates": 2785,
+     "median_diff_pct": 0.143,
+     "p95_diff_pct": 0.89,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.63,
+      2.61
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2536,
+     "median_diff_pct": 0.159,
+     "p95_diff_pct": 0.92,
+     "within_5pct": 99.92,
+     "median_if_shifted_pct": [
+      2.52,
+      2.6
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "algo": {
+    "defillama": {
+     "dates": 2711,
+     "median_diff_pct": 0.188,
+     "p95_diff_pct": 1.04,
+     "within_5pct": 99.93,
+     "median_if_shifted_pct": [
+      2.87,
+      2.87
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2688,
+     "median_diff_pct": 0.192,
+     "p95_diff_pct": 0.94,
+     "within_5pct": 99.96,
+     "median_if_shifted_pct": [
+      2.85,
+      2.88
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "fil": {
+    "defillama": {
+     "dates": 2238,
+     "median_diff_pct": 0.151,
+     "p95_diff_pct": 0.8,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.6,
+      2.64
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2206,
+     "median_diff_pct": 0.154,
+     "p95_diff_pct": 0.71,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.62,
+      2.67
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "icp": {
+    "defillama": {
+     "dates": 2042,
+     "median_diff_pct": 0.158,
+     "p95_diff_pct": 0.76,
+     "within_5pct": 99.9,
+     "median_if_shifted_pct": [
+      2.7,
+      2.73
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2053,
+     "median_diff_pct": 0.172,
+     "p95_diff_pct": 0.83,
+     "within_5pct": 99.9,
+     "median_if_shifted_pct": [
+      2.73,
+      2.75
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "near": {
+    "defillama": {
+     "dates": 2241,
+     "median_diff_pct": 0.187,
+     "p95_diff_pct": 1.01,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.2,
+      3.2
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1575,
+     "median_diff_pct": 0.154,
+     "p95_diff_pct": 0.66,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.8,
+      2.78
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "apt": {
+    "defillama": {
+     "dates": 1527,
+     "median_diff_pct": 0.12,
+     "p95_diff_pct": 0.52,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.57,
+      2.56
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1527,
+     "median_diff_pct": 0.155,
+     "p95_diff_pct": 0.6,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.57,
+      2.55
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "arb": {
+    "defillama": {
+     "dates": 1372,
+     "median_diff_pct": 0.127,
+     "p95_diff_pct": 0.5,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.56,
+      2.58
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1372,
+     "median_diff_pct": 0.145,
+     "p95_diff_pct": 0.57,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.56,
+      2.62
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "op": {
+    "defillama": {
+     "dates": 1643,
+     "median_diff_pct": 0.145,
+     "p95_diff_pct": 0.59,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.05,
+      3.07
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1646,
+     "median_diff_pct": 0.18,
+     "p95_diff_pct": 0.82,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.03,
+      3.05
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "pol": {
+    "defillama": {
+     "dates": 1149,
+     "median_diff_pct": 0.115,
+     "p95_diff_pct": 0.54,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.3,
+      2.26
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 841,
+     "median_diff_pct": 0.13,
+     "p95_diff_pct": 0.53,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.13,
+      2.19
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "matic": {
+    "defillama": {
+     "dates": 2218,
+     "median_diff_pct": 0.168,
+     "p95_diff_pct": 0.98,
+     "within_5pct": 99.86,
+     "median_if_shifted_pct": [
+      2.91,
+      2.91
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1678,
+     "median_diff_pct": 0.149,
+     "p95_diff_pct": 0.88,
+     "within_5pct": 99.88,
+     "median_if_shifted_pct": [
+      2.65,
+      2.71
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "vet": {
+    "defillama": {
+     "dates": 3047,
+     "median_diff_pct": 0.198,
+     "p95_diff_pct": 1.53,
+     "within_5pct": 99.7,
+     "median_if_shifted_pct": [
+      2.74,
+      2.7
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1198,
+     "median_diff_pct": 0.14,
+     "p95_diff_pct": 0.57,
+     "within_5pct": 99.92,
+     "median_if_shifted_pct": [
+      2.45,
+      2.49
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "theta": {
+    "defillama": {
+     "dates": 3179,
+     "median_diff_pct": 0.237,
+     "p95_diff_pct": 1.81,
+     "within_5pct": 99.47,
+     "median_if_shifted_pct": [
+      3.09,
+      3.07
+     ],
+     "aligned": true
+    },
+    "withheld": 1,
+    "flagged": 2
+   },
+   "xtz": {
+    "defillama": {
+     "dates": 3077,
+     "median_diff_pct": 0.193,
+     "p95_diff_pct": 1.48,
+     "within_5pct": 99.61,
+     "median_if_shifted_pct": [
+      2.54,
+      2.53
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2697,
+     "median_diff_pct": 0.176,
+     "p95_diff_pct": 0.87,
+     "within_5pct": 99.93,
+     "median_if_shifted_pct": [
+      2.44,
+      2.49
+     ],
+     "aligned": true
+    },
+    "withheld": 1,
+    "flagged": 2
+   },
+   "mana": {
+    "defillama": {
+     "dates": 3274,
+     "median_diff_pct": 0.255,
+     "p95_diff_pct": 3.77,
+     "within_5pct": 96.43,
+     "median_if_shifted_pct": [
+      2.9,
+      2.99
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2074,
+     "median_diff_pct": 0.162,
+     "p95_diff_pct": 0.75,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.54,
+      2.59
+     ],
+     "aligned": true
+    },
+    "withheld": 9,
+    "flagged": 33
+   },
+   "sand": {
+    "defillama": {
+     "dates": 2293,
+     "median_diff_pct": 0.181,
+     "p95_diff_pct": 1.29,
+     "within_5pct": 99.96,
+     "median_if_shifted_pct": [
+      2.85,
+      2.83
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1673,
+     "median_diff_pct": 0.134,
+     "p95_diff_pct": 0.61,
+     "within_5pct": 99.94,
+     "median_if_shifted_pct": [
+      2.47,
+      2.44
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "axs": {
+    "defillama": {
+     "dates": 2221,
+     "median_diff_pct": 0.172,
+     "p95_diff_pct": 1.13,
+     "within_5pct": 99.77,
+     "median_if_shifted_pct": [
+      2.84,
+      2.85
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1960,
+     "median_diff_pct": 0.176,
+     "p95_diff_pct": 0.75,
+     "within_5pct": 99.9,
+     "median_if_shifted_pct": [
+      2.55,
+      2.54
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 2
+   },
+   "gala": {
+    "defillama": {
+     "dates": 1953,
+     "median_diff_pct": 0.152,
+     "p95_diff_pct": 0.72,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.06,
+      3.03
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 543,
+     "median_diff_pct": 0.206,
+     "p95_diff_pct": 1.06,
+     "within_5pct": 99.82,
+     "median_if_shifted_pct": [
+      3.61,
+      3.57
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "enj": {
+    "defillama": {
+     "dates": 3311,
+     "median_diff_pct": 0.237,
+     "p95_diff_pct": 1.87,
+     "within_5pct": 98.19,
+     "median_if_shifted_pct": [
+      3.05,
+      3.14
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1163,
+     "median_diff_pct": 0.277,
+     "p95_diff_pct": 5.7,
+     "within_5pct": 93.72,
+     "median_if_shifted_pct": [
+      3.23,
+      3.29
+     ],
+     "aligned": true
+    },
+    "withheld": 12,
+    "flagged": 24
+   },
+   "chz": {
+    "defillama": {
+     "dates": 2616,
+     "median_diff_pct": 0.203,
+     "p95_diff_pct": 1.59,
+     "within_5pct": 99.58,
+     "median_if_shifted_pct": [
+      2.77,
+      2.79
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2016,
+     "median_diff_pct": 0.188,
+     "p95_diff_pct": 0.77,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.61,
+      2.7
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "bat": {
+    "defillama": {
+     "dates": 3336,
+     "median_diff_pct": 0.22,
+     "p95_diff_pct": 2.05,
+     "within_5pct": 97.69,
+     "median_if_shifted_pct": [
+      2.73,
+      2.8
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2074,
+     "median_diff_pct": 0.162,
+     "p95_diff_pct": 0.73,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.56,
+      2.58
+     ],
+     "aligned": true
+    },
+    "withheld": 3,
+    "flagged": 37
+   },
+   "crv": {
+    "defillama": {
+     "dates": 2301,
+     "median_diff_pct": 0.169,
+     "p95_diff_pct": 1.02,
+     "within_5pct": 99.87,
+     "median_if_shifted_pct": [
+      3.28,
+      3.29
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2100,
+     "median_diff_pct": 0.181,
+     "p95_diff_pct": 0.89,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      3.12,
+      3.09
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "comp": {
+    "defillama": {
+     "dates": 2360,
+     "median_diff_pct": 0.132,
+     "p95_diff_pct": 0.74,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.63,
+      2.64
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2375,
+     "median_diff_pct": 0.179,
+     "p95_diff_pct": 0.85,
+     "within_5pct": 99.96,
+     "median_if_shifted_pct": [
+      2.59,
+      2.64
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "snx": {
+    "defillama": {
+     "dates": 2434,
+     "median_diff_pct": 0.169,
+     "p95_diff_pct": 0.95,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.24,
+      3.26
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2200,
+     "median_diff_pct": 0.207,
+     "p95_diff_pct": 0.95,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.18,
+      3.18
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "yfi": {
+    "defillama": {
+     "dates": 2317,
+     "median_diff_pct": 0.122,
+     "p95_diff_pct": 0.95,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      2.29,
+      2.28
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2291,
+     "median_diff_pct": 0.162,
+     "p95_diff_pct": 0.83,
+     "within_5pct": 99.96,
+     "median_if_shifted_pct": [
+      2.21,
+      2.22
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "sushi": {
+    "defillama": {
+     "dates": 2279,
+     "median_diff_pct": 0.164,
+     "p95_diff_pct": 0.94,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      3.18,
+      3.2
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2114,
+     "median_diff_pct": 0.19,
+     "p95_diff_pct": 0.91,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      3.08,
+      3.08
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "bal": {
+    "defillama": {
+     "dates": 2357,
+     "median_diff_pct": 0.188,
+     "p95_diff_pct": 1.07,
+     "within_5pct": 99.87,
+     "median_if_shifted_pct": [
+      2.52,
+      2.5
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2226,
+     "median_diff_pct": 0.249,
+     "p95_diff_pct": 1.04,
+     "within_5pct": 99.96,
+     "median_if_shifted_pct": [
+      2.46,
+      2.5
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "ldo": {
+    "defillama": {
+     "dates": 1906,
+     "median_diff_pct": 0.171,
+     "p95_diff_pct": 2.1,
+     "within_5pct": 98.22,
+     "median_if_shifted_pct": [
+      3.28,
+      3.33
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1498,
+     "median_diff_pct": 0.166,
+     "p95_diff_pct": 0.73,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.98,
+      3.02
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 10
+   },
+   "1inch": {
+    "defillama": {
+     "dates": 2176,
+     "median_diff_pct": 0.157,
+     "p95_diff_pct": 0.84,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.6,
+      2.64
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2085,
+     "median_diff_pct": 0.222,
+     "p95_diff_pct": 0.87,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.56,
+      2.58
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "grt": {
+    "defillama": {
+     "dates": 2179,
+     "median_diff_pct": 0.17,
+     "p95_diff_pct": 0.87,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      2.92,
+      2.96
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2197,
+     "median_diff_pct": 0.196,
+     "p95_diff_pct": 0.91,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.92,
+      3.0
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "ens": {
+    "defillama": {
+     "dates": 1862,
+     "median_diff_pct": 0.134,
+     "p95_diff_pct": 0.61,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.67,
+      2.68
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1864,
+     "median_diff_pct": 0.177,
+     "p95_diff_pct": 0.77,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.64,
+      2.7
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "rune": {
+    "defillama": {
+     "dates": 2029,
+     "median_diff_pct": 0.174,
+     "p95_diff_pct": 0.78,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.04,
+      3.04
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "inj": {
+    "defillama": {
+     "dates": 2213,
+     "median_diff_pct": 0.165,
+     "p95_diff_pct": 0.89,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      3.45,
+      3.48
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1556,
+     "median_diff_pct": 0.182,
+     "p95_diff_pct": 0.78,
+     "within_5pct": 99.94,
+     "median_if_shifted_pct": [
+      3.21,
+      3.22
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "ftm": {
+    "defillama": {
+     "dates": 2033,
+     "median_diff_pct": 0.224,
+     "p95_diff_pct": 1.56,
+     "within_5pct": 99.07,
+     "median_if_shifted_pct": [
+      3.91,
+      3.88
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 8
+   },
+   "s": {
+    "defillama": {
+     "dates": 699,
+     "median_diff_pct": 0.128,
+     "p95_diff_pct": 0.61,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.04,
+      3.0
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 548,
+     "median_diff_pct": 0.15,
+     "p95_diff_pct": 0.69,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.78,
+      2.84
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "egld": {
+    "defillama": {
+     "dates": 2283,
+     "median_diff_pct": 0.126,
+     "p95_diff_pct": 0.87,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.68,
+      2.71
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1478,
+     "median_diff_pct": 0.154,
+     "p95_diff_pct": 0.83,
+     "within_5pct": 99.8,
+     "median_if_shifted_pct": [
+      2.28,
+      2.38
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "neo": {
+    "defillama": {
+     "dates": 3433,
+     "median_diff_pct": 0.18,
+     "p95_diff_pct": 2.36,
+     "within_5pct": 96.85,
+     "median_if_shifted_pct": [
+      2.49,
+      2.74
+     ],
+     "aligned": true
+    },
+    "withheld": 13,
+    "flagged": 39
+   },
+   "gas": {
+    "defillama": {
+     "dates": 3299,
+     "median_diff_pct": 0.315,
+     "p95_diff_pct": 2.6,
+     "within_5pct": 97.45,
+     "median_if_shifted_pct": [
+      2.49,
+      2.58
+     ],
+     "aligned": true
+    },
+    "withheld": 9,
+    "flagged": 32
+   },
+   "qtum": {
+    "defillama": {
+     "dates": 3419,
+     "median_diff_pct": 0.208,
+     "p95_diff_pct": 2.98,
+     "within_5pct": 96.64,
+     "median_if_shifted_pct": [
+      2.52,
+      2.71
+     ],
+     "aligned": true
+    },
+    "withheld": 14,
+    "flagged": 44
+   },
+   "ksm": {
+    "defillama": {
+     "dates": 2361,
+     "median_diff_pct": 0.156,
+     "p95_diff_pct": 1.05,
+     "within_5pct": 99.92,
+     "median_if_shifted_pct": [
+      2.79,
+      2.89
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1666,
+     "median_diff_pct": 0.186,
+     "p95_diff_pct": 0.72,
+     "within_5pct": 99.7,
+     "median_if_shifted_pct": [
+      2.45,
+      2.51
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "kava": {
+    "defillama": {
+     "dates": 2561,
+     "median_diff_pct": 0.163,
+     "p95_diff_pct": 1.17,
+     "within_5pct": 99.73,
+     "median_if_shifted_pct": [
+      2.61,
+      2.64
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1435,
+     "median_diff_pct": 0.142,
+     "p95_diff_pct": 0.65,
+     "within_5pct": 99.58,
+     "median_if_shifted_pct": [
+      2.1,
+      2.15
+     ],
+     "aligned": true
+    },
+    "withheld": 1,
+    "flagged": 3
+   },
+   "zil": {
+    "defillama": {
+     "dates": 3199,
+     "median_diff_pct": 0.254,
+     "p95_diff_pct": 2.34,
+     "within_5pct": 98.66,
+     "median_if_shifted_pct": [
+      2.91,
+      2.91
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 5
+   },
+   "ont": {
+    "defillama": {
+     "dates": 3171,
+     "median_diff_pct": 0.208,
+     "p95_diff_pct": 1.31,
+     "within_5pct": 99.84,
+     "median_if_shifted_pct": [
+      2.78,
+      2.75
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "iost": {
+    "defillama": {
+     "dates": 3187,
+     "median_diff_pct": 0.238,
+     "p95_diff_pct": 1.61,
+     "within_5pct": 99.65,
+     "median_if_shifted_pct": [
+      2.61,
+      2.63
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 4
+   },
+   "miota": {
+    "defillama": {
+     "dates": 2621,
+     "median_diff_pct": 0.188,
+     "p95_diff_pct": 1.22,
+     "within_5pct": 99.54,
+     "median_if_shifted_pct": [
+      2.63,
+      2.58
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "nano": {
+    "defillama": {
+     "dates": 2620,
+     "median_diff_pct": 0.313,
+     "p95_diff_pct": 5.62,
+     "within_5pct": 94.47,
+     "median_if_shifted_pct": [
+      2.78,
+      2.72
+     ],
+     "aligned": true
+    },
+    "withheld": 4,
+    "flagged": 57
+   },
+   "dcr": {
+    "defillama": {
+     "dates": 3831,
+     "median_diff_pct": 0.262,
+     "p95_diff_pct": 7.35,
+     "within_5pct": 92.85,
+     "median_if_shifted_pct": [
+      2.18,
+      2.8
+     ],
+     "aligned": true
+    },
+    "withheld": 23,
+    "flagged": 103
+   },
+   "dgb": {
+    "defillama": {
+     "dates": 4314,
+     "median_diff_pct": 0.39,
+     "p95_diff_pct": 10.19,
+     "within_5pct": 87.39,
+     "median_if_shifted_pct": [
+      2.21,
+      3.28
+     ],
+     "aligned": true
+    },
+    "withheld": 49,
+    "flagged": 188
+   },
+   "lsk": {
+    "defillama": {
+     "dates": 3839,
+     "median_diff_pct": 0.372,
+     "p95_diff_pct": 7.39,
+     "within_5pct": 92.29,
+     "median_if_shifted_pct": [
+      2.34,
+      2.93
+     ],
+     "aligned": true
+    },
+    "withheld": 21,
+    "flagged": 111
+   },
+   "rvn": {
+    "defillama": {
+     "dates": 2868,
+     "median_diff_pct": 0.24,
+     "p95_diff_pct": 1.95,
+     "within_5pct": 99.41,
+     "median_if_shifted_pct": [
+      2.71,
+      2.68
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 2
+   },
+   "sc": {
+    "defillama": {
+     "dates": 4118,
+     "median_diff_pct": 0.666,
+     "p95_diff_pct": 10.78,
+     "within_5pct": 89.19,
+     "median_if_shifted_pct": [
+      2.18,
+      3.09
+     ],
+     "aligned": true
+    },
+    "withheld": 62,
+    "flagged": 176
+   },
+   "zrx": {
+    "defillama": {
+     "dates": 3337,
+     "median_diff_pct": 0.234,
+     "p95_diff_pct": 2.0,
+     "within_5pct": 98.08,
+     "median_if_shifted_pct": [
+      2.93,
+      2.99
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2995,
+     "median_diff_pct": 0.192,
+     "p95_diff_pct": 1.0,
+     "within_5pct": 99.93,
+     "median_if_shifted_pct": [
+      2.82,
+      2.87
+     ],
+     "aligned": true
+    },
+    "withheld": 8,
+    "flagged": 24
+   },
+   "knc": {
+    "defillama": {
+     "dates": 2010,
+     "median_diff_pct": 0.146,
+     "p95_diff_pct": 0.88,
+     "within_5pct": 99.7,
+     "median_if_shifted_pct": [
+      2.39,
+      2.47
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2024,
+     "median_diff_pct": 0.195,
+     "p95_diff_pct": 0.94,
+     "within_5pct": 99.7,
+     "median_if_shifted_pct": [
+      2.41,
+      2.45
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "lrc": {
+    "defillama": {
+     "dates": 3212,
+     "median_diff_pct": 0.202,
+     "p95_diff_pct": 1.88,
+     "within_5pct": 97.91,
+     "median_if_shifted_pct": [
+      2.92,
+      3.0
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2153,
+     "median_diff_pct": 0.2,
+     "p95_diff_pct": 0.94,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.81,
+      2.78
+     ],
+     "aligned": true
+    },
+    "withheld": 11,
+    "flagged": 31
+   },
+   "omg": {
+    "defillama": {
+     "dates": 3389,
+     "median_diff_pct": 0.282,
+     "p95_diff_pct": 3.62,
+     "within_5pct": 96.11,
+     "median_if_shifted_pct": [
+      2.41,
+      2.82
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1045,
+     "median_diff_pct": 0.238,
+     "p95_diff_pct": 1.15,
+     "within_5pct": 99.9,
+     "median_if_shifted_pct": [
+      3.3,
+      3.43
+     ],
+     "aligned": true
+    },
+    "withheld": 13,
+    "flagged": 48
+   },
+   "storj": {
+    "defillama": {
+     "dates": 3269,
+     "median_diff_pct": 0.296,
+     "p95_diff_pct": 2.41,
+     "within_5pct": 97.31,
+     "median_if_shifted_pct": [
+      2.91,
+      3.01
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2014,
+     "median_diff_pct": 0.218,
+     "p95_diff_pct": 1.11,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.8,
+      2.85
+     ],
+     "aligned": true
+    },
+    "withheld": 15,
+    "flagged": 35
+   },
+   "ankr": {
+    "defillama": {
+     "dates": 2724,
+     "median_diff_pct": 0.289,
+     "p95_diff_pct": 2.93,
+     "within_5pct": 97.5,
+     "median_if_shifted_pct": [
+      2.84,
+      2.9
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2100,
+     "median_diff_pct": 0.193,
+     "p95_diff_pct": 0.82,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.52,
+      2.54
+     ],
+     "aligned": true
+    },
+    "withheld": 14,
+    "flagged": 22
+   },
+   "ocean": {
+    "defillama": {
+     "dates": 2687,
+     "median_diff_pct": 0.244,
+     "p95_diff_pct": 1.65,
+     "within_5pct": 99.03,
+     "median_if_shifted_pct": [
+      3.17,
+      3.14
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1568,
+     "median_diff_pct": 0.24,
+     "p95_diff_pct": 1.33,
+     "within_5pct": 99.68,
+     "median_if_shifted_pct": [
+      2.44,
+      2.47
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 6
+   },
+   "fet": {
+    "defillama": {
+     "dates": 2836,
+     "median_diff_pct": 0.219,
+     "p95_diff_pct": 1.34,
+     "within_5pct": 99.44,
+     "median_if_shifted_pct": [
+      3.66,
+      3.62
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1976,
+     "median_diff_pct": 0.197,
+     "p95_diff_pct": 0.9,
+     "within_5pct": 99.9,
+     "median_if_shifted_pct": [
+      3.38,
+      3.44
+     ],
+     "aligned": true
+    },
+    "withheld": 1,
+    "flagged": 3
+   },
+   "rsr": {
+    "defillama": {
+     "dates": 2648,
+     "median_diff_pct": 0.192,
+     "p95_diff_pct": 1.69,
+     "within_5pct": 99.58,
+     "median_if_shifted_pct": [
+      3.61,
+      3.53
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 611,
+     "median_diff_pct": 0.198,
+     "p95_diff_pct": 0.82,
+     "within_5pct": 99.84,
+     "median_if_shifted_pct": [
+      2.96,
+      3.04
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "band": {
+    "defillama": {
+     "dates": 2524,
+     "median_diff_pct": 0.181,
+     "p95_diff_pct": 0.99,
+     "within_5pct": 99.88,
+     "median_if_shifted_pct": [
+      3.04,
+      3.09
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2326,
+     "median_diff_pct": 0.232,
+     "p95_diff_pct": 0.99,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      2.95,
+      2.96
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "uma": {
+    "defillama": {
+     "dates": 2286,
+     "median_diff_pct": 0.183,
+     "p95_diff_pct": 0.84,
+     "within_5pct": 99.96,
+     "median_if_shifted_pct": [
+      2.55,
+      2.53
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2298,
+     "median_diff_pct": 0.193,
+     "p95_diff_pct": 0.92,
+     "within_5pct": 99.87,
+     "median_if_shifted_pct": [
+      2.57,
+      2.58
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "hot": {
+    "defillama": {
+     "dates": 3045,
+     "median_diff_pct": 0.337,
+     "p95_diff_pct": 3.93,
+     "within_5pct": 96.68,
+     "median_if_shifted_pct": [
+      2.81,
+      2.88
+     ],
+     "aligned": true
+    },
+    "withheld": 1,
+    "flagged": 21
+   },
+   "celo": {
+    "defillama": {
+     "dates": 2293,
+     "median_diff_pct": 0.178,
+     "p95_diff_pct": 0.93,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      2.83,
+      2.88
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "one": {
+    "defillama": {
+     "dates": 2629,
+     "median_diff_pct": 0.207,
+     "p95_diff_pct": 1.39,
+     "within_5pct": 99.13,
+     "median_if_shifted_pct": [
+      3.32,
+      3.31
+     ],
+     "aligned": true
+    },
+    "withheld": 1,
+    "flagged": 7
+   },
+   "rose": {
+    "defillama": {
+     "dates": 2190,
+     "median_diff_pct": 0.15,
+     "p95_diff_pct": 0.86,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.24,
+      3.24
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1703,
+     "median_diff_pct": 0.174,
+     "p95_diff_pct": 0.76,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.87,
+      2.92
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "ar": {
+    "defillama": {
+     "dates": 2313,
+     "median_diff_pct": 0.173,
+     "p95_diff_pct": 1.15,
+     "within_5pct": 99.78,
+     "median_if_shifted_pct": [
+      3.46,
+      3.48
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "hnt": {
+    "defillama": {
+     "dates": 2286,
+     "median_diff_pct": 0.22,
+     "p95_diff_pct": 1.29,
+     "within_5pct": 99.65,
+     "median_if_shifted_pct": [
+      3.27,
+      3.24
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1261,
+     "median_diff_pct": 0.255,
+     "p95_diff_pct": 1.15,
+     "within_5pct": 99.84,
+     "median_if_shifted_pct": [
+      2.96,
+      2.94
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "stx": {
+    "defillama": {
+     "dates": 2547,
+     "median_diff_pct": 0.261,
+     "p95_diff_pct": 1.74,
+     "within_5pct": 99.65,
+     "median_if_shifted_pct": [
+      3.03,
+      3.1
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1799,
+     "median_diff_pct": 0.194,
+     "p95_diff_pct": 0.93,
+     "within_5pct": 99.83,
+     "median_if_shifted_pct": [
+      2.73,
+      2.82
+     ],
+     "aligned": true
+    },
+    "withheld": 2,
+    "flagged": 0
+   },
+   "flow": {
+    "defillama": {
+     "dates": 2132,
+     "median_diff_pct": 0.194,
+     "p95_diff_pct": 1.97,
+     "within_5pct": 98.03,
+     "median_if_shifted_pct": [
+      2.72,
+      2.68
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1680,
+     "median_diff_pct": 0.189,
+     "p95_diff_pct": 1.08,
+     "within_5pct": 98.81,
+     "median_if_shifted_pct": [
+      2.5,
+      2.5
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 4
+   },
+   "mina": {
+    "defillama": {
+     "dates": 2017,
+     "median_diff_pct": 0.149,
+     "p95_diff_pct": 0.71,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.87,
+      2.86
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1723,
+     "median_diff_pct": 0.203,
+     "p95_diff_pct": 0.83,
+     "within_5pct": 99.77,
+     "median_if_shifted_pct": [
+      2.7,
+      2.72
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "imx": {
+    "defillama": {
+     "dates": 1867,
+     "median_diff_pct": 0.146,
+     "p95_diff_pct": 0.65,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.14,
+      3.15
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1841,
+     "median_diff_pct": 0.173,
+     "p95_diff_pct": 0.84,
+     "within_5pct": 99.89,
+     "median_if_shifted_pct": [
+      3.08,
+      3.14
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "gmt": {
+    "defillama": {
+     "dates": 1641,
+     "median_diff_pct": 0.134,
+     "p95_diff_pct": 0.8,
+     "within_5pct": 99.45,
+     "median_if_shifted_pct": [
+      2.61,
+      2.6
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1646,
+     "median_diff_pct": 0.2,
+     "p95_diff_pct": 1.19,
+     "within_5pct": 99.45,
+     "median_if_shifted_pct": [
+      2.64,
+      2.65
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "ape": {
+    "defillama": {
+     "dates": 1731,
+     "median_diff_pct": 0.141,
+     "p95_diff_pct": 0.61,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.74,
+      2.75
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1735,
+     "median_diff_pct": 0.183,
+     "p95_diff_pct": 0.77,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.77,
+      2.76
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "jasmy": {
+    "defillama": {
+     "dates": 2017,
+     "median_diff_pct": 0.163,
+     "p95_diff_pct": 1.03,
+     "within_5pct": 99.85,
+     "median_if_shifted_pct": [
+      3.16,
+      3.14
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1904,
+     "median_diff_pct": 0.206,
+     "p95_diff_pct": 1.01,
+     "within_5pct": 99.68,
+     "median_if_shifted_pct": [
+      3.02,
+      3.14
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "blur": {
+    "defillama": {
+     "dates": 1407,
+     "median_diff_pct": 0.128,
+     "p95_diff_pct": 0.57,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.07,
+      3.01
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1409,
+     "median_diff_pct": 0.21,
+     "p95_diff_pct": 1.0,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.03,
+      2.99
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "pepe": {
+    "defillama": {
+     "dates": 1225,
+     "median_diff_pct": 0.157,
+     "p95_diff_pct": 0.63,
+     "within_5pct": 99.92,
+     "median_if_shifted_pct": [
+      3.23,
+      3.27
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 771,
+     "median_diff_pct": 0.173,
+     "p95_diff_pct": 0.7,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.77,
+      2.8
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "bonk": {
+    "defillama": {
+     "dates": 1451,
+     "median_diff_pct": 0.172,
+     "p95_diff_pct": 0.78,
+     "within_5pct": 99.93,
+     "median_if_shifted_pct": [
+      3.7,
+      3.73
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1106,
+     "median_diff_pct": 0.2,
+     "p95_diff_pct": 0.84,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      3.57,
+      3.58
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "wif": {
+    "defillama": {
+     "dates": 1101,
+     "median_diff_pct": 0.16,
+     "p95_diff_pct": 0.78,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      3.89,
+      3.87
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 771,
+     "median_diff_pct": 0.211,
+     "p95_diff_pct": 0.78,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.21,
+      3.24
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "floki": {
+    "defillama": {
+     "dates": 1801,
+     "median_diff_pct": 0.152,
+     "p95_diff_pct": 1.04,
+     "within_5pct": 99.94,
+     "median_if_shifted_pct": [
+      2.99,
+      3.05
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 763,
+     "median_diff_pct": 0.18,
+     "p95_diff_pct": 0.67,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.74,
+      2.72
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "brett": {
+    "defillama": {
+     "dates": 919,
+     "median_diff_pct": 0.184,
+     "p95_diff_pct": 0.72,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.71,
+      3.86
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "popcat": {
+    "defillama": {
+     "dates": 918,
+     "median_diff_pct": 0.172,
+     "p95_diff_pct": 0.88,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.99,
+      4.01
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 679,
+     "median_diff_pct": 0.21,
+     "p95_diff_pct": 0.86,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.28,
+      3.29
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "mog": {
+    "defillama": {
+     "dates": 920,
+     "median_diff_pct": 0.242,
+     "p95_diff_pct": 1.05,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.9,
+      3.88
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 734,
+     "median_diff_pct": 1.212,
+     "p95_diff_pct": 7.06,
+     "within_5pct": 85.97,
+     "median_if_shifted_pct": [
+      4.62,
+      4.42
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "turbo": {
+    "defillama": {
+     "dates": 1328,
+     "median_diff_pct": 0.187,
+     "p95_diff_pct": 1.03,
+     "within_5pct": 99.77,
+     "median_if_shifted_pct": [
+      3.87,
+      3.79
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 743,
+     "median_diff_pct": 0.207,
+     "p95_diff_pct": 0.82,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.1,
+      3.06
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "pengu": {
+    "defillama": {
+     "dates": 699,
+     "median_diff_pct": 0.152,
+     "p95_diff_pct": 0.72,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.5,
+      3.57
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 679,
+     "median_diff_pct": 0.181,
+     "p95_diff_pct": 0.76,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.46,
+      3.51
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "trump": {
+    "defillama": {
+     "dates": 705,
+     "median_diff_pct": 0.097,
+     "p95_diff_pct": 0.61,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.46,
+      2.38
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 702,
+     "median_diff_pct": 0.162,
+     "p95_diff_pct": 0.66,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.42,
+      2.37
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "melania": {
+    "defillama": {
+     "dates": 696,
+     "median_diff_pct": 0.137,
+     "p95_diff_pct": 0.56,
+     "within_5pct": 99.86,
+     "median_if_shifted_pct": [
+      2.39,
+      2.35
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "fartcoin": {
+    "defillama": {
+     "dates": 741,
+     "median_diff_pct": 0.226,
+     "p95_diff_pct": 1.3,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      4.55,
+      4.67
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 560,
+     "median_diff_pct": 0.222,
+     "p95_diff_pct": 1.15,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.72,
+      3.76
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "pnut": {
+    "defillama": {
+     "dates": 741,
+     "median_diff_pct": 0.129,
+     "p95_diff_pct": 0.66,
+     "within_5pct": 99.33,
+     "median_if_shifted_pct": [
+      3.27,
+      3.3
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 709,
+     "median_diff_pct": 0.2,
+     "p95_diff_pct": 0.99,
+     "within_5pct": 99.15,
+     "median_if_shifted_pct": [
+      3.2,
+      3.27
+     ],
+     "aligned": true
+    },
+    "withheld": 1,
+    "flagged": 0
+   },
+   "bome": {
+    "defillama": {
+     "dates": 1000,
+     "median_diff_pct": 0.142,
+     "p95_diff_pct": 0.61,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.61,
+      3.6
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "spx": {
+    "defillama": {
+     "dates": 774,
+     "median_diff_pct": 0.188,
+     "p95_diff_pct": 0.81,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      4.16,
+      4.22
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 471,
+     "median_diff_pct": 0.202,
+     "p95_diff_pct": 0.75,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.57,
+      3.52
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "wld": {
+    "defillama": {
+     "dates": 1249,
+     "median_diff_pct": 0.168,
+     "p95_diff_pct": 0.62,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.62,
+      3.69
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 603,
+     "median_diff_pct": 0.175,
+     "p95_diff_pct": 0.77,
+     "within_5pct": 99.83,
+     "median_if_shifted_pct": [
+      3.21,
+      3.09
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "tia": {
+    "defillama": {
+     "dates": 1150,
+     "median_diff_pct": 0.16,
+     "p95_diff_pct": 0.64,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.4,
+      3.38
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1149,
+     "median_diff_pct": 0.189,
+     "p95_diff_pct": 0.75,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      3.38,
+      3.36
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "sei": {
+    "defillama": {
+     "dates": 1225,
+     "median_diff_pct": 0.141,
+     "p95_diff_pct": 0.76,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.02,
+      3.05
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1225,
+     "median_diff_pct": 0.166,
+     "p95_diff_pct": 0.72,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.03,
+      3.09
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "pyth": {
+    "defillama": {
+     "dates": 1128,
+     "median_diff_pct": 0.139,
+     "p95_diff_pct": 0.56,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.24,
+      3.25
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 672,
+     "median_diff_pct": 0.172,
+     "p95_diff_pct": 0.65,
+     "within_5pct": 99.85,
+     "median_if_shifted_pct": [
+      2.93,
+      2.98
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "jup": {
+    "defillama": {
+     "dates": 1057,
+     "median_diff_pct": 0.126,
+     "p95_diff_pct": 0.57,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.39,
+      3.37
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "jto": {
+    "defillama": {
+     "dates": 1111,
+     "median_diff_pct": 0.178,
+     "p95_diff_pct": 0.64,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.44,
+      3.49
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1113,
+     "median_diff_pct": 0.198,
+     "p95_diff_pct": 0.78,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.43,
+      3.44
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "ray": {
+    "defillama": {
+     "dates": 2117,
+     "median_diff_pct": 0.168,
+     "p95_diff_pct": 0.82,
+     "within_5pct": 99.57,
+     "median_if_shifted_pct": [
+      3.36,
+      3.41
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 344,
+     "median_diff_pct": 0.289,
+     "p95_diff_pct": 1.16,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.54,
+      2.56
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 5
+   },
+   "orca": {
+    "defillama": {
+     "dates": 1895,
+     "median_diff_pct": 0.233,
+     "p95_diff_pct": 1.6,
+     "within_5pct": 99.74,
+     "median_if_shifted_pct": [
+      2.52,
+      2.53
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1787,
+     "median_diff_pct": 0.276,
+     "p95_diff_pct": 1.56,
+     "within_5pct": 99.83,
+     "median_if_shifted_pct": [
+      2.48,
+      2.56
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "w": {
+    "defillama": {
+     "dates": 978,
+     "median_diff_pct": 0.145,
+     "p95_diff_pct": 0.59,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.38,
+      3.43
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 540,
+     "median_diff_pct": 0.188,
+     "p95_diff_pct": 0.69,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.13,
+      3.27
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "strk": {
+    "defillama": {
+     "dates": 1036,
+     "median_diff_pct": 0.137,
+     "p95_diff_pct": 0.6,
+     "within_5pct": 99.9,
+     "median_if_shifted_pct": [
+      3.36,
+      3.31
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1037,
+     "median_diff_pct": 0.28,
+     "p95_diff_pct": 1.59,
+     "within_5pct": 99.9,
+     "median_if_shifted_pct": [
+      3.36,
+      3.41
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "zk": {
+    "defillama": {
+     "dates": 919,
+     "median_diff_pct": 0.136,
+     "p95_diff_pct": 0.57,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.18,
+      3.14
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 820,
+     "median_diff_pct": 0.193,
+     "p95_diff_pct": 0.76,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.12,
+      3.16
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "zro": {
+    "defillama": {
+     "dates": 912,
+     "median_diff_pct": 0.167,
+     "p95_diff_pct": 0.61,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.33,
+      3.27
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 912,
+     "median_diff_pct": 0.205,
+     "p95_diff_pct": 0.73,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.36,
+      3.34
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "eigen": {
+    "defillama": {
+     "dates": 813,
+     "median_diff_pct": 0.178,
+     "p95_diff_pct": 0.65,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.64,
+      3.72
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 814,
+     "median_diff_pct": 0.218,
+     "p95_diff_pct": 0.85,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.71,
+      3.7
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "ethfi": {
+    "defillama": {
+     "dates": 980,
+     "median_diff_pct": 0.166,
+     "p95_diff_pct": 0.7,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.44,
+      3.49
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 686,
+     "median_diff_pct": 0.186,
+     "p95_diff_pct": 0.8,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.15,
+      3.05
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "ena": {
+    "defillama": {
+     "dates": 980,
+     "median_diff_pct": 0.159,
+     "p95_diff_pct": 0.67,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.91,
+      3.84
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 567,
+     "median_diff_pct": 0.17,
+     "p95_diff_pct": 0.73,
+     "within_5pct": 99.82,
+     "median_if_shifted_pct": [
+      3.45,
+      3.39
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "ondo": {
+    "defillama": {
+     "dates": 1071,
+     "median_diff_pct": 0.15,
+     "p95_diff_pct": 0.69,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.03,
+      2.99
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1067,
+     "median_diff_pct": 0.164,
+     "p95_diff_pct": 0.8,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      3.0,
+      3.03
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "pendle": {
+    "defillama": {
+     "dates": 1879,
+     "median_diff_pct": 0.216,
+     "p95_diff_pct": 1.89,
+     "within_5pct": 99.68,
+     "median_if_shifted_pct": [
+      3.44,
+      3.46
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 637,
+     "median_diff_pct": 0.171,
+     "p95_diff_pct": 0.68,
+     "within_5pct": 99.84,
+     "median_if_shifted_pct": [
+      2.96,
+      3.11
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "render": {
+    "defillama": {
+     "dates": 920,
+     "median_diff_pct": 0.159,
+     "p95_diff_pct": 0.73,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.0,
+      2.99
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 920,
+     "median_diff_pct": 0.186,
+     "p95_diff_pct": 0.66,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.94,
+      3.04
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "tao": {
+    "defillama": {
+     "dates": 1392,
+     "median_diff_pct": 0.182,
+     "p95_diff_pct": 1.04,
+     "within_5pct": 99.86,
+     "median_if_shifted_pct": [
+      3.31,
+      3.13
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 672,
+     "median_diff_pct": 0.181,
+     "p95_diff_pct": 0.76,
+     "within_5pct": 99.4,
+     "median_if_shifted_pct": [
+      2.71,
+      2.7
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "kas": {
+    "defillama": {
+     "dates": 1532,
+     "median_diff_pct": 0.17,
+     "p95_diff_pct": 1.16,
+     "within_5pct": 99.87,
+     "median_if_shifted_pct": [
+      2.91,
+      2.88
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "hype": {
+    "defillama": {
+     "dates": 740,
+     "median_diff_pct": 0.161,
+     "p95_diff_pct": 0.66,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.06,
+      3.09
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 322,
+     "median_diff_pct": 0.142,
+     "p95_diff_pct": 0.59,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.45,
+      2.43
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "virtual": {
+    "defillama": {
+     "dates": 741,
+     "median_diff_pct": 0.211,
+     "p95_diff_pct": 0.92,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.68,
+      3.72
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 239,
+     "median_diff_pct": 0.168,
+     "p95_diff_pct": 0.64,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.77,
+      2.66
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "aero": {
+    "defillama": {
+     "dates": 980,
+     "median_diff_pct": 0.221,
+     "p95_diff_pct": 0.9,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.51,
+      3.63
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 980,
+     "median_diff_pct": 0.171,
+     "p95_diff_pct": 0.8,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.5,
+      3.57
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "morpho": {
+    "defillama": {
+     "dates": 741,
+     "median_diff_pct": 0.147,
+     "p95_diff_pct": 0.64,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.73,
+      2.86
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 665,
+     "median_diff_pct": 0.171,
+     "p95_diff_pct": 0.65,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.66,
+      2.81
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "mnt": {
+    "defillama": {
+     "dates": 1225,
+     "median_diff_pct": 0.094,
+     "p95_diff_pct": 0.52,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.21,
+      2.19
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "okb": {
+    "defillama": {
+     "dates": 2405,
+     "median_diff_pct": 0.118,
+     "p95_diff_pct": 0.81,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      1.69,
+      1.71
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "leo": {
+    "defillama": {
+     "dates": 1818,
+     "median_diff_pct": 0.148,
+     "p95_diff_pct": 0.84,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      0.76,
+      0.74
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "cro": {
+    "defillama": {
+     "dates": 2784,
+     "median_diff_pct": 0.186,
+     "p95_diff_pct": 1.82,
+     "within_5pct": 99.03,
+     "median_if_shifted_pct": [
+      2.1,
+      2.11
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1877,
+     "median_diff_pct": 0.169,
+     "p95_diff_pct": 0.7,
+     "within_5pct": 99.84,
+     "median_if_shifted_pct": [
+      1.95,
+      1.95
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 4
+   },
+   "gt": {
+    "defillama": {
+     "dates": 2671,
+     "median_diff_pct": 0.147,
+     "p95_diff_pct": 0.86,
+     "within_5pct": 99.96,
+     "median_if_shifted_pct": [
+      1.42,
+      1.42
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "ftt": {
+    "defillama": {
+     "dates": 2581,
+     "median_diff_pct": 0.171,
+     "p95_diff_pct": 0.82,
+     "within_5pct": 99.88,
+     "median_if_shifted_pct": [
+      2.54,
+      2.54
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 2
+   },
+   "cel": {
+    "defillama": {
+     "dates": 2440,
+     "median_diff_pct": 0.362,
+     "p95_diff_pct": 3.09,
+     "within_5pct": 98.32,
+     "median_if_shifted_pct": [
+      3.1,
+      3.07
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 6
+   },
+   "lunc": {
+    "defillama": {
+     "dates": 2431,
+     "median_diff_pct": 0.191,
+     "p95_diff_pct": 1.32,
+     "within_5pct": 99.1,
+     "median_if_shifted_pct": [
+      2.76,
+      2.73
+     ],
+     "aligned": true
+    },
+    "withheld": 3,
+    "flagged": 4
+   },
+   "luna2": {
+    "withheld": 0,
+    "flagged": 0
+   },
+   "cake": {
+    "defillama": {
+     "dates": 2122,
+     "median_diff_pct": 0.131,
+     "p95_diff_pct": 0.54,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.24,
+      2.25
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 560,
+     "median_diff_pct": 0.14,
+     "p95_diff_pct": 0.62,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.05,
+      2.01
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "twt": {
+    "defillama": {
+     "dates": 1636,
+     "median_diff_pct": 0.122,
+     "p95_diff_pct": 0.51,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      1.97,
+      1.96
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "woo": {
+    "defillama": {
+     "dates": 2222,
+     "median_diff_pct": 0.153,
+     "p95_diff_pct": 1.16,
+     "within_5pct": 99.46,
+     "median_if_shifted_pct": [
+      3.53,
+      3.55
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "gno": {
+    "defillama": {
+     "dates": 3494,
+     "median_diff_pct": 0.281,
+     "p95_diff_pct": 4.89,
+     "within_5pct": 95.13,
+     "median_if_shifted_pct": [
+      2.11,
+      2.37
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1617,
+     "median_diff_pct": 0.303,
+     "p95_diff_pct": 1.38,
+     "within_5pct": 99.81,
+     "median_if_shifted_pct": [
+      1.81,
+      1.86
+     ],
+     "aligned": true
+    },
+    "withheld": 15,
+    "flagged": 57
+   },
+   "lpt": {
+    "defillama": {
+     "dates": 2843,
+     "median_diff_pct": 0.246,
+     "p95_diff_pct": 3.94,
+     "within_5pct": 96.34,
+     "median_if_shifted_pct": [
+      3.12,
+      3.2
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2009,
+     "median_diff_pct": 0.227,
+     "p95_diff_pct": 0.95,
+     "within_5pct": 99.8,
+     "median_if_shifted_pct": [
+      2.84,
+      2.86
+     ],
+     "aligned": true
+    },
+    "withheld": 6,
+    "flagged": 17
+   },
+   "mask": {
+    "defillama": {
+     "dates": 2106,
+     "median_diff_pct": 0.164,
+     "p95_diff_pct": 0.87,
+     "within_5pct": 99.86,
+     "median_if_shifted_pct": [
+      2.79,
+      2.8
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1988,
+     "median_diff_pct": 0.266,
+     "p95_diff_pct": 1.34,
+     "within_5pct": 99.75,
+     "median_if_shifted_pct": [
+      2.76,
+      2.79
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "ssv": {
+    "defillama": {
+     "dates": 1886,
+     "median_diff_pct": 0.169,
+     "p95_diff_pct": 0.87,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.25,
+      3.23
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "rpl": {
+    "defillama": {
+     "dates": 1538,
+     "median_diff_pct": 0.137,
+     "p95_diff_pct": 1.37,
+     "within_5pct": 99.35,
+     "median_if_shifted_pct": [
+      2.68,
+      2.73
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1475,
+     "median_diff_pct": 0.237,
+     "p95_diff_pct": 1.12,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.71,
+      2.71
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "ordi": {
+    "defillama": {
+     "dates": 1324,
+     "median_diff_pct": 0.154,
+     "p95_diff_pct": 0.65,
+     "within_5pct": 99.85,
+     "median_if_shifted_pct": [
+      3.28,
+      3.29
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "sats": {
+    "defillama": {
+     "dates": 1139,
+     "median_diff_pct": 0.165,
+     "p95_diff_pct": 0.73,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      3.24,
+      3.22
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "not": {
+    "defillama": {
+     "dates": 918,
+     "median_diff_pct": 0.141,
+     "p95_diff_pct": 0.59,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.82,
+      2.88
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "ip": {
+    "defillama": {
+     "dates": 635,
+     "median_diff_pct": 0.163,
+     "p95_diff_pct": 0.87,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.91,
+      2.91
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 557,
+     "median_diff_pct": 0.223,
+     "p95_diff_pct": 1.03,
+     "within_5pct": 99.82,
+     "median_if_shifted_pct": [
+      2.79,
+      2.84
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "bera": {
+    "defillama": {
+     "dates": 635,
+     "median_diff_pct": 0.149,
+     "p95_diff_pct": 0.61,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.3,
+      3.28
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 636,
+     "median_diff_pct": 0.198,
+     "p95_diff_pct": 0.73,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.3,
+      3.26
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "kaito": {
+    "defillama": {
+     "dates": 636,
+     "median_diff_pct": 0.142,
+     "p95_diff_pct": 0.67,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.1,
+      3.12
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 636,
+     "median_diff_pct": 0.191,
+     "p95_diff_pct": 0.74,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.12,
+      3.14
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "move": {
+    "defillama": {
+     "dates": 740,
+     "median_diff_pct": 0.15,
+     "p95_diff_pct": 0.64,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.97,
+      2.89
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 154,
+     "median_diff_pct": 0.242,
+     "p95_diff_pct": 0.99,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      4.22,
+      4.12
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "wal": {
+    "defillama": {
+     "dates": 588,
+     "median_diff_pct": 0.13,
+     "p95_diff_pct": 0.48,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.79,
+      2.84
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 316,
+     "median_diff_pct": 0.286,
+     "p95_diff_pct": 1.36,
+     "within_5pct": 99.68,
+     "median_if_shifted_pct": [
+      2.65,
+      2.71
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "pump": {
+    "defillama": {
+     "dates": 528,
+     "median_diff_pct": 0.21,
+     "p95_diff_pct": 0.82,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      4.35,
+      4.25
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 527,
+     "median_diff_pct": 0.224,
+     "p95_diff_pct": 0.97,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      4.34,
+      4.25
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "xpl": {
+    "defillama": {
+     "dates": 455,
+     "median_diff_pct": 0.176,
+     "p95_diff_pct": 0.77,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.76,
+      3.94
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 387,
+     "median_diff_pct": 0.185,
+     "p95_diff_pct": 0.77,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.52,
+      3.54
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "wlfi": {
+    "defillama": {
+     "dates": 479,
+     "median_diff_pct": 0.11,
+     "p95_diff_pct": 0.49,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      1.83,
+      1.89
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 479,
+     "median_diff_pct": 0.141,
+     "p95_diff_pct": 0.63,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      1.88,
+      1.92
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "mon": {
+    "defillama": {
+     "dates": 395,
+     "median_diff_pct": 0.173,
+     "p95_diff_pct": 0.84,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.36,
+      3.48
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 395,
+     "median_diff_pct": 0.182,
+     "p95_diff_pct": 1.03,
+     "within_5pct": 99.75,
+     "median_if_shifted_pct": [
+      3.36,
+      3.52
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "aster": {
+    "defillama": {
+     "dates": 454,
+     "median_diff_pct": 0.108,
+     "p95_diff_pct": 0.56,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      1.82,
+      1.78
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 399,
+     "median_diff_pct": 0.135,
+     "p95_diff_pct": 0.52,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      1.41,
+      1.58
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "zora": {
+    "defillama": {
+     "dates": 588,
+     "median_diff_pct": 0.14,
+     "p95_diff_pct": 0.83,
+     "within_5pct": 99.83,
+     "median_if_shifted_pct": [
+      3.12,
+      3.13
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 589,
+     "median_diff_pct": 0.209,
+     "p95_diff_pct": 1.24,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.1,
+      3.16
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "vvv": {
+    "defillama": {
+     "dates": 635,
+     "median_diff_pct": 0.192,
+     "p95_diff_pct": 0.73,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.74,
+      3.76
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 636,
+     "median_diff_pct": 0.278,
+     "p95_diff_pct": 1.03,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.76,
+      3.78
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "snt": {
+    "defillama": {
+     "dates": 3324,
+     "median_diff_pct": 0.499,
+     "p95_diff_pct": 4.38,
+     "within_5pct": 95.79,
+     "median_if_shifted_pct": [
+      2.52,
+      2.63
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 718,
+     "median_diff_pct": 0.304,
+     "p95_diff_pct": 1.37,
+     "within_5pct": 99.72,
+     "median_if_shifted_pct": [
+      2.15,
+      2.07
+     ],
+     "aligned": true
+    },
+    "withheld": 13,
+    "flagged": 49
+   },
+   "bnt": {
+    "defillama": {
+     "dates": 3397,
+     "median_diff_pct": 0.23,
+     "p95_diff_pct": 3.8,
+     "within_5pct": 96.29,
+     "median_if_shifted_pct": [
+      2.32,
+      2.54
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2200,
+     "median_diff_pct": 0.21,
+     "p95_diff_pct": 0.8,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      2.21,
+      2.21
+     ],
+     "aligned": true
+    },
+    "withheld": 4,
+    "flagged": 40
+   },
+   "cvc": {
+    "defillama": {
+     "dates": 3328,
+     "median_diff_pct": 0.368,
+     "p95_diff_pct": 3.42,
+     "within_5pct": 96.78,
+     "median_if_shifted_pct": [
+      2.71,
+      2.95
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1877,
+     "median_diff_pct": 0.218,
+     "p95_diff_pct": 0.89,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.35,
+      2.39
+     ],
+     "aligned": true
+    },
+    "withheld": 7,
+    "flagged": 41
+   },
+   "powr": {
+    "defillama": {
+     "dates": 3274,
+     "median_diff_pct": 0.326,
+     "p95_diff_pct": 3.06,
+     "within_5pct": 97.34,
+     "median_if_shifted_pct": [
+      2.67,
+      2.78
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1861,
+     "median_diff_pct": 0.205,
+     "p95_diff_pct": 1.04,
+     "within_5pct": 99.84,
+     "median_if_shifted_pct": [
+      2.33,
+      2.41
+     ],
+     "aligned": true
+    },
+    "withheld": 13,
+    "flagged": 23
+   },
+   "ron": {
+    "defillama": {
+     "dates": 1776,
+     "median_diff_pct": 0.188,
+     "p95_diff_pct": 1.06,
+     "within_5pct": 99.94,
+     "median_if_shifted_pct": [
+      2.67,
+      2.63
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "slp": {
+    "defillama": {
+     "dates": 2207,
+     "median_diff_pct": 0.21,
+     "p95_diff_pct": 1.28,
+     "within_5pct": 99.23,
+     "median_if_shifted_pct": [
+      2.84,
+      2.83
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 4
+   },
+   "ilv": {
+    "defillama": {
+     "dates": 2085,
+     "median_diff_pct": 0.144,
+     "p95_diff_pct": 1.18,
+     "within_5pct": 99.47,
+     "median_if_shifted_pct": [
+      2.8,
+      2.85
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1533,
+     "median_diff_pct": 0.185,
+     "p95_diff_pct": 0.75,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.64,
+      2.64
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "ygg": {
+    "defillama": {
+     "dates": 1964,
+     "median_diff_pct": 0.152,
+     "p95_diff_pct": 0.77,
+     "within_5pct": 99.75,
+     "median_if_shifted_pct": [
+      3.46,
+      3.51
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "super": {
+    "defillama": {
+     "dates": 2118,
+     "median_diff_pct": 0.156,
+     "p95_diff_pct": 0.99,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      3.27,
+      3.22
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1843,
+     "median_diff_pct": 0.21,
+     "p95_diff_pct": 1.0,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.0,
+      2.97
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "trb": {
+    "defillama": {
+     "dates": 2276,
+     "median_diff_pct": 0.164,
+     "p95_diff_pct": 1.03,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      3.19,
+      3.23
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2058,
+     "median_diff_pct": 0.194,
+     "p95_diff_pct": 0.9,
+     "within_5pct": 99.76,
+     "median_if_shifted_pct": [
+      2.98,
+      3.0
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "api3": {
+    "defillama": {
+     "dates": 2192,
+     "median_diff_pct": 0.176,
+     "p95_diff_pct": 1.12,
+     "within_5pct": 99.86,
+     "median_if_shifted_pct": [
+      3.17,
+      3.14
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1841,
+     "median_diff_pct": 0.204,
+     "p95_diff_pct": 0.93,
+     "within_5pct": 99.73,
+     "median_if_shifted_pct": [
+      2.87,
+      2.91
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "skl": {
+    "defillama": {
+     "dates": 2184,
+     "median_diff_pct": 0.165,
+     "p95_diff_pct": 0.98,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      3.06,
+      3.06
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2114,
+     "median_diff_pct": 0.269,
+     "p95_diff_pct": 1.2,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      3.02,
+      3.09
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "glm": {
+    "defillama": {
+     "dates": 2195,
+     "median_diff_pct": 0.262,
+     "p95_diff_pct": 2.25,
+     "within_5pct": 99.45,
+     "median_if_shifted_pct": [
+      2.46,
+      2.45
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1751,
+     "median_diff_pct": 0.219,
+     "p95_diff_pct": 0.94,
+     "within_5pct": 99.83,
+     "median_if_shifted_pct": [
+      2.15,
+      2.2
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "xdc": {
+    "defillama": {
+     "dates": 2206,
+     "median_diff_pct": 0.216,
+     "p95_diff_pct": 2.81,
+     "within_5pct": 98.73,
+     "median_if_shifted_pct": [
+      2.03,
+      2.0
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 7
+   },
+   "qnt": {
+    "defillama": {
+     "dates": 2797,
+     "median_diff_pct": 0.191,
+     "p95_diff_pct": 3.7,
+     "within_5pct": 97.35,
+     "median_if_shifted_pct": [
+      2.71,
+      2.64
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2009,
+     "median_diff_pct": 0.167,
+     "p95_diff_pct": 0.83,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.28,
+      2.3
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 7
+   },
+   "flr": {
+    "defillama": {
+     "dates": 1439,
+     "median_diff_pct": 0.116,
+     "p95_diff_pct": 0.82,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      1.94,
+      1.9
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1350,
+     "median_diff_pct": 0.152,
+     "p95_diff_pct": 0.67,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      1.88,
+      1.92
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "astr": {
+    "defillama": {
+     "dates": 1641,
+     "median_diff_pct": 0.115,
+     "p95_diff_pct": 0.51,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.4,
+      2.38
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "glmr": {
+    "defillama": {
+     "dates": 1636,
+     "median_diff_pct": 0.132,
+     "p95_diff_pct": 0.61,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.74,
+      2.72
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "xch": {
+    "defillama": {
+     "dates": 1638,
+     "median_diff_pct": 0.172,
+     "p95_diff_pct": 1.02,
+     "within_5pct": 99.69,
+     "median_if_shifted_pct": [
+      2.0,
+      1.97
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "nexo": {
+    "defillama": {
+     "dates": 2719,
+     "median_diff_pct": 0.201,
+     "p95_diff_pct": 1.4,
+     "within_5pct": 99.74,
+     "median_if_shifted_pct": [
+      1.87,
+      1.89
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "cvx": {
+    "defillama": {
+     "dates": 2005,
+     "median_diff_pct": 0.159,
+     "p95_diff_pct": 1.9,
+     "within_5pct": 98.9,
+     "median_if_shifted_pct": [
+      3.25,
+      3.24
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1568,
+     "median_diff_pct": 0.198,
+     "p95_diff_pct": 0.75,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.86,
+      2.89
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 6
+   },
+   "fxs": {
+    "defillama": {
+     "dates": 2175,
+     "median_diff_pct": 0.195,
+     "p95_diff_pct": 2.27,
+     "within_5pct": 98.39,
+     "median_if_shifted_pct": [
+      3.03,
+      3.12
+     ],
+     "aligned": true
+    },
+    "withheld": 2,
+    "flagged": 10
+   },
+   "spell": {
+    "defillama": {
+     "dates": 1903,
+     "median_diff_pct": 0.169,
+     "p95_diff_pct": 0.96,
+     "within_5pct": 99.74,
+     "median_if_shifted_pct": [
+      2.39,
+      2.46
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1843,
+     "median_diff_pct": 0.163,
+     "p95_diff_pct": 0.77,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.29,
+      2.31
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "perp": {
+    "defillama": {
+     "dates": 2121,
+     "median_diff_pct": 0.194,
+     "p95_diff_pct": 1.11,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      3.04,
+      3.05
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1892,
+     "median_diff_pct": 0.234,
+     "p95_diff_pct": 1.35,
+     "within_5pct": 99.84,
+     "median_if_shifted_pct": [
+      2.8,
+      2.87
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "audio": {
+    "defillama": {
+     "dates": 2234,
+     "median_diff_pct": 0.179,
+     "p95_diff_pct": 1.1,
+     "within_5pct": 99.96,
+     "median_if_shifted_pct": [
+      2.65,
+      2.63
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1428,
+     "median_diff_pct": 0.199,
+     "p95_diff_pct": 0.84,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.06,
+      2.1
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "jst": {
+    "defillama": {
+     "dates": 2292,
+     "median_diff_pct": 0.121,
+     "p95_diff_pct": 1.02,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      1.85,
+      1.9
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "sun": {
+    "defillama": {
+     "dates": 2003,
+     "median_diff_pct": 0.091,
+     "p95_diff_pct": 0.54,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      1.57,
+      1.58
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "win": {
+    "defillama": {
+     "dates": 2649,
+     "median_diff_pct": 0.152,
+     "p95_diff_pct": 1.07,
+     "within_5pct": 99.28,
+     "median_if_shifted_pct": [
+      2.16,
+      2.17
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 12
+   },
+   "bttc": {
+    "defillama": {
+     "dates": 1786,
+     "median_diff_pct": 0.208,
+     "p95_diff_pct": 1.06,
+     "within_5pct": 99.78,
+     "median_if_shifted_pct": [
+      1.49,
+      1.44
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 4
+   },
+   "core": {
+    "defillama": {
+     "dates": 1413,
+     "median_diff_pct": 0.149,
+     "p95_diff_pct": 0.71,
+     "within_5pct": 99.79,
+     "median_if_shifted_pct": [
+      2.66,
+      2.66
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "metis": {
+    "defillama": {
+     "dates": 1635,
+     "median_diff_pct": 0.156,
+     "p95_diff_pct": 0.66,
+     "within_5pct": 99.94,
+     "median_if_shifted_pct": [
+      2.93,
+      2.93
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1640,
+     "median_diff_pct": 0.259,
+     "p95_diff_pct": 1.32,
+     "within_5pct": 99.76,
+     "median_if_shifted_pct": [
+      2.96,
+      2.96
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "akt": {
+    "defillama": {
+     "dates": 2095,
+     "median_diff_pct": 0.25,
+     "p95_diff_pct": 1.35,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      3.15,
+      3.25
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1010,
+     "median_diff_pct": 0.207,
+     "p95_diff_pct": 0.86,
+     "within_5pct": 99.9,
+     "median_if_shifted_pct": [
+      3.13,
+      3.19
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "ath": {
+    "defillama": {
+     "dates": 882,
+     "median_diff_pct": 0.152,
+     "p95_diff_pct": 0.74,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.97,
+      2.95
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 651,
+     "median_diff_pct": 0.226,
+     "p95_diff_pct": 0.89,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.75,
+      2.97
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "syrup": {
+    "defillama": {
+     "dates": 697,
+     "median_diff_pct": 0.148,
+     "p95_diff_pct": 0.62,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.11,
+      3.07
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 651,
+     "median_diff_pct": 0.189,
+     "p95_diff_pct": 0.74,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.01,
+      3.1
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "lqty": {
+    "defillama": {
+     "dates": 1808,
+     "median_diff_pct": 0.192,
+     "p95_diff_pct": 1.23,
+     "within_5pct": 99.39,
+     "median_if_shifted_pct": [
+      2.79,
+      2.78
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1806,
+     "median_diff_pct": 0.243,
+     "p95_diff_pct": 1.31,
+     "within_5pct": 99.72,
+     "median_if_shifted_pct": [
+      2.77,
+      2.68
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 5
+   },
+   "flux": {
+    "defillama": {
+     "dates": 2035,
+     "median_diff_pct": 0.152,
+     "p95_diff_pct": 1.1,
+     "within_5pct": 99.66,
+     "median_if_shifted_pct": [
+      3.11,
+      3.11
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "zen": {
+    "defillama": {
+     "dates": 2699,
+     "median_diff_pct": 0.179,
+     "p95_diff_pct": 1.07,
+     "within_5pct": 99.89,
+     "median_if_shifted_pct": [
+      2.83,
+      2.77
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1914,
+     "median_diff_pct": 0.212,
+     "p95_diff_pct": 0.95,
+     "within_5pct": 99.79,
+     "median_if_shifted_pct": [
+      2.68,
+      2.62
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "dent": {
+    "defillama": {
+     "dates": 3292,
+     "median_diff_pct": 0.335,
+     "p95_diff_pct": 4.17,
+     "within_5pct": 96.05,
+     "median_if_shifted_pct": [
+      3.17,
+      3.18
+     ],
+     "aligned": true
+    },
+    "withheld": 38,
+    "flagged": 26
+   },
+   "xvg": {
+    "defillama": {
+     "dates": 3354,
+     "median_diff_pct": 0.291,
+     "p95_diff_pct": 2.13,
+     "within_5pct": 97.56,
+     "median_if_shifted_pct": [
+      3.07,
+      3.23
+     ],
+     "aligned": true
+    },
+    "withheld": 14,
+    "flagged": 31
+   },
+   "steem": {
+    "defillama": {
+     "dates": 3676,
+     "median_diff_pct": 0.488,
+     "p95_diff_pct": 9.81,
+     "within_5pct": 89.31,
+     "median_if_shifted_pct": [
+      2.26,
+      2.86
+     ],
+     "aligned": true
+    },
+    "withheld": 42,
+    "flagged": 151
+   },
+   "hive": {
+    "defillama": {
+     "dates": 2390,
+     "median_diff_pct": 0.286,
+     "p95_diff_pct": 2.57,
+     "within_5pct": 98.24,
+     "median_if_shifted_pct": [
+      2.28,
+      2.36
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 11
+   },
+   "eos": {
+    "defillama": {
+     "dates": 2741,
+     "median_diff_pct": 0.179,
+     "p95_diff_pct": 1.13,
+     "within_5pct": 99.67,
+     "median_if_shifted_pct": [
+      2.29,
+      2.32
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2438,
+     "median_diff_pct": 0.161,
+     "p95_diff_pct": 0.8,
+     "within_5pct": 99.71,
+     "median_if_shifted_pct": [
+      2.23,
+      2.27
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "mkr": {
+    "defillama": {
+     "dates": 2769,
+     "median_diff_pct": 0.237,
+     "p95_diff_pct": 2.84,
+     "within_5pct": 98.01,
+     "median_if_shifted_pct": [
+      2.59,
+      2.65
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 2044,
+     "median_diff_pct": 0.183,
+     "p95_diff_pct": 0.8,
+     "within_5pct": 99.95,
+     "median_if_shifted_pct": [
+      2.51,
+      2.63
+     ],
+     "aligned": true
+    },
+    "withheld": 6,
+    "flagged": 15
+   },
+   "joe": {
+    "defillama": {
+     "dates": 1924,
+     "median_diff_pct": 0.156,
+     "p95_diff_pct": 0.92,
+     "within_5pct": 99.69,
+     "median_if_shifted_pct": [
+      3.18,
+      3.21
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "qi": {
+    "defillama": {
+     "dates": 1932,
+     "median_diff_pct": 0.143,
+     "p95_diff_pct": 1.08,
+     "within_5pct": 98.86,
+     "median_if_shifted_pct": [
+      3.06,
+      3.02
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1492,
+     "median_diff_pct": 0.202,
+     "p95_diff_pct": 0.94,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.83,
+      2.69
+     ],
+     "aligned": true
+    },
+    "withheld": 4,
+    "flagged": 5
+   },
+   "gmx": {
+    "defillama": {
+     "dates": 1742,
+     "median_diff_pct": 0.136,
+     "p95_diff_pct": 1.1,
+     "within_5pct": 99.89,
+     "median_if_shifted_pct": [
+      2.73,
+      2.74
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "coq": {
+    "withheld": 0,
+    "flagged": 0
+   },
+   "gun": {
+    "defillama": {
+     "dates": 587,
+     "median_diff_pct": 0.14,
+     "p95_diff_pct": 0.68,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.28,
+      3.33
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "beam": {
+    "defillama": {
+     "dates": 1152,
+     "median_diff_pct": 0.127,
+     "p95_diff_pct": 0.63,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      3.24,
+      3.31
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 373,
+     "median_diff_pct": 0.305,
+     "p95_diff_pct": 1.5,
+     "within_5pct": 99.73,
+     "median_if_shifted_pct": [
+      2.53,
+      2.4
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "savax": {
+    "withheld": 0,
+    "flagged": 0
+   },
+   "png": {
+    "withheld": 0,
+    "flagged": 0
+   },
+   "arena": {
+    "withheld": 0,
+    "flagged": 0
+   },
+   "black": {
+    "withheld": 0,
+    "flagged": 0
+   },
+   "alot": {
+    "withheld": 0,
+    "flagged": 0
+   },
+   "yak": {
+    "withheld": 0,
+    "flagged": 0
+   },
+   "xava": {
+    "withheld": 0,
+    "flagged": 0
+   },
+   "ket": {
+    "withheld": 0,
+    "flagged": 0
+   }
+  }
+ }
+}

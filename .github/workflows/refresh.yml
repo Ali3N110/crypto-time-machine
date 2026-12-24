@@ -1,0 +1,68 @@
+name: refresh
+on:
+  schedule:
+    - cron: "23 2 * * *"   # daily, after the UTC close
+    - cron: "23 6 * * *"   # second chance, does nothing if the first run worked
+    - cron: "23 3 1 * *"   # monthly full rebuild and audit of every date
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Download every history again and audit every date
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test the rules
+        run: python -m unittest tests.test_build
+      - name: Build data
+        id: build
+        run: |
+          set +e
+          args=""
+          if [ "${{ inputs.full }}" = "true" ] || [ "${{ github.event.schedule }}" = "23 3 1 * *" ]; then args="--full"
+          elif [ "${{ github.event_name }}" = "schedule" ]; then args="--skip-if-current"; fi
+          python scripts/build_data.py $args
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          [ $code -eq 0 ] || [ $code -eq 2 ] || [ $code -eq 3 ]
+      - name: Check the page on the new data
+        id: page
+        if: steps.build.outputs.code == '0'
+        run: |
+          if git diff --quiet -- data; then echo "nothing new"; exit 0; fi
+          node --test tests/core.test.mjs && python scripts/render.py check cards || {
+            git checkout -- data cards
+            python - <<'PY'
+          import json, datetime
+          h = json.load(open("data/health.json"))
+          h.update(status="failed", last_attempt=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), failed_checks=["The page tests failed on the new data"])
+          open("data/health.json", "w").write(json.dumps(h, indent=1) + "\n")
+          PY
+            echo "failed=1" >> "$GITHUB_OUTPUT"
+          }
+      - name: Commit only if something changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data cards
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Data to $(python -c "import json;print(json.load(open('data/health.json'))['last_close'])")"
+          git pull --rebase origin main
+          git push
+      - name: Fail loudly
+        if: steps.build.outputs.code == '2' || steps.page.outputs.failed == '1'
+        run: |
+          cat data/health.json
+          exit 1
