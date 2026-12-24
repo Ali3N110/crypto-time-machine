@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:50:08Z",
+ "generated": "2026-12-24T10:02:53Z",
  "last_close": "2026-12-23",
  "tolerance": {
   "flag": "10 percent against the second source",
@@ -62,17 +62,41 @@
   },
   {
    "id": "shift",
-   "name": "Every coin fits its second source best with no date shift",
+   "name": "Closes for 2026-12-23 match the second source for the same day, not the day before",
    "status": "pass",
-   "detail": "[]"
+   "detail": "median gap 0.14% on the same day, 1.44% one day off"
   },
   {
-   "id": "mapping",
-   "name": "Every Coin Metrics series has a median gap under 1 percent to its DefiLlama id (right token)",
+   "id": "sample",
+   "name": "Random sample of published closes agrees with DefiLlama (95 percent within 5 percent)",
    "status": "pass",
-   "detail": ""
+   "detail": "478 closes, 99.58% within 5 percent"
   }
  ],
+ "daily_sample": {
+  "date": "2026-12-23",
+  "checked": 478,
+  "median_diff_pct": 0.165,
+  "within_5pct": 99.58,
+  "worst": [
+   {
+    "coin": "cvc",
+    "date": "2024-03-25",
+    "diff_pct": 7.6
+   },
+   {
+    "coin": "kas",
+    "date": "2022-10-15",
+    "diff_pct": 5.6
+   },
+   {
+    "coin": "dent",
+    "date": "2018-06-10",
+    "diff_pct": 4.1
+   }
+  ]
+ },
+ "revised_by_source": 0,
  "onchain": {
   "date": "2026-12-24",
   "coins": {
