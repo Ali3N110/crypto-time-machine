@@ -116,16 +116,20 @@ function heads() {
   $('occ').value = S.occ || (D.occ.fixed.some(f => f.md === md()) ? 'f' + md() : '');
 }
 // Change any part of the state and redraw. Data is loaded before anything on screen changes.
+// Quick clicks are merged and only the newest one draws. The day is never touched here, because the wheel may turn meanwhile.
+let ask = {}, asked = 0;
 export async function set(p) {
   stopPlay();
-  const next = { ...S, ...p };
-  if (next.unit === next.c) next.unit = '';
-  try { await Promise.all([series(next.c), next.unit && series(next.unit)]); } catch { toast('That coin could not be loaded. Check the connection and try again'); return; }
-  Object.assign(S, next); fetchLive(); heads(); fast(); settled();
+  const my = ++asked; ask = { ...ask, ...p };
+  const next = { ...S, ...ask };
+  if (next.unit === next.c) ask.unit = next.unit = '';
+  try { await Promise.all([series(next.c), next.unit && series(next.unit)]); } catch { if (my === asked) { ask = {}; toast('That coin could not be loaded. Check the connection and try again'); } return; }
+  if (my !== asked) return;
+  Object.assign(S, ask); ask = {}; fetchLive(); heads(); fast(); settled();
 }
 export const pickCoin = (id, extra = {}) => set({ c: id, ...(S.vs && S.vs.includes(id) ? { vs: S.vs.filter(x => x !== id) } : {}), ...extra });
-let dial;
-export function turnTo(slot, ms) { stopPlay(); if (S.occ) S.occ = ''; dial.to(slot, ms); }
+let dial, wantOcc = null;      // the occasion the wheel is on its way to
+export function turnTo(slot, ms) { stopPlay(); wantOcc = null; S.occ = ''; dial.to(slot, ms); }
 
 // ---------- latest price ----------
 let liveAt = {};
@@ -221,7 +225,7 @@ async function start() {
   if (S.vs) S.vs = S.vs.filter(i => D.by[i] && i !== S.c);
   const o = occOf(); if (!o) S.occ = ''; else S.slot = K.slotOf(recent(o).slice(5));
   $('occ').append(h('optgroup', { label: 'Date moves each year' }, occ.moving.map(m => h('option', { value: m.id }, m.name))), h('optgroup', { label: 'Same date each year' }, occ.fixed.map(f => h('option', { value: 'f' + f.md }, `${f.name}, ${K.dayName(f.md)}`))));
-  dial = new Dial($('dial'), $('rim'), S.slot, s => { S.slot = s; if (S.occ) { S.occ = ''; } fast(); }, () => { heads(); settled(); });
+  dial = new Dial($('dial'), $('rim'), S.slot, s => { S.slot = s; if (S.occ) { S.occ = ''; } fast(); }, slot => { if (wantOcc && wantOcc.slot === slot) { S.occ = wantOcc.id; fast(); } wantOcc = null; heads(); settled(); });
   heads(); fast(); notes(); bind(); fetchLive();
   requestAnimationFrame(() => setTimeout(() => { later(); }, 60));
   get('data/health.json').then(x => {
@@ -234,10 +238,8 @@ const recent = o => { const t = K.iso(today()), a = Object.values(o.dates).filte
 export function pickOcc(v) {
   if (v[0] === 'f' && /^f\d\d-\d\d$/.test(v)) return turnTo(K.slotOf(v.slice(1)));
   const o = D.occ.moving.find(m => m.id === v); if (!o) return;
-  stopPlay(); S.occ = '';
-  const target = K.slotOf(recent(o).slice(5)), done = dial.onSettle;
-  dial.onSettle = () => { dial.onSettle = done; S.occ = v; fast(); heads(); settled(); };
-  dial.to(target);
+  stopPlay(); S.occ = ''; wantOcc = { id: v, slot: K.slotOf(recent(o).slice(5)) };
+  dial.to(wantOcc.slot);
 }
 function bind() {
   $('coin').onclick = $('miniCoin').onclick = () => openPicker(pickCoin, [S.c]);
