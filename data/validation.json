@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T10:02:53Z",
- "last_close": "2026-12-23",
+ "generated": "2026-12-25T09:09:47Z",
+ "last_close": "2026-12-24",
  "tolerance": {
   "flag": "10 percent against the second source",
   "withhold": "25 percent, unless Coinbase backs the primary source within 10 percent"
@@ -38,13 +38,13 @@
   },
   {
    "id": "fresh",
-   "name": "At least 95 percent of tracked coins have a close for 2026-12-23",
+   "name": "At least 95 percent of tracked coins have a close for 2026-12-24",
    "status": "pass",
-   "detail": "missing: yak"
+   "detail": "missing: alot, yak"
   },
   {
    "id": "core",
-   "name": "BTC, ETH, SOL and AVAX have a close for 2026-12-23",
+   "name": "BTC, ETH, SOL and AVAX have a close for 2026-12-24",
    "status": "pass",
    "detail": "[]"
   },
@@ -58,13 +58,13 @@
    "id": "forward",
    "name": "The data never moves backwards",
    "status": "pass",
-   "detail": "2026-12-23 to 2026-12-23"
+   "detail": "2026-12-23 to 2026-12-24"
   },
   {
    "id": "shift",
-   "name": "Closes for 2026-12-23 match the second source for the same day, not the day before",
+   "name": "Closes for 2026-12-24 match the second source for the same day, not the day before",
    "status": "pass",
-   "detail": "median gap 0.14% on the same day, 1.44% one day off"
+   "detail": "median gap 0.11% on the same day, 2.17% one day off"
   },
   {
    "id": "sample",
@@ -74,25 +74,25 @@
   }
  ],
  "daily_sample": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "checked": 478,
   "median_diff_pct": 0.165,
   "within_5pct": 99.58,
   "worst": [
    {
-    "coin": "cvc",
-    "date": "2024-03-25",
-    "diff_pct": 7.6
+    "coin": "lrc",
+    "date": "2020-11-10",
+    "diff_pct": 8.3
    },
    {
-    "coin": "kas",
-    "date": "2022-10-15",
-    "diff_pct": 5.6
+    "coin": "qi",
+    "date": "2021-09-07",
+    "diff_pct": 5.5
    },
    {
-    "coin": "dent",
-    "date": "2018-06-10",
-    "diff_pct": 4.1
+    "coin": "hive",
+    "date": "2021-06-10",
+    "diff_pct": 4.3
    }
   ]
  },
