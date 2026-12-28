@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T08:58:13Z",
- "last_close": "2026-12-26",
+ "generated": "2026-12-28T09:56:44Z",
+ "last_close": "2026-12-27",
  "tolerance": {
   "flag": "10 percent against the second source",
   "withhold": "25 percent, unless Coinbase backs the primary source within 10 percent"
@@ -38,13 +38,13 @@
   },
   {
    "id": "fresh",
-   "name": "At least 95 percent of tracked coins have a close for 2026-12-26",
+   "name": "At least 95 percent of tracked coins have a close for 2026-12-27",
    "status": "pass",
-   "detail": "missing: yak"
+   "detail": "missing: none"
   },
   {
    "id": "core",
-   "name": "BTC, ETH, SOL and AVAX have a close for 2026-12-26",
+   "name": "BTC, ETH, SOL and AVAX have a close for 2026-12-27",
    "status": "pass",
    "detail": "[]"
   },
@@ -58,41 +58,41 @@
    "id": "forward",
    "name": "The data never moves backwards",
    "status": "pass",
-   "detail": "2026-12-25 to 2026-12-26"
+   "detail": "2026-12-26 to 2026-12-27"
   },
   {
    "id": "shift",
-   "name": "Closes for 2026-12-26 match the second source for the same day, not the day before",
+   "name": "Closes for 2026-12-27 match the second source for the same day, not the day before",
    "status": "pass",
-   "detail": "median gap 0.09% on the same day, 1.97% one day off"
+   "detail": "median gap 0.21% on the same day, 2.10% one day off"
   },
   {
    "id": "sample",
    "name": "Random sample of published closes agrees with DefiLlama (95 percent within 5 percent)",
    "status": "pass",
-   "detail": "474 closes, 99.79% within 5 percent"
+   "detail": "472 closes, 99.58% within 5 percent"
   }
  ],
  "daily_sample": {
-  "date": "2026-12-26",
-  "checked": 474,
+  "date": "2026-12-27",
+  "checked": 472,
   "median_diff_pct": 0.173,
-  "within_5pct": 99.79,
+  "within_5pct": 99.58,
   "worst": [
    {
-    "coin": "sand",
-    "date": "2021-03-07",
-    "diff_pct": 5.4
+    "coin": "omg",
+    "date": "2024-09-22",
+    "diff_pct": 8.5
    },
    {
-    "coin": "one",
-    "date": "2026-09-08",
-    "diff_pct": 3.7
+    "coin": "eos",
+    "date": "2025-11-17",
+    "diff_pct": 7.9
    },
    {
-    "coin": "stx",
-    "date": "2022-01-22",
-    "diff_pct": 3.3
+    "coin": "rsr",
+    "date": "2020-10-20",
+    "diff_pct": 3.6
    }
   ]
  },

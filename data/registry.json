@@ -1,6 +1,6 @@
 {
  "rule": "price of day D = UTC daily close of D",
- "asOf": "2026-12-26",
+ "asOf": "2026-12-27",
  "coins": [
   {
    "id": "btc",
@@ -11,9 +11,9 @@
    "llamaId": "coingecko:bitcoin",
    "group": "major",
    "first": "2010-07-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 6004,
+   "days": 6005,
    "gaps": 2,
    "singleUntil": "2013-04-28"
   },
@@ -26,9 +26,9 @@
    "llamaId": "coingecko:ethereum",
    "group": "major",
    "first": "2015-08-08",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 4153,
+   "days": 4154,
    "gaps": 6,
    "singleUntil": "2015-08-09"
   },
@@ -41,9 +41,9 @@
    "llamaId": "coingecko:ripple",
    "group": "major",
    "first": "2014-08-15",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 4492,
+   "days": 4493,
    "gaps": 25
   },
   {
@@ -55,9 +55,9 @@
    "llamaId": "coingecko:binancecoin",
    "group": "major",
    "first": "2017-07-15",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3402,
+   "days": 3403,
    "gaps": 50,
    "singleUntil": "2017-09-16"
   },
@@ -70,9 +70,9 @@
    "llamaId": "coingecko:solana",
    "group": "major",
    "first": "2020-04-10",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2452,
+   "days": 2453,
    "gaps": 0
   },
   {
@@ -84,9 +84,9 @@
    "llamaId": "coingecko:dogecoin",
    "group": "major",
    "first": "2014-01-23",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 4697,
+   "days": 4698,
    "gaps": 24
   },
   {
@@ -98,9 +98,9 @@
    "llamaId": "coingecko:cardano",
    "group": "major",
    "first": "2017-12-01",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3308,
+   "days": 3309,
    "gaps": 5
   },
   {
@@ -112,9 +112,9 @@
    "llamaId": "coingecko:tron",
    "group": "major",
    "first": "2018-06-25",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3107,
+   "days": 3108,
    "gaps": 0
   },
   {
@@ -126,9 +126,9 @@
    "llamaId": "coingecko:avalanche-2",
    "group": "avalanche",
    "first": "2020-09-23",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2286,
+   "days": 2287,
    "gaps": 0
   },
   {
@@ -140,9 +140,9 @@
    "llamaId": "coingecko:chainlink",
    "group": "major",
    "first": "2017-09-29",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3367,
+   "days": 3368,
    "gaps": 9,
    "singleUntil": "2017-11-09"
   },
@@ -155,9 +155,9 @@
    "llamaId": "coingecko:stellar",
    "group": "major",
    "first": "2015-09-30",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 4076,
+   "days": 4077,
    "gaps": 30
   },
   {
@@ -169,9 +169,9 @@
    "llamaId": "coingecko:litecoin",
    "group": "major",
    "first": "2013-04-01",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 4997,
+   "days": 4998,
    "gaps": 21,
    "singleUntil": "2013-04-28"
   },
@@ -184,9 +184,9 @@
    "llamaId": "coingecko:bitcoin-cash",
    "group": "major",
    "first": "2017-08-01",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3424,
+   "days": 3425,
    "gaps": 11,
    "singleUntil": "2017-08-02"
   },
@@ -199,9 +199,9 @@
    "llamaId": "coingecko:bitcoin-cash-sv",
    "group": "major",
    "first": "2018-11-15",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2964,
+   "days": 2965,
    "gaps": 0
   },
   {
@@ -213,9 +213,9 @@
    "llamaId": "coingecko:polkadot",
    "group": "major",
    "first": "2020-08-20",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2320,
+   "days": 2321,
    "gaps": 0
   },
   {
@@ -227,9 +227,9 @@
    "llamaId": "coingecko:hedera-hashgraph",
    "group": "major",
    "first": "2019-09-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2657,
+   "days": 2658,
    "gaps": 0
   },
   {
@@ -241,9 +241,9 @@
    "llamaId": "coingecko:shiba-inu",
    "group": "meme",
    "first": "2021-05-11",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2056,
+   "days": 2057,
    "gaps": 0
   },
   {
@@ -255,9 +255,9 @@
    "llamaId": "coingecko:the-open-network",
    "group": "major",
    "first": "2022-05-05",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1697,
+   "days": 1698,
    "gaps": 0,
    "note": "The source now lists Toncoin (TON) under the name Gram."
   },
@@ -270,9 +270,9 @@
    "llamaId": "coingecko:sui",
    "group": "major",
    "first": "2023-08-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1228,
+   "days": 1229,
    "gaps": 0
   },
   {
@@ -284,9 +284,9 @@
    "llamaId": "coingecko:uniswap",
    "group": "defi",
    "first": "2020-09-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2291,
+   "days": 2292,
    "gaps": 0
   },
   {
@@ -298,9 +298,9 @@
    "llamaId": "coingecko:aave",
    "group": "defi",
    "first": "2020-10-12",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2267,
+   "days": 2268,
    "gaps": 0
   },
   {
@@ -312,9 +312,9 @@
    "llamaId": "coingecko:monero",
    "group": "major",
    "first": "2014-05-20",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 4581,
+   "days": 4582,
    "gaps": 23,
    "singleUntil": "2014-05-21"
   },
@@ -327,9 +327,9 @@
    "llamaId": "coingecko:zcash",
    "group": "major",
    "first": "2016-10-31",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3694,
+   "days": 3695,
    "gaps": 15
   },
   {
@@ -341,9 +341,9 @@
    "llamaId": "coingecko:dash",
    "group": "major",
    "first": "2014-02-08",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 4674,
+   "days": 4675,
    "gaps": 31,
    "singleUntil": "2014-02-14"
   },
@@ -356,9 +356,9 @@
    "llamaId": "coingecko:ethereum-classic",
    "group": "major",
    "first": "2016-07-27",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3788,
+   "days": 3789,
    "gaps": 17
   },
   {
@@ -370,9 +370,9 @@
    "llamaId": "coingecko:cosmos",
    "group": "major",
    "first": "2019-04-23",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2805,
+   "days": 2806,
    "gaps": 0
   },
   {
@@ -384,9 +384,9 @@
    "llamaId": "coingecko:algorand",
    "group": "major",
    "first": "2019-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2745,
+   "days": 2746,
    "gaps": 0
   },
   {
@@ -398,9 +398,9 @@
    "llamaId": "coingecko:filecoin",
    "group": "major",
    "first": "2020-10-16",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2263,
+   "days": 2264,
    "gaps": 0
   },
   {
@@ -412,9 +412,9 @@
    "llamaId": "coingecko:internet-computer",
    "group": "major",
    "first": "2021-05-11",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2056,
+   "days": 2057,
    "gaps": 0
   },
   {
@@ -426,9 +426,9 @@
    "llamaId": "coingecko:near",
    "group": "major",
    "first": "2020-10-15",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2264,
+   "days": 2265,
    "gaps": 0
   },
   {
@@ -440,9 +440,9 @@
    "llamaId": "coingecko:aptos",
    "group": "major",
    "first": "2022-10-19",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1530,
+   "days": 1531,
    "gaps": 0,
    "note": "Earlier source values predate trading and are left out."
   },
@@ -455,9 +455,9 @@
    "llamaId": "coingecko:arbitrum",
    "group": "major",
    "first": "2023-03-23",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1375,
+   "days": 1376,
    "gaps": 0
   },
   {
@@ -469,9 +469,9 @@
    "llamaId": "coingecko:optimism",
    "group": "major",
    "first": "2022-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1649,
+   "days": 1650,
    "gaps": 0
   },
   {
@@ -483,9 +483,9 @@
    "llamaId": "coingecko:polygon-ecosystem-token",
    "group": "major",
    "first": "2023-10-25",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1159,
+   "days": 1160,
    "gaps": 0,
    "note": "POL replaced MATIC 1 to 1 from September 2024. Older MATIC prices are listed under MATIC."
   },
@@ -513,9 +513,9 @@
    "llamaId": "coingecko:vechain",
    "group": "major",
    "first": "2018-07-14",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3088,
+   "days": 3089,
    "gaps": 0,
    "singleUntil": "2018-07-26"
   },
@@ -528,9 +528,9 @@
    "llamaId": "coingecko:theta-token",
    "group": "major",
    "first": "2018-01-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3265,
+   "days": 3266,
    "gaps": 1,
    "singleUntil": "2018-01-24"
   },
@@ -543,9 +543,9 @@
    "llamaId": "coingecko:tezos",
    "group": "major",
    "first": "2018-06-30",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3101,
+   "days": 3102,
    "gaps": 1
   },
   {
@@ -557,9 +557,9 @@
    "llamaId": "coingecko:decentraland",
    "group": "gaming",
    "first": "2017-10-28",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3338,
+   "days": 3339,
    "gaps": 9,
    "note": "Earlier prices have only one source and look unreliable, so they are left out."
   },
@@ -572,9 +572,9 @@
    "llamaId": "coingecko:the-sandbox",
    "group": "gaming",
    "first": "2020-08-15",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2325,
+   "days": 2326,
    "gaps": 0
   },
   {
@@ -586,9 +586,9 @@
    "llamaId": "coingecko:axie-infinity",
    "group": "gaming",
    "first": "2020-11-05",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2243,
+   "days": 2244,
    "gaps": 0
   },
   {
@@ -600,9 +600,9 @@
    "llamaId": "coingecko:gala",
    "group": "gaming",
    "first": "2021-08-13",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1962,
+   "days": 1963,
    "gaps": 0
   },
   {
@@ -614,9 +614,9 @@
    "llamaId": "coingecko:enjincoin",
    "group": "gaming",
    "first": "2017-11-02",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3330,
+   "days": 3331,
    "gaps": 12,
    "singleUntil": "2017-11-10"
   },
@@ -629,9 +629,9 @@
    "llamaId": "coingecko:chiliz",
    "group": "gaming",
    "first": "2019-09-07",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2668,
+   "days": 2669,
    "gaps": 0
   },
   {
@@ -643,9 +643,9 @@
    "llamaId": "coingecko:basic-attention-token",
    "group": "major",
    "first": "2017-10-08",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3364,
+   "days": 3365,
    "gaps": 3
   },
   {
@@ -657,9 +657,9 @@
    "llamaId": "coingecko:curve-dao-token",
    "group": "defi",
    "first": "2020-08-15",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2325,
+   "days": 2326,
    "gaps": 0
   },
   {
@@ -671,9 +671,9 @@
    "llamaId": "coingecko:compound-governance-token",
    "group": "defi",
    "first": "2020-06-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2383,
+   "days": 2384,
    "gaps": 0
   },
   {
@@ -685,9 +685,9 @@
    "llamaId": "coingecko:havven",
    "group": "defi",
    "first": "2020-04-09",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2453,
+   "days": 2454,
    "gaps": 0
   },
   {
@@ -699,9 +699,9 @@
    "llamaId": "coingecko:yearn-finance",
    "group": "defi",
    "first": "2020-07-25",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2346,
+   "days": 2347,
    "gaps": 0
   },
   {
@@ -713,9 +713,9 @@
    "llamaId": "coingecko:sushi",
    "group": "defi",
    "first": "2020-09-01",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2308,
+   "days": 2309,
    "gaps": 0
   },
   {
@@ -727,9 +727,9 @@
    "llamaId": "coingecko:balancer",
    "group": "defi",
    "first": "2020-06-25",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2376,
+   "days": 2377,
    "gaps": 0
   },
   {
@@ -741,9 +741,9 @@
    "llamaId": "coingecko:lido-dao",
    "group": "defi",
    "first": "2021-09-11",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1933,
+   "days": 1934,
    "gaps": 0
   },
   {
@@ -755,9 +755,9 @@
    "llamaId": "coingecko:1inch",
    "group": "defi",
    "first": "2020-12-26",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2192,
+   "days": 2193,
    "gaps": 0
   },
   {
@@ -769,9 +769,9 @@
    "llamaId": "coingecko:the-graph",
    "group": "major",
    "first": "2020-12-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2200,
+   "days": 2201,
    "gaps": 0,
    "singleUntil": "2020-12-19"
   },
@@ -784,9 +784,9 @@
    "llamaId": "coingecko:ethereum-name-service",
    "group": "major",
    "first": "2021-11-10",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1873,
+   "days": 1874,
    "gaps": 0
   },
   {
@@ -798,9 +798,9 @@
    "llamaId": "coingecko:thorchain",
    "group": "defi",
    "first": "2021-05-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2049,
+   "days": 2050,
    "gaps": 0
   },
   {
@@ -812,9 +812,9 @@
    "llamaId": "coingecko:injective-protocol",
    "group": "defi",
    "first": "2020-10-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2257,
+   "days": 2258,
    "gaps": 0
   },
   {
@@ -841,9 +841,9 @@
    "llamaId": "coingecko:sonic-3",
    "group": "major",
    "first": "2025-01-24",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 702,
+   "days": 703,
    "gaps": 0,
    "note": "Sonic replaced Fantom (FTM) 1 to 1 in January 2025. Older prices are listed under FTM."
   },
@@ -856,9 +856,9 @@
    "llamaId": "coingecko:elrond-erd-2",
    "group": "major",
    "first": "2020-09-04",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2305,
+   "days": 2306,
    "gaps": 0
   },
   {
@@ -870,9 +870,9 @@
    "llamaId": "coingecko:neo",
    "group": "major",
    "first": "2017-07-15",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3439,
+   "days": 3440,
    "gaps": 13
   },
   {
@@ -884,9 +884,9 @@
    "llamaId": "coingecko:gas",
    "group": "major",
    "first": "2017-08-08",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3419,
+   "days": 3420,
    "gaps": 9,
    "singleUntil": "2017-09-25"
   },
@@ -899,9 +899,9 @@
    "llamaId": "coingecko:qtum",
    "group": "major",
    "first": "2017-07-28",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3425,
+   "days": 3426,
    "gaps": 14
   },
   {
@@ -913,9 +913,9 @@
    "llamaId": "coingecko:kusama",
    "group": "major",
    "first": "2020-06-13",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2388,
+   "days": 2389,
    "gaps": 0
   },
   {
@@ -927,9 +927,9 @@
    "llamaId": "coingecko:kava",
    "group": "defi",
    "first": "2019-10-26",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2618,
+   "days": 2619,
    "gaps": 1
   },
   {
@@ -941,9 +941,9 @@
    "llamaId": "coingecko:zilliqa",
    "group": "major",
    "first": "2018-01-27",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3256,
+   "days": 3257,
    "gaps": 0,
    "singleUntil": "2018-02-11"
   },
@@ -956,9 +956,9 @@
    "llamaId": "coingecko:ontology",
    "group": "major",
    "first": "2018-03-09",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3215,
+   "days": 3216,
    "gaps": 0,
    "singleUntil": "2018-03-23"
   },
@@ -971,9 +971,9 @@
    "llamaId": "coingecko:iostoken",
    "group": "major",
    "first": "2018-01-25",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3258,
+   "days": 3259,
    "gaps": 0
   },
   {
@@ -985,9 +985,9 @@
    "llamaId": "coingecko:iota",
    "group": "major",
    "first": "2019-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2745,
+   "days": 2746,
    "gaps": 0
   },
   {
@@ -999,9 +999,9 @@
    "llamaId": "coingecko:nano",
    "group": "major",
    "first": "2019-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2741,
+   "days": 2742,
    "gaps": 4
   },
   {
@@ -1013,9 +1013,9 @@
    "llamaId": "coingecko:decred",
    "group": "major",
    "first": "2016-05-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3853,
+   "days": 3854,
    "gaps": 23
   },
   {
@@ -1027,9 +1027,9 @@
    "llamaId": "coingecko:digibyte",
    "group": "major",
    "first": "2015-02-10",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 4289,
+   "days": 4290,
    "gaps": 49
   },
   {
@@ -1041,9 +1041,9 @@
    "llamaId": "coingecko:lisk",
    "group": "major",
    "first": "2016-05-27",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3845,
+   "days": 3846,
    "gaps": 21
   },
   {
@@ -1055,9 +1055,9 @@
    "llamaId": "coingecko:ravencoin",
    "group": "major",
    "first": "2018-10-13",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2997,
+   "days": 2998,
    "gaps": 0
   },
   {
@@ -1069,9 +1069,9 @@
    "llamaId": "coingecko:siacoin",
    "group": "major",
    "first": "2015-08-26",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 4079,
+   "days": 4080,
    "gaps": 62
   },
   {
@@ -1083,9 +1083,9 @@
    "llamaId": "coingecko:0x",
    "group": "defi",
    "first": "2017-08-11",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3417,
+   "days": 3418,
    "gaps": 8,
    "singleUntil": "2017-10-17"
   },
@@ -1098,9 +1098,9 @@
    "llamaId": "coingecko:kyber-network-crystal",
    "group": "defi",
    "first": "2021-06-09",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2027,
+   "days": 2028,
    "gaps": 0,
    "note": "This is the current KNC token. The first KNC (now KNCL) was a different contract and is not joined to it."
   },
@@ -1113,9 +1113,9 @@
    "llamaId": "coingecko:loopring",
    "group": "defi",
    "first": "2017-10-30",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3334,
+   "days": 3335,
    "gaps": 11,
    "note": "Earlier prices have only one source and repeat for weeks, so they are left out."
   },
@@ -1128,9 +1128,9 @@
    "llamaId": "coingecko:omisego",
    "group": "major",
    "first": "2017-07-15",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3439,
+   "days": 3440,
    "gaps": 13,
    "singleUntil": "2017-07-16"
   },
@@ -1143,9 +1143,9 @@
    "llamaId": "coingecko:storj",
    "group": "major",
    "first": "2017-10-09",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3351,
+   "days": 3352,
    "gaps": 15
   },
   {
@@ -1157,9 +1157,9 @@
    "llamaId": "coingecko:ankr",
    "group": "major",
    "first": "2019-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2731,
+   "days": 2732,
    "gaps": 14
   },
   {
@@ -1171,9 +1171,9 @@
    "llamaId": "coingecko:ocean-protocol",
    "group": "ai",
    "first": "2019-07-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2720,
+   "days": 2721,
    "gaps": 0
   },
   {
@@ -1185,9 +1185,9 @@
    "llamaId": "coingecko:fetch-ai",
    "group": "ai",
    "first": "2019-03-01",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2857,
+   "days": 2858,
    "gaps": 1
   },
   {
@@ -1199,9 +1199,9 @@
    "llamaId": "coingecko:reserve-rights-token",
    "group": "defi",
    "first": "2019-07-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2720,
+   "days": 2721,
    "gaps": 0
   },
   {
@@ -1213,9 +1213,9 @@
    "llamaId": "coingecko:band-protocol",
    "group": "major",
    "first": "2019-09-19",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2656,
+   "days": 2657,
    "gaps": 0
   },
   {
@@ -1227,9 +1227,9 @@
    "llamaId": "coingecko:uma",
    "group": "defi",
    "first": "2020-09-08",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2301,
+   "days": 2302,
    "gaps": 0
   },
   {
@@ -1241,9 +1241,9 @@
    "llamaId": "coingecko:holotoken",
    "group": "major",
    "first": "2018-07-25",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3076,
+   "days": 3077,
    "gaps": 1
   },
   {
@@ -1255,9 +1255,9 @@
    "llamaId": "coingecko:celo",
    "group": "major",
    "first": "2020-08-20",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2320,
+   "days": 2321,
    "gaps": 0
   },
   {
@@ -1269,9 +1269,9 @@
    "llamaId": "coingecko:harmony",
    "group": "major",
    "first": "2019-06-28",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2738,
+   "days": 2739,
    "gaps": 1
   },
   {
@@ -1283,9 +1283,9 @@
    "llamaId": "coingecko:oasis-network",
    "group": "major",
    "first": "2020-11-20",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2228,
+   "days": 2229,
    "gaps": 0
   },
   {
@@ -1297,9 +1297,9 @@
    "llamaId": "coingecko:arweave",
    "group": "major",
    "first": "2020-07-28",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2343,
+   "days": 2344,
    "gaps": 0
   },
   {
@@ -1311,9 +1311,9 @@
    "llamaId": "coingecko:helium",
    "group": "major",
    "first": "2020-08-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2322,
+   "days": 2323,
    "gaps": 0
   },
   {
@@ -1325,9 +1325,9 @@
    "llamaId": "coingecko:blockstack",
    "group": "major",
    "first": "2019-11-01",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2611,
+   "days": 2612,
    "gaps": 2
   },
   {
@@ -1339,9 +1339,9 @@
    "llamaId": "coingecko:flow",
    "group": "major",
    "first": "2021-02-10",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2146,
+   "days": 2147,
    "gaps": 0
   },
   {
@@ -1353,9 +1353,9 @@
    "llamaId": "coingecko:mina-protocol",
    "group": "major",
    "first": "2021-06-01",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2035,
+   "days": 2036,
    "gaps": 0
   },
   {
@@ -1367,9 +1367,9 @@
    "llamaId": "coingecko:immutable-x",
    "group": "gaming",
    "first": "2021-11-06",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1877,
+   "days": 1878,
    "gaps": 0
   },
   {
@@ -1381,9 +1381,9 @@
    "llamaId": "coingecko:stepn",
    "group": "gaming",
    "first": "2022-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1649,
+   "days": 1650,
    "gaps": 0
   },
   {
@@ -1395,9 +1395,9 @@
    "llamaId": "coingecko:apecoin",
    "group": "gaming",
    "first": "2022-03-25",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1738,
+   "days": 1739,
    "gaps": 0
   },
   {
@@ -1409,9 +1409,9 @@
    "llamaId": "coingecko:jasmycoin",
    "group": "major",
    "first": "2021-02-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2139,
+   "days": 2140,
    "gaps": 0
   },
   {
@@ -1423,9 +1423,9 @@
    "llamaId": "coingecko:blur",
    "group": "defi",
    "first": "2023-02-14",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1412,
+   "days": 1413,
    "gaps": 0
   },
   {
@@ -1437,9 +1437,9 @@
    "llamaId": "coingecko:pepe",
    "group": "meme",
    "first": "2023-08-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1228,
+   "days": 1229,
    "gaps": 0
   },
   {
@@ -1451,9 +1451,9 @@
    "llamaId": "coingecko:bonk",
    "group": "meme",
    "first": "2023-01-03",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1454,
+   "days": 1455,
    "gaps": 0
   },
   {
@@ -1465,9 +1465,9 @@
    "llamaId": "coingecko:dogwifcoin",
    "group": "meme",
    "first": "2023-12-19",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1104,
+   "days": 1105,
    "gaps": 0
   },
   {
@@ -1479,9 +1479,9 @@
    "llamaId": "coingecko:floki",
    "group": "meme",
    "first": "2022-01-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1804,
+   "days": 1805,
    "gaps": 0
   },
   {
@@ -1493,9 +1493,9 @@
    "llamaId": "coingecko:based-brett",
    "group": "meme",
    "first": "2024-06-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 923,
+   "days": 924,
    "gaps": 0
   },
   {
@@ -1507,9 +1507,9 @@
    "llamaId": "coingecko:popcat",
    "group": "meme",
    "first": "2024-06-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 923,
+   "days": 924,
    "gaps": 0
   },
   {
@@ -1521,9 +1521,9 @@
    "llamaId": "coingecko:mog-coin",
    "group": "meme",
    "first": "2024-06-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 923,
+   "days": 924,
    "gaps": 0
   },
   {
@@ -1535,9 +1535,9 @@
    "llamaId": "coingecko:turbo",
    "group": "meme",
    "first": "2023-05-04",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1333,
+   "days": 1334,
    "gaps": 0
   },
   {
@@ -1549,9 +1549,9 @@
    "llamaId": "coingecko:pudgy-penguins",
    "group": "meme",
    "first": "2025-01-24",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 702,
+   "days": 703,
    "gaps": 0
   },
   {
@@ -1563,9 +1563,9 @@
    "llamaId": "coingecko:official-trump",
    "group": "meme",
    "first": "2025-01-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 708,
+   "days": 709,
    "gaps": 0,
    "note": "First full UTC day of trading."
   },
@@ -1578,9 +1578,9 @@
    "llamaId": "coingecko:melania-meme",
    "group": "meme",
    "first": "2025-01-24",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 702,
+   "days": 703,
    "gaps": 0
   },
   {
@@ -1592,9 +1592,9 @@
    "llamaId": "coingecko:fartcoin",
    "group": "meme",
    "first": "2024-12-13",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 744,
+   "days": 745,
    "gaps": 0
   },
   {
@@ -1606,9 +1606,9 @@
    "llamaId": "coingecko:peanut-the-squirrel",
    "group": "meme",
    "first": "2024-12-13",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 743,
+   "days": 744,
    "gaps": 1
   },
   {
@@ -1620,9 +1620,9 @@
    "llamaId": "coingecko:book-of-meme",
    "group": "meme",
    "first": "2024-03-28",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1004,
+   "days": 1005,
    "gaps": 0
   },
   {
@@ -1634,9 +1634,9 @@
    "llamaId": "coingecko:spx6900",
    "group": "meme",
    "first": "2024-11-08",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 779,
+   "days": 780,
    "gaps": 0
   },
   {
@@ -1648,9 +1648,9 @@
    "llamaId": "coingecko:worldcoin-wld",
    "group": "ai",
    "first": "2023-07-24",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1252,
+   "days": 1253,
    "gaps": 0
   },
   {
@@ -1662,9 +1662,9 @@
    "llamaId": "coingecko:celestia",
    "group": "major",
    "first": "2023-10-31",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1153,
+   "days": 1154,
    "gaps": 0
   },
   {
@@ -1676,9 +1676,9 @@
    "llamaId": "coingecko:sei-network",
    "group": "major",
    "first": "2023-08-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1228,
+   "days": 1229,
    "gaps": 0
   },
   {
@@ -1690,9 +1690,9 @@
    "llamaId": "coingecko:pyth-network",
    "group": "major",
    "first": "2023-11-20",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1133,
+   "days": 1134,
    "gaps": 0
   },
   {
@@ -1704,9 +1704,9 @@
    "llamaId": "coingecko:jupiter-exchange-solana",
    "group": "defi",
    "first": "2024-01-31",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1061,
+   "days": 1062,
    "gaps": 0
   },
   {
@@ -1718,9 +1718,9 @@
    "llamaId": "coingecko:jito-governance-token",
    "group": "defi",
    "first": "2023-12-07",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1116,
+   "days": 1117,
    "gaps": 0
   },
   {
@@ -1732,9 +1732,9 @@
    "llamaId": "coingecko:raydium",
    "group": "defi",
    "first": "2021-02-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2134,
+   "days": 2135,
    "gaps": 0
   },
   {
@@ -1746,9 +1746,9 @@
    "llamaId": "coingecko:orca",
    "group": "defi",
    "first": "2021-10-06",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1908,
+   "days": 1909,
    "gaps": 0
   },
   {
@@ -1760,9 +1760,9 @@
    "llamaId": "coingecko:wormhole",
    "group": "major",
    "first": "2024-04-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 983,
+   "days": 984,
    "gaps": 0
   },
   {
@@ -1774,9 +1774,9 @@
    "llamaId": "coingecko:starknet",
    "group": "major",
    "first": "2024-02-20",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1041,
+   "days": 1042,
    "gaps": 0,
    "note": "Earlier source values predate the token launch and are left out."
   },
@@ -1789,9 +1789,9 @@
    "llamaId": "coingecko:zksync",
    "group": "major",
    "first": "2024-06-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 923,
+   "days": 924,
    "gaps": 0,
    "note": "Earlier source values predate the token launch and are left out."
   },
@@ -1804,9 +1804,9 @@
    "llamaId": "coingecko:layerzero",
    "group": "major",
    "first": "2024-06-25",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 915,
+   "days": 916,
    "gaps": 0
   },
   {
@@ -1818,9 +1818,9 @@
    "llamaId": "coingecko:eigenlayer",
    "group": "defi",
    "first": "2024-10-01",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 817,
+   "days": 818,
    "gaps": 0
   },
   {
@@ -1832,9 +1832,9 @@
    "llamaId": "coingecko:ether-fi",
    "group": "defi",
    "first": "2024-04-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 983,
+   "days": 984,
    "gaps": 0
   },
   {
@@ -1846,9 +1846,9 @@
    "llamaId": "coingecko:ethena",
    "group": "defi",
    "first": "2024-04-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 983,
+   "days": 984,
    "gaps": 0
   },
   {
@@ -1860,9 +1860,9 @@
    "llamaId": "coingecko:ondo-finance",
    "group": "defi",
    "first": "2024-01-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1074,
+   "days": 1075,
    "gaps": 0
   },
   {
@@ -1874,9 +1874,9 @@
    "llamaId": "coingecko:pendle",
    "group": "defi",
    "first": "2021-10-27",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1887,
+   "days": 1888,
    "gaps": 0
   },
   {
@@ -1888,9 +1888,9 @@
    "llamaId": "coingecko:render-token",
    "group": "ai",
    "first": "2024-06-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 923,
+   "days": 924,
    "gaps": 0,
    "note": "This is the RENDER token. The older RNDR token was swapped 1 to 1 and is not joined to it."
   },
@@ -1903,9 +1903,9 @@
    "llamaId": "coingecko:bittensor",
    "group": "ai",
    "first": "2023-03-03",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1395,
+   "days": 1396,
    "gaps": 0,
    "note": "Earlier source values cannot be confirmed by a second source and are left out."
   },
@@ -1918,9 +1918,9 @@
    "llamaId": "coingecko:kaspa",
    "group": "major",
    "first": "2022-10-14",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1535,
+   "days": 1536,
    "gaps": 0
   },
   {
@@ -1932,9 +1932,9 @@
    "llamaId": "coingecko:hyperliquid",
    "group": "defi",
    "first": "2024-12-13",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 744,
+   "days": 745,
    "gaps": 0
   },
   {
@@ -1946,9 +1946,9 @@
    "llamaId": "coingecko:virtual-protocol",
    "group": "ai",
    "first": "2024-12-13",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 744,
+   "days": 745,
    "gaps": 0
   },
   {
@@ -1960,9 +1960,9 @@
    "llamaId": "coingecko:aerodrome-finance",
    "group": "defi",
    "first": "2024-04-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 983,
+   "days": 984,
    "gaps": 0
   },
   {
@@ -1974,9 +1974,9 @@
    "llamaId": "coingecko:morpho",
    "group": "defi",
    "first": "2024-12-13",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 744,
+   "days": 745,
    "gaps": 0
   },
   {
@@ -1988,9 +1988,9 @@
    "llamaId": "coingecko:mantle",
    "group": "major",
    "first": "2023-08-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1228,
+   "days": 1229,
    "gaps": 0
   },
   {
@@ -2002,9 +2002,9 @@
    "llamaId": "coingecko:okb",
    "group": "exchange",
    "first": "2020-04-30",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2432,
+   "days": 2433,
    "gaps": 0,
    "note": "Before May 2020 the two sources disagree too often, so that period is left out."
   },
@@ -2017,9 +2017,9 @@
    "llamaId": "coingecko:leo-token",
    "group": "exchange",
    "first": "2021-12-13",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1840,
+   "days": 1841,
    "gaps": 0
   },
   {
@@ -2031,9 +2031,9 @@
    "llamaId": "coingecko:crypto-com-chain",
    "group": "exchange",
    "first": "2019-03-20",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2839,
+   "days": 2840,
    "gaps": 0
   },
   {
@@ -2045,9 +2045,9 @@
    "llamaId": "coingecko:gatechain-token",
    "group": "exchange",
    "first": "2019-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2745,
+   "days": 2746,
    "gaps": 0
   },
   {
@@ -2059,9 +2059,9 @@
    "llamaId": "coingecko:ftx-token",
    "group": "exchange",
    "first": "2019-08-20",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "collapsed",
-   "days": 2686,
+   "days": 2687,
    "gaps": 0,
    "note": "The exchange behind FTT, FTX, filed for bankruptcy in November 2022."
   },
@@ -2074,9 +2074,9 @@
    "llamaId": "coingecko:celsius-degree-token",
    "group": "exchange",
    "first": "2019-06-13",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "collapsed",
-   "days": 2754,
+   "days": 2755,
    "gaps": 0,
    "note": "The company behind CEL, Celsius, filed for bankruptcy in July 2022."
   },
@@ -2089,9 +2089,9 @@
    "llamaId": "coingecko:terra-luna",
    "group": "major",
    "first": "2020-02-24",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "collapsed",
-   "days": 2495,
+   "days": 2496,
    "gaps": 3,
    "singleUntil": "2020-02-25",
    "note": "This is the first LUNA token, renamed Terra Classic (LUNC) after the collapse of May 2022. The new LUNA is a different token with its own page."
@@ -2105,9 +2105,9 @@
    "llamaId": "coingecko:terra-luna-2",
    "group": "major",
    "first": "2022-05-28",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "relaunched",
-   "days": 1665,
+   "days": 1666,
    "gaps": 9,
    "note": "This token launched on 28 May 2022 after the first LUNA collapsed. The first token is listed as LUNC."
   },
@@ -2120,9 +2120,9 @@
    "llamaId": "coingecko:pancakeswap-token",
    "group": "defi",
    "first": "2021-02-19",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2137,
+   "days": 2138,
    "gaps": 0
   },
   {
@@ -2134,9 +2134,9 @@
    "llamaId": "coingecko:trust-wallet-token",
    "group": "exchange",
    "first": "2022-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1649,
+   "days": 1650,
    "gaps": 0
   },
   {
@@ -2148,9 +2148,9 @@
    "llamaId": "coingecko:woo-network",
    "group": "exchange",
    "first": "2020-11-12",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2236,
+   "days": 2237,
    "gaps": 0
   },
   {
@@ -2162,9 +2162,9 @@
    "llamaId": "coingecko:gnosis",
    "group": "defi",
    "first": "2017-05-02",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3511,
+   "days": 3512,
    "gaps": 15
   },
   {
@@ -2176,9 +2176,9 @@
    "llamaId": "coingecko:livepeer",
    "group": "ai",
    "first": "2018-12-20",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2923,
+   "days": 2924,
    "gaps": 6
   },
   {
@@ -2190,9 +2190,9 @@
    "llamaId": "coingecko:mask-network",
    "group": "major",
    "first": "2021-02-25",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2131,
+   "days": 2132,
    "gaps": 0
   },
   {
@@ -2204,9 +2204,9 @@
    "llamaId": "coingecko:ssv-network",
    "group": "defi",
    "first": "2021-10-19",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1895,
+   "days": 1896,
    "gaps": 0
   },
   {
@@ -2218,9 +2218,9 @@
    "llamaId": "coingecko:rocket-pool",
    "group": "defi",
    "first": "2022-09-30",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1549,
+   "days": 1550,
    "gaps": 0
   },
   {
@@ -2232,9 +2232,9 @@
    "llamaId": "coingecko:ordinals",
    "group": "meme",
    "first": "2023-05-08",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1329,
+   "days": 1330,
    "gaps": 0
   },
   {
@@ -2246,9 +2246,9 @@
    "llamaId": "coingecko:sats-ordinals",
    "group": "meme",
    "first": "2023-11-09",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1144,
+   "days": 1145,
    "gaps": 0
   },
   {
@@ -2260,9 +2260,9 @@
    "llamaId": "coingecko:notcoin",
    "group": "meme",
    "first": "2024-06-17",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 923,
+   "days": 924,
    "gaps": 0
   },
   {
@@ -2274,9 +2274,9 @@
    "llamaId": "coingecko:story-2",
    "group": "major",
    "first": "2025-03-28",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 639,
+   "days": 640,
    "gaps": 0
   },
   {
@@ -2288,9 +2288,9 @@
    "llamaId": "coingecko:berachain-bera",
    "group": "major",
    "first": "2025-03-28",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 639,
+   "days": 640,
    "gaps": 0
   },
   {
@@ -2302,9 +2302,9 @@
    "llamaId": "coingecko:kaito",
    "group": "ai",
    "first": "2025-03-28",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 639,
+   "days": 640,
    "gaps": 0
   },
   {
@@ -2316,9 +2316,9 @@
    "llamaId": "coingecko:movement",
    "group": "major",
    "first": "2024-12-13",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 744,
+   "days": 745,
    "gaps": 0
   },
   {
@@ -2330,9 +2330,9 @@
    "llamaId": "coingecko:walrus-2",
    "group": "major",
    "first": "2025-05-14",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 592,
+   "days": 593,
    "gaps": 0
   },
   {
@@ -2344,9 +2344,9 @@
    "llamaId": "coingecko:pump-fun",
    "group": "meme",
    "first": "2025-07-14",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 531,
+   "days": 532,
    "gaps": 0
   },
   {
@@ -2358,9 +2358,9 @@
    "llamaId": "coingecko:plasma",
    "group": "major",
    "first": "2025-09-25",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 458,
+   "days": 459,
    "gaps": 0
   },
   {
@@ -2372,9 +2372,9 @@
    "llamaId": "coingecko:world-liberty-financial",
    "group": "defi",
    "first": "2025-09-01",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 482,
+   "days": 483,
    "gaps": 0
   },
   {
@@ -2386,9 +2386,9 @@
    "llamaId": "coingecko:monad",
    "group": "major",
    "first": "2025-11-24",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 398,
+   "days": 399,
    "gaps": 0,
    "note": "Earlier source values predate the token launch and are left out."
   },
@@ -2401,9 +2401,9 @@
    "llamaId": "coingecko:aster-2",
    "group": "defi",
    "first": "2025-09-26",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 457,
+   "days": 458,
    "gaps": 0
   },
   {
@@ -2415,9 +2415,9 @@
    "llamaId": "coingecko:zora",
    "group": "major",
    "first": "2025-05-14",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 592,
+   "days": 593,
    "gaps": 0
   },
   {
@@ -2429,9 +2429,9 @@
    "llamaId": "coingecko:venice-token",
    "group": "ai",
    "first": "2025-03-28",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 639,
+   "days": 640,
    "gaps": 0
   },
   {
@@ -2443,9 +2443,9 @@
    "llamaId": "coingecko:status",
    "group": "major",
    "first": "2017-06-19",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3465,
+   "days": 3466,
    "gaps": 13,
    "singleUntil": "2017-07-29"
   },
@@ -2458,9 +2458,9 @@
    "llamaId": "coingecko:bancor",
    "group": "defi",
    "first": "2017-06-27",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3466,
+   "days": 3467,
    "gaps": 4,
    "note": "The first two weeks show 4x daily swings in a single source and are left out."
   },
@@ -2473,9 +2473,9 @@
    "llamaId": "coingecko:civic",
    "group": "major",
    "first": "2017-09-11",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3387,
+   "days": 3388,
    "gaps": 7
   },
   {
@@ -2487,9 +2487,9 @@
    "llamaId": "coingecko:power-ledger",
    "group": "major",
    "first": "2017-11-02",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3329,
+   "days": 3330,
    "gaps": 13,
    "singleUntil": "2017-11-08"
   },
@@ -2502,9 +2502,9 @@
    "llamaId": "coingecko:ronin",
    "group": "gaming",
    "first": "2022-01-27",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1795,
+   "days": 1796,
    "gaps": 0
   },
   {
@@ -2516,9 +2516,9 @@
    "llamaId": "coingecko:smooth-love-potion",
    "group": "gaming",
    "first": "2020-11-11",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2237,
+   "days": 2238,
    "gaps": 0
   },
   {
@@ -2530,9 +2530,9 @@
    "llamaId": "coingecko:illuvium",
    "group": "gaming",
    "first": "2021-03-31",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2097,
+   "days": 2098,
    "gaps": 0
   },
   {
@@ -2544,9 +2544,9 @@
    "llamaId": "coingecko:yield-guild-games",
    "group": "gaming",
    "first": "2021-07-29",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1977,
+   "days": 1978,
    "gaps": 0
   },
   {
@@ -2558,9 +2558,9 @@
    "llamaId": "coingecko:superfarm",
    "group": "gaming",
    "first": "2021-02-24",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2132,
+   "days": 2133,
    "gaps": 0
   },
   {
@@ -2572,9 +2572,9 @@
    "llamaId": "coingecko:tellor",
    "group": "major",
    "first": "2020-08-27",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2313,
+   "days": 2314,
    "gaps": 0
   },
   {
@@ -2586,9 +2586,9 @@
    "llamaId": "coingecko:api3",
    "group": "major",
    "first": "2020-12-05",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2213,
+   "days": 2214,
    "gaps": 0
   },
   {
@@ -2600,9 +2600,9 @@
    "llamaId": "coingecko:skale",
    "group": "major",
    "first": "2020-12-02",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2216,
+   "days": 2217,
    "gaps": 0
   },
   {
@@ -2614,9 +2614,9 @@
    "llamaId": "coingecko:golem",
    "group": "ai",
    "first": "2020-11-30",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2218,
+   "days": 2219,
    "gaps": 0
   },
   {
@@ -2628,9 +2628,9 @@
    "llamaId": "coingecko:xdce-crowd-sale",
    "group": "major",
    "first": "2020-11-20",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2228,
+   "days": 2229,
    "gaps": 0,
    "singleUntil": "2020-11-21"
   },
@@ -2643,9 +2643,9 @@
    "llamaId": "coingecko:quant-network",
    "group": "major",
    "first": "2019-03-16",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2843,
+   "days": 2844,
    "gaps": 0
   },
   {
@@ -2657,9 +2657,9 @@
    "llamaId": "coingecko:flare-networks",
    "group": "major",
    "first": "2023-01-10",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1447,
+   "days": 1448,
    "gaps": 0
   },
   {
@@ -2671,9 +2671,9 @@
    "llamaId": "coingecko:astar",
    "group": "major",
    "first": "2022-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1649,
+   "days": 1650,
    "gaps": 0
   },
   {
@@ -2685,9 +2685,9 @@
    "llamaId": "coingecko:moonbeam",
    "group": "major",
    "first": "2022-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1649,
+   "days": 1650,
    "gaps": 0
   },
   {
@@ -2699,9 +2699,9 @@
    "llamaId": "coingecko:chia",
    "group": "major",
    "first": "2022-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1649,
+   "days": 1650,
    "gaps": 0
   },
   {
@@ -2713,9 +2713,9 @@
    "llamaId": "coingecko:nexo",
    "group": "exchange",
    "first": "2019-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2745,
+   "days": 2746,
    "gaps": 0
   },
   {
@@ -2727,9 +2727,9 @@
    "llamaId": "coingecko:convex-finance",
    "group": "defi",
    "first": "2021-06-04",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2032,
+   "days": 2033,
    "gaps": 0
   },
   {
@@ -2741,9 +2741,9 @@
    "llamaId": "coingecko:frax-share",
    "group": "defi",
    "first": "2020-12-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2194,
+   "days": 2195,
    "gaps": 2,
    "note": "The DefiLlama feed now shows this token under the ticker FRAX."
   },
@@ -2756,9 +2756,9 @@
    "llamaId": "coingecko:spell-token",
    "group": "defi",
    "first": "2021-09-24",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1920,
+   "days": 1921,
    "gaps": 0
   },
   {
@@ -2770,9 +2770,9 @@
    "llamaId": "coingecko:perpetual-protocol",
    "group": "defi",
    "first": "2021-02-04",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2152,
+   "days": 2153,
    "gaps": 0
   },
   {
@@ -2784,9 +2784,9 @@
    "llamaId": "coingecko:audius",
    "group": "major",
    "first": "2020-10-24",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2255,
+   "days": 2256,
    "gaps": 0
   },
   {
@@ -2798,9 +2798,9 @@
    "llamaId": "coingecko:just",
    "group": "defi",
    "first": "2020-08-11",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2329,
+   "days": 2330,
    "gaps": 0
   },
   {
@@ -2812,9 +2812,9 @@
    "llamaId": "coingecko:sun-token",
    "group": "defi",
    "first": "2021-06-14",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2022,
+   "days": 2023,
    "gaps": 0,
    "note": "SUN was redenominated 1 to 1,000 in June 2021. History starts after the switch so old and new units are never mixed."
   },
@@ -2827,9 +2827,9 @@
    "llamaId": "coingecko:wink",
    "group": "gaming",
    "first": "2019-08-02",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2704,
+   "days": 2705,
    "gaps": 0
   },
   {
@@ -2841,9 +2841,9 @@
    "llamaId": "coingecko:bittorrent",
    "group": "major",
    "first": "2022-01-27",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1795,
+   "days": 1796,
    "gaps": 0,
    "note": "This is the current BTTC. The first BTT was swapped 1 to 1,000 in January 2022 and is not joined to it."
   },
@@ -2856,9 +2856,9 @@
    "llamaId": "coingecko:coredaoorg",
    "group": "major",
    "first": "2023-02-08",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1418,
+   "days": 1419,
    "gaps": 0,
    "note": "Earlier source values were IOU prices before the token existed and are left out."
   },
@@ -2871,9 +2871,9 @@
    "llamaId": "coingecko:metis-token",
    "group": "major",
    "first": "2022-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1649,
+   "days": 1650,
    "gaps": 0
   },
   {
@@ -2885,9 +2885,9 @@
    "llamaId": "coingecko:akash-network",
    "group": "ai",
    "first": "2021-03-12",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2116,
+   "days": 2117,
    "gaps": 0
   },
   {
@@ -2899,9 +2899,9 @@
    "llamaId": "coingecko:aethir",
    "group": "ai",
    "first": "2024-07-24",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 886,
+   "days": 887,
    "gaps": 0
   },
   {
@@ -2913,9 +2913,9 @@
    "llamaId": "coingecko:syrup",
    "group": "defi",
    "first": "2025-01-24",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 702,
+   "days": 703,
    "gaps": 0
   },
   {
@@ -2927,9 +2927,9 @@
    "llamaId": "coingecko:liquity",
    "group": "defi",
    "first": "2022-01-04",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1818,
+   "days": 1819,
    "gaps": 0,
    "note": "Before January 2022 the two sources disagree too often, so that period is left out."
   },
@@ -2942,9 +2942,9 @@
    "llamaId": "coingecko:zelcash",
    "group": "ai",
    "first": "2021-05-14",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2053,
+   "days": 2054,
    "gaps": 0
   },
   {
@@ -2956,9 +2956,9 @@
    "llamaId": "coingecko:zencash",
    "group": "major",
    "first": "2019-06-22",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2745,
+   "days": 2746,
    "gaps": 0
   },
   {
@@ -2970,9 +2970,9 @@
    "llamaId": "coingecko:dent",
    "group": "major",
    "first": "2017-11-14",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3292,
+   "days": 3293,
    "gaps": 38,
    "note": "Earlier prices have only one source and look unreliable, so they are left out."
   },
@@ -2985,9 +2985,9 @@
    "llamaId": "coingecko:verge",
    "group": "major",
    "first": "2017-09-30",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3361,
+   "days": 3362,
    "gaps": 14
   },
   {
@@ -2999,9 +2999,9 @@
    "llamaId": "coingecko:steem",
    "group": "major",
    "first": "2016-07-20",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 3770,
+   "days": 3771,
    "gaps": 42
   },
   {
@@ -3013,9 +3013,9 @@
    "llamaId": "coingecko:hive",
    "group": "major",
    "first": "2020-04-28",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2434,
+   "days": 2435,
    "gaps": 0
   },
   {
@@ -3057,9 +3057,9 @@
    "llamaId": "coingecko:joe",
    "group": "avalanche",
    "first": "2021-09-05",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1939,
+   "days": 1940,
    "gaps": 0
   },
   {
@@ -3071,9 +3071,9 @@
    "llamaId": "coingecko:benqi",
    "group": "avalanche",
    "first": "2021-08-20",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1951,
+   "days": 1952,
    "gaps": 4
   },
   {
@@ -3085,9 +3085,9 @@
    "llamaId": "coingecko:gmx",
    "group": "avalanche",
    "first": "2022-03-09",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1754,
+   "days": 1755,
    "gaps": 0,
    "note": "The source coverage starts in March 2022. GMX itself launched in September 2021."
   },
@@ -3100,9 +3100,9 @@
    "llamaId": "coingecko:coq-inu",
    "group": "avalanche",
    "first": "2023-12-08",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1107,
+   "days": 1108,
    "gaps": 8
   },
   {
@@ -3114,9 +3114,9 @@
    "llamaId": "coingecko:gunz",
    "group": "avalanche",
    "first": "2025-05-14",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 592,
+   "days": 593,
    "gaps": 0
   },
   {
@@ -3128,9 +3128,9 @@
    "llamaId": "coingecko:beam-2",
    "group": "avalanche",
    "first": "2023-10-27",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1157,
+   "days": 1158,
    "gaps": 0,
    "note": "Beam began as Merit Circle (MC). MC prices are not joined to it."
   },
@@ -3143,9 +3143,9 @@
    "llamaId": "coingecko:benqi-liquid-staked-avax",
    "group": "avalanche",
    "first": "2022-02-19",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1763,
+   "days": 1764,
    "gaps": 9,
    "kind": "staked",
    "note": "A liquid staking token. Its price follows AVAX plus the staking rewards it collects, so it is left out of the overall rankings."
@@ -3159,9 +3159,9 @@
    "llamaId": "coingecko:pangolin",
    "group": "avalanche",
    "first": "2021-02-19",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2104,
+   "days": 2105,
    "gaps": 33
   },
   {
@@ -3173,9 +3173,9 @@
    "llamaId": "coingecko:the-arena",
    "group": "avalanche",
    "first": "2024-10-30",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 777,
+   "days": 778,
    "gaps": 11,
    "note": "The price fell about 99 percent between 19 and 25 November 2026. The on-chain pool shows the same fall. The reason is not verified here."
   },
@@ -3188,9 +3188,9 @@
    "llamaId": "coingecko:blackhole",
    "group": "avalanche",
    "first": "2025-07-16",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 483,
+   "days": 484,
    "gaps": 46
   },
   {
@@ -3202,9 +3202,9 @@
    "llamaId": "coingecko:dexalot",
    "group": "avalanche",
    "first": "2022-03-09",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1693,
+   "days": 1694,
    "gaps": 61,
    "note": "Trading is very thin in 2026, so daily prices can differ widely between venues."
   },
@@ -3217,9 +3217,9 @@
    "llamaId": "coingecko:yield-yak",
    "group": "avalanche",
    "first": "2021-08-12",
-   "last": "2026-12-22",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 1756,
+   "days": 1757,
    "gaps": 207
   },
   {
@@ -3231,9 +3231,9 @@
    "llamaId": "coingecko:avalaunch",
    "group": "avalanche",
    "first": "2021-05-14",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 2030,
+   "days": 2031,
    "gaps": 23
   },
   {
@@ -3245,9 +3245,9 @@
    "llamaId": "coingecko:ket",
    "group": "avalanche",
    "first": "2025-01-21",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "status": "active",
-   "days": 694,
+   "days": 695,
    "gaps": 11
   }
  ]
