@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T09:43:41Z",
- "last_close": "2026-12-28",
+ "generated": "2026-12-30T09:30:42Z",
+ "last_close": "2026-12-29",
  "tolerance": {
   "flag": "10 percent against the second source",
   "withhold": "25 percent, unless Coinbase backs the primary source within 10 percent"
@@ -38,13 +38,13 @@
   },
   {
    "id": "fresh",
-   "name": "At least 95 percent of tracked coins have a close for 2026-12-28",
+   "name": "At least 95 percent of tracked coins have a close for 2026-12-29",
    "status": "pass",
-   "detail": "missing: pnut, alot"
+   "detail": "missing: none"
   },
   {
    "id": "core",
-   "name": "BTC, ETH, SOL and AVAX have a close for 2026-12-28",
+   "name": "BTC, ETH, SOL and AVAX have a close for 2026-12-29",
    "status": "pass",
    "detail": "[]"
   },
@@ -58,41 +58,41 @@
    "id": "forward",
    "name": "The data never moves backwards",
    "status": "pass",
-   "detail": "2026-12-27 to 2026-12-28"
+   "detail": "2026-12-28 to 2026-12-29"
   },
   {
    "id": "shift",
-   "name": "Closes for 2026-12-28 match the second source for the same day, not the day before",
+   "name": "Closes for 2026-12-29 match the second source for the same day, not the day before",
    "status": "pass",
-   "detail": "median gap 0.34% on the same day, 1.85% one day off"
+   "detail": "median gap 0.08% on the same day, 1.45% one day off"
   },
   {
    "id": "sample",
    "name": "Random sample of published closes agrees with DefiLlama (95 percent within 5 percent)",
    "status": "pass",
-   "detail": "475 closes, 99.58% within 5 percent"
+   "detail": "474 closes, 99.79% within 5 percent"
   }
  ],
  "daily_sample": {
-  "date": "2026-12-28",
-  "checked": 475,
-  "median_diff_pct": 0.179,
-  "within_5pct": 99.58,
+  "date": "2026-12-29",
+  "checked": 474,
+  "median_diff_pct": 0.17,
+  "within_5pct": 99.79,
   "worst": [
    {
-    "coin": "cvc",
-    "date": "2019-10-30",
-    "diff_pct": 11.3
+    "coin": "nexo",
+    "date": "2020-02-08",
+    "diff_pct": 7.1
    },
    {
-    "coin": "matic",
-    "date": "2020-05-14",
-    "diff_pct": 6.1
+    "coin": "gno",
+    "date": "2020-10-26",
+    "diff_pct": 5.0
    },
    {
-    "coin": "dent",
-    "date": "2019-03-02",
-    "diff_pct": 3.5
+    "coin": "qnt",
+    "date": "2021-03-07",
+    "diff_pct": 4.5
    }
   ]
  },
