@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T09:34:21Z",
- "last_close": "2026-12-30",
+ "generated": "2027-01-01T09:54:43Z",
+ "last_close": "2026-12-31",
  "tolerance": {
   "flag": "10 percent against the second source",
   "withhold": "25 percent, unless Coinbase backs the primary source within 10 percent"
@@ -38,13 +38,13 @@
   },
   {
    "id": "fresh",
-   "name": "At least 95 percent of tracked coins have a close for 2026-12-30",
+   "name": "At least 95 percent of tracked coins have a close for 2026-12-31",
    "status": "pass",
-   "detail": "missing: pnut, alot, yak"
+   "detail": "missing: pnut, alot"
   },
   {
    "id": "core",
-   "name": "BTC, ETH, SOL and AVAX have a close for 2026-12-30",
+   "name": "BTC, ETH, SOL and AVAX have a close for 2026-12-31",
    "status": "pass",
    "detail": "[]"
   },
@@ -58,41 +58,41 @@
    "id": "forward",
    "name": "The data never moves backwards",
    "status": "pass",
-   "detail": "2026-12-29 to 2026-12-30"
+   "detail": "2026-12-30 to 2026-12-31"
   },
   {
    "id": "shift",
-   "name": "Closes for 2026-12-30 match the second source for the same day, not the day before",
+   "name": "Closes for 2026-12-31 match the second source for the same day, not the day before",
    "status": "pass",
-   "detail": "median gap 0.34% on the same day, 2.32% one day off"
+   "detail": "median gap 0.11% on the same day, 2.23% one day off"
   },
   {
    "id": "sample",
    "name": "Random sample of published closes agrees with DefiLlama (95 percent within 5 percent)",
    "status": "pass",
-   "detail": "474 closes, 100.0% within 5 percent"
+   "detail": "475 closes, 99.37% within 5 percent"
   }
  ],
  "daily_sample": {
-  "date": "2026-12-30",
-  "checked": 474,
-  "median_diff_pct": 0.152,
-  "within_5pct": 100.0,
+  "date": "2026-12-31",
+  "checked": 475,
+  "median_diff_pct": 0.171,
+  "within_5pct": 99.37,
   "worst": [
    {
-    "coin": "rsr",
-    "date": "2024-12-03",
-    "diff_pct": 4.2
+    "coin": "crv",
+    "date": "2021-01-14",
+    "diff_pct": 9.1
    },
    {
-    "coin": "kas",
-    "date": "2023-05-29",
-    "diff_pct": 2.0
+    "coin": "xdc",
+    "date": "2020-12-21",
+    "diff_pct": 6.3
    },
    {
-    "coin": "enj",
-    "date": "2021-05-23",
-    "diff_pct": 1.9
+    "coin": "link",
+    "date": "2018-12-02",
+    "diff_pct": 5.3
    }
   ]
  },
