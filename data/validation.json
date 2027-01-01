@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:54:43Z",
+ "generated": "2027-01-01T11:31:17Z",
  "last_close": "2026-12-31",
  "tolerance": {
   "flag": "10 percent against the second source",
@@ -58,19 +58,19 @@
    "id": "forward",
    "name": "The data never moves backwards",
    "status": "pass",
-   "detail": "2026-12-30 to 2026-12-31"
+   "detail": "2026-12-31 to 2026-12-31"
   },
   {
    "id": "shift",
-   "name": "Closes for 2026-12-31 match the second source for the same day, not the day before",
+   "name": "Every coin fits its second source best with no date shift",
    "status": "pass",
-   "detail": "median gap 0.11% on the same day, 2.23% one day off"
+   "detail": "[]"
   },
   {
-   "id": "sample",
-   "name": "Random sample of published closes agrees with DefiLlama (95 percent within 5 percent)",
+   "id": "mapping",
+   "name": "Every Coin Metrics series has a median gap under 1 percent to its DefiLlama id (right token)",
    "status": "pass",
-   "detail": "475 closes, 99.37% within 5 percent"
+   "detail": ""
   }
  ],
  "daily_sample": {
@@ -96,7 +96,6 @@
    }
   ]
  },
- "revised_by_source": 0,
  "onchain": {
   "date": "2026-12-24",
   "coins": {
@@ -260,20 +259,20 @@
   "how": "scripts/recompute.py downloads the histories again and repeats the page's maths in separate Python code"
  },
  "full_audit": {
-  "date": "2026-12-24",
+  "date": "2027-01-01",
   "coins": 218,
-  "dates_compared": 465302,
-  "coinbase_dates_compared": 232819,
-  "withheld": 725,
-  "flagged": 2833,
+  "dates_compared": 467014,
+  "coinbase_dates_compared": 233947,
+  "withheld": 728,
+  "flagged": 2835,
   "median_of_medians_pct": 0.17,
   "per_coin": {
    "btc": {
     "defillama": {
-     "dates": 4971,
-     "median_diff_pct": 0.229,
+     "dates": 4979,
+     "median_diff_pct": 0.227,
      "p95_diff_pct": 5.81,
-     "within_5pct": 93.64,
+     "within_5pct": 93.65,
      "median_if_shifted_pct": [
       1.0,
       1.73
@@ -281,9 +280,9 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 4175,
+     "dates": 4183,
      "median_diff_pct": 0.1,
-     "p95_diff_pct": 0.65,
+     "p95_diff_pct": 0.64,
      "within_5pct": 99.98,
      "median_if_shifted_pct": [
       1.39,
@@ -296,10 +295,10 @@
    },
    "eth": {
     "defillama": {
-     "dates": 4138,
+     "dates": 4146,
      "median_diff_pct": 0.195,
-     "p95_diff_pct": 7.16,
-     "within_5pct": 92.65,
+     "p95_diff_pct": 7.15,
+     "within_5pct": 92.67,
      "median_if_shifted_pct": [
       1.59,
       2.36
@@ -307,7 +306,7 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 3870,
+     "dates": 3878,
      "median_diff_pct": 0.127,
      "p95_diff_pct": 0.81,
      "within_5pct": 99.95,
@@ -322,10 +321,10 @@
    },
    "xrp": {
     "defillama": {
-     "dates": 4498,
-     "median_diff_pct": 0.285,
-     "p95_diff_pct": 6.37,
-     "within_5pct": 93.2,
+     "dates": 4506,
+     "median_diff_pct": 0.282,
+     "p95_diff_pct": 6.36,
+     "within_5pct": 93.21,
      "median_if_shifted_pct": [
       1.76,
       2.16
@@ -333,13 +332,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1954,
+     "dates": 1962,
      "median_diff_pct": 0.1,
      "p95_diff_pct": 0.59,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       1.7,
-      1.71
+      1.72
      ],
      "aligned": true
     },
@@ -348,19 +347,19 @@
    },
    "bnb": {
     "defillama": {
-     "dates": 3358,
-     "median_diff_pct": 0.134,
-     "p95_diff_pct": 1.89,
-     "within_5pct": 96.99,
+     "dates": 3366,
+     "median_diff_pct": 0.133,
+     "p95_diff_pct": 1.88,
+     "within_5pct": 97.0,
      "median_if_shifted_pct": [
       1.77,
-      1.84
+      1.83
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 428,
-     "median_diff_pct": 0.063,
+     "dates": 436,
+     "median_diff_pct": 0.064,
      "p95_diff_pct": 0.26,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
@@ -374,24 +373,24 @@
    },
    "sol": {
     "defillama": {
-     "dates": 2437,
+     "dates": 2445,
      "median_diff_pct": 0.146,
-     "p95_diff_pct": 0.86,
+     "p95_diff_pct": 0.85,
      "within_5pct": 99.88,
      "median_if_shifted_pct": [
-      2.93,
-      2.91
+      2.92,
+      2.9
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2016,
+     "dates": 2024,
      "median_diff_pct": 0.149,
      "p95_diff_pct": 0.69,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.66,
-      2.69
+      2.67
      ],
      "aligned": true
     },
@@ -400,10 +399,10 @@
    },
    "doge": {
     "defillama": {
-     "dates": 4700,
-     "median_diff_pct": 0.463,
-     "p95_diff_pct": 8.39,
-     "within_5pct": 90.26,
+     "dates": 4708,
+     "median_diff_pct": 0.462,
+     "p95_diff_pct": 8.36,
+     "within_5pct": 90.27,
      "median_if_shifted_pct": [
       1.84,
       2.57
@@ -411,8 +410,8 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 2030,
-     "median_diff_pct": 0.125,
+     "dates": 2038,
+     "median_diff_pct": 0.124,
      "p95_diff_pct": 0.61,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
@@ -426,9 +425,9 @@
    },
    "ada": {
     "defillama": {
-     "dates": 3296,
+     "dates": 3304,
      "median_diff_pct": 0.182,
-     "p95_diff_pct": 1.58,
+     "p95_diff_pct": 1.57,
      "within_5pct": 98.85,
      "median_if_shifted_pct": [
       2.53,
@@ -437,7 +436,7 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 2107,
+     "dates": 2115,
      "median_diff_pct": 0.129,
      "p95_diff_pct": 0.68,
      "within_5pct": 100.0,
@@ -452,13 +451,13 @@
    },
    "trx": {
     "defillama": {
-     "dates": 3083,
-     "median_diff_pct": 0.112,
+     "dates": 3091,
+     "median_diff_pct": 0.111,
      "p95_diff_pct": 1.13,
      "within_5pct": 99.84,
      "median_if_shifted_pct": [
-      1.47,
-      1.46
+      1.46,
+      1.45
      ],
      "aligned": true
     },
@@ -467,7 +466,7 @@
    },
    "avax": {
     "defillama": {
-     "dates": 2268,
+     "dates": 2276,
      "median_diff_pct": 0.129,
      "p95_diff_pct": 0.8,
      "within_5pct": 99.87,
@@ -478,13 +477,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1911,
-     "median_diff_pct": 0.141,
+     "dates": 1919,
+     "median_diff_pct": 0.14,
      "p95_diff_pct": 0.67,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.54,
-      2.58
+      2.52,
+      2.57
      ],
      "aligned": true
     },
@@ -493,18 +492,18 @@
    },
    "link": {
     "defillama": {
-     "dates": 3314,
+     "dates": 3322,
      "median_diff_pct": 0.172,
      "p95_diff_pct": 1.62,
      "within_5pct": 98.34,
      "median_if_shifted_pct": [
       2.88,
-      3.0
+      2.99
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2737,
+     "dates": 2745,
      "median_diff_pct": 0.167,
      "p95_diff_pct": 0.87,
      "within_5pct": 99.89,
@@ -519,18 +518,18 @@
    },
    "xlm": {
     "defillama": {
-     "dates": 4076,
-     "median_diff_pct": 0.277,
+     "dates": 4084,
+     "median_diff_pct": 0.276,
      "p95_diff_pct": 6.74,
-     "within_5pct": 92.66,
+     "within_5pct": 92.68,
      "median_if_shifted_pct": [
       1.76,
-      2.48
+      2.47
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2842,
+     "dates": 2850,
      "median_diff_pct": 0.144,
      "p95_diff_pct": 0.73,
      "within_5pct": 99.96,
@@ -545,10 +544,10 @@
    },
    "ltc": {
     "defillama": {
-     "dates": 4963,
-     "median_diff_pct": 0.28,
+     "dates": 4971,
+     "median_diff_pct": 0.279,
      "p95_diff_pct": 7.85,
-     "within_5pct": 91.09,
+     "within_5pct": 91.11,
      "median_if_shifted_pct": [
       1.54,
       2.43
@@ -556,12 +555,12 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 3780,
+     "dates": 3788,
      "median_diff_pct": 0.16,
-     "p95_diff_pct": 0.96,
+     "p95_diff_pct": 0.95,
      "within_5pct": 99.89,
      "median_if_shifted_pct": [
-      2.14,
+      2.13,
       2.18
      ],
      "aligned": true
@@ -571,9 +570,9 @@
    },
    "bch": {
     "defillama": {
-     "dates": 3415,
+     "dates": 3423,
      "median_diff_pct": 0.163,
-     "p95_diff_pct": 2.08,
+     "p95_diff_pct": 2.07,
      "within_5pct": 97.22,
      "median_if_shifted_pct": [
       2.21,
@@ -582,12 +581,12 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 3287,
+     "dates": 3295,
      "median_diff_pct": 0.139,
      "p95_diff_pct": 0.8,
      "within_5pct": 99.85,
      "median_if_shifted_pct": [
-      2.24,
+      2.23,
       2.26
      ],
      "aligned": true
@@ -597,12 +596,12 @@
    },
    "bsv": {
     "defillama": {
-     "dates": 2908,
-     "median_diff_pct": 0.201,
+     "dates": 2916,
+     "median_diff_pct": 0.2,
      "p95_diff_pct": 1.14,
      "within_5pct": 99.66,
      "median_if_shifted_pct": [
-      2.2,
+      2.19,
       2.16
      ],
      "aligned": true
@@ -612,20 +611,20 @@
    },
    "dot": {
     "defillama": {
-     "dates": 2301,
+     "dates": 2309,
      "median_diff_pct": 0.132,
      "p95_diff_pct": 0.69,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.48,
-      2.47
+      2.46
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2017,
+     "dates": 2025,
      "median_diff_pct": 0.13,
-     "p95_diff_pct": 0.65,
+     "p95_diff_pct": 0.64,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.41,
@@ -638,8 +637,8 @@
    },
    "hbar": {
     "defillama": {
-     "dates": 2638,
-     "median_diff_pct": 0.193,
+     "dates": 2646,
+     "median_diff_pct": 0.192,
      "p95_diff_pct": 1.12,
      "within_5pct": 99.62,
      "median_if_shifted_pct": [
@@ -649,13 +648,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1533,
+     "dates": 1541,
      "median_diff_pct": 0.129,
      "p95_diff_pct": 0.59,
-     "within_5pct": 99.93,
+     "within_5pct": 99.94,
      "median_if_shifted_pct": [
-      2.21,
-      2.23
+      2.2,
+      2.22
      ],
      "aligned": true
     },
@@ -664,24 +663,24 @@
    },
    "shib": {
     "defillama": {
-     "dates": 2046,
+     "dates": 2054,
      "median_diff_pct": 0.129,
      "p95_diff_pct": 0.64,
      "within_5pct": 99.95,
      "median_if_shifted_pct": [
-      2.3,
+      2.29,
       2.23
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1932,
+     "dates": 1940,
      "median_diff_pct": 0.135,
      "p95_diff_pct": 0.66,
      "within_5pct": 99.95,
      "median_if_shifted_pct": [
-      2.21,
-      2.2
+      2.2,
+      2.19
      ],
      "aligned": true
     },
@@ -690,12 +689,12 @@
    },
    "gram": {
     "defillama": {
-     "dates": 1691,
-     "median_diff_pct": 0.13,
+     "dates": 1699,
+     "median_diff_pct": 0.129,
      "p95_diff_pct": 0.59,
      "within_5pct": 99.82,
      "median_if_shifted_pct": [
-      1.92,
+      1.91,
       1.93
      ],
      "aligned": true
@@ -705,24 +704,24 @@
    },
    "sui": {
     "defillama": {
-     "dates": 1225,
+     "dates": 1233,
      "median_diff_pct": 0.143,
      "p95_diff_pct": 0.59,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.91,
-      2.9
+      2.87,
+      2.87
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1225,
+     "dates": 1233,
      "median_diff_pct": 0.147,
      "p95_diff_pct": 0.66,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.88,
-      2.9
+      2.86,
+      2.88
      ],
      "aligned": true
     },
@@ -731,24 +730,24 @@
    },
    "uni": {
     "defillama": {
-     "dates": 2272,
+     "dates": 2280,
      "median_diff_pct": 0.15,
-     "p95_diff_pct": 0.83,
+     "p95_diff_pct": 0.84,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.82,
+      2.81,
       2.78
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2288,
+     "dates": 2296,
      "median_diff_pct": 0.175,
      "p95_diff_pct": 0.87,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.82,
-      2.86
+      2.81,
+      2.85
      ],
      "aligned": true
     },
@@ -757,23 +756,23 @@
    },
    "aave": {
     "defillama": {
-     "dates": 2251,
+     "dates": 2259,
      "median_diff_pct": 0.144,
      "p95_diff_pct": 0.84,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
-      3.0,
+      2.99,
       2.97
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2200,
+     "dates": 2208,
      "median_diff_pct": 0.171,
      "p95_diff_pct": 0.81,
      "within_5pct": 99.95,
      "median_if_shifted_pct": [
-      2.9,
+      2.89,
       2.93
      ],
      "aligned": true
@@ -783,10 +782,10 @@
    },
    "xmr": {
     "defillama": {
-     "dates": 4573,
+     "dates": 4581,
      "median_diff_pct": 0.292,
      "p95_diff_pct": 9.43,
-     "within_5pct": 88.59,
+     "within_5pct": 88.61,
      "median_if_shifted_pct": [
       1.48,
       2.68
@@ -798,10 +797,10 @@
    },
    "zec": {
     "defillama": {
-     "dates": 3672,
+     "dates": 3680,
      "median_diff_pct": 0.259,
      "p95_diff_pct": 5.32,
-     "within_5pct": 94.72,
+     "within_5pct": 94.73,
      "median_if_shifted_pct": [
       2.46,
       3.07
@@ -809,8 +808,8 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 2207,
-     "median_diff_pct": 0.199,
+     "dates": 2215,
+     "median_diff_pct": 0.198,
      "p95_diff_pct": 1.07,
      "within_5pct": 99.68,
      "median_if_shifted_pct": [
@@ -824,10 +823,10 @@
    },
    "dash": {
     "defillama": {
-     "dates": 4680,
-     "median_diff_pct": 0.327,
-     "p95_diff_pct": 8.18,
-     "within_5pct": 90.88,
+     "dates": 4688,
+     "median_diff_pct": 0.325,
+     "p95_diff_pct": 8.13,
+     "within_5pct": 90.89,
      "median_if_shifted_pct": [
       1.69,
       2.89
@@ -835,13 +834,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 2655,
+     "dates": 2663,
      "median_diff_pct": 0.182,
-     "p95_diff_pct": 0.85,
+     "p95_diff_pct": 0.84,
      "within_5pct": 99.89,
      "median_if_shifted_pct": [
       2.41,
-      2.5
+      2.49
      ],
      "aligned": true
     },
@@ -850,24 +849,24 @@
    },
    "etc": {
     "defillama": {
-     "dates": 3686,
+     "dates": 3694,
      "median_diff_pct": 0.243,
      "p95_diff_pct": 5.74,
-     "within_5pct": 94.0,
+     "within_5pct": 94.02,
      "median_if_shifted_pct": [
-      2.07,
-      2.47
+      2.06,
+      2.46
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 3060,
+     "dates": 3068,
      "median_diff_pct": 0.169,
-     "p95_diff_pct": 1.67,
-     "within_5pct": 97.97,
+     "p95_diff_pct": 1.65,
+     "within_5pct": 97.98,
      "median_if_shifted_pct": [
       2.28,
-      2.25
+      2.24
      ],
      "aligned": true
     },
@@ -876,24 +875,24 @@
    },
    "atom": {
     "defillama": {
-     "dates": 2785,
+     "dates": 2793,
      "median_diff_pct": 0.143,
      "p95_diff_pct": 0.89,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.63,
+      2.62,
       2.61
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2536,
+     "dates": 2544,
      "median_diff_pct": 0.159,
      "p95_diff_pct": 0.92,
      "within_5pct": 99.92,
      "median_if_shifted_pct": [
       2.52,
-      2.6
+      2.59
      ],
      "aligned": true
     },
@@ -902,23 +901,23 @@
    },
    "algo": {
     "defillama": {
-     "dates": 2711,
+     "dates": 2719,
      "median_diff_pct": 0.188,
      "p95_diff_pct": 1.04,
      "within_5pct": 99.93,
      "median_if_shifted_pct": [
-      2.87,
-      2.87
+      2.88,
+      2.88
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2688,
+     "dates": 2696,
      "median_diff_pct": 0.192,
      "p95_diff_pct": 0.94,
      "within_5pct": 99.96,
      "median_if_shifted_pct": [
-      2.85,
+      2.86,
       2.88
      ],
      "aligned": true
@@ -928,24 +927,24 @@
    },
    "fil": {
     "defillama": {
-     "dates": 2238,
-     "median_diff_pct": 0.151,
+     "dates": 2246,
+     "median_diff_pct": 0.152,
      "p95_diff_pct": 0.8,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.6,
-      2.64
+      2.63
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2206,
+     "dates": 2214,
      "median_diff_pct": 0.154,
      "p95_diff_pct": 0.71,
      "within_5pct": 99.95,
      "median_if_shifted_pct": [
-      2.62,
-      2.67
+      2.61,
+      2.66
      ],
      "aligned": true
     },
@@ -954,7 +953,7 @@
    },
    "icp": {
     "defillama": {
-     "dates": 2042,
+     "dates": 2050,
      "median_diff_pct": 0.158,
      "p95_diff_pct": 0.76,
      "within_5pct": 99.9,
@@ -965,13 +964,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 2053,
+     "dates": 2061,
      "median_diff_pct": 0.172,
      "p95_diff_pct": 0.83,
      "within_5pct": 99.9,
      "median_if_shifted_pct": [
-      2.73,
-      2.75
+      2.72,
+      2.74
      ],
      "aligned": true
     },
@@ -980,23 +979,23 @@
    },
    "near": {
     "defillama": {
-     "dates": 2241,
-     "median_diff_pct": 0.187,
+     "dates": 2249,
+     "median_diff_pct": 0.188,
      "p95_diff_pct": 1.01,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.2,
-      3.2
+      3.19,
+      3.18
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1575,
+     "dates": 1583,
      "median_diff_pct": 0.154,
      "p95_diff_pct": 0.66,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.8,
+      2.79,
       2.78
      ],
      "aligned": true
@@ -1006,23 +1005,23 @@
    },
    "apt": {
     "defillama": {
-     "dates": 1527,
+     "dates": 1535,
      "median_diff_pct": 0.12,
      "p95_diff_pct": 0.52,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.57,
-      2.56
+      2.55,
+      2.55
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1527,
+     "dates": 1535,
      "median_diff_pct": 0.155,
      "p95_diff_pct": 0.6,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.57,
+      2.56,
       2.55
      ],
      "aligned": true
@@ -1032,9 +1031,9 @@
    },
    "arb": {
     "defillama": {
-     "dates": 1372,
+     "dates": 1380,
      "median_diff_pct": 0.127,
-     "p95_diff_pct": 0.5,
+     "p95_diff_pct": 0.52,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.56,
@@ -1043,12 +1042,12 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1372,
+     "dates": 1380,
      "median_diff_pct": 0.145,
      "p95_diff_pct": 0.57,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.56,
+      2.58,
       2.62
      ],
      "aligned": true
@@ -1058,24 +1057,24 @@
    },
    "op": {
     "defillama": {
-     "dates": 1643,
-     "median_diff_pct": 0.145,
-     "p95_diff_pct": 0.59,
+     "dates": 1651,
+     "median_diff_pct": 0.144,
+     "p95_diff_pct": 0.6,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.05,
-      3.07
+      3.03,
+      3.06
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1646,
+     "dates": 1654,
      "median_diff_pct": 0.18,
      "p95_diff_pct": 0.82,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.03,
-      3.05
+      3.02,
+      3.04
      ],
      "aligned": true
     },
@@ -1084,23 +1083,23 @@
    },
    "pol": {
     "defillama": {
-     "dates": 1149,
-     "median_diff_pct": 0.115,
+     "dates": 1157,
+     "median_diff_pct": 0.114,
      "p95_diff_pct": 0.54,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.3,
-      2.26
+      2.25
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 841,
+     "dates": 849,
      "median_diff_pct": 0.13,
-     "p95_diff_pct": 0.53,
+     "p95_diff_pct": 0.52,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.13,
+      2.12,
       2.19
      ],
      "aligned": true
@@ -1136,10 +1135,10 @@
    },
    "vet": {
     "defillama": {
-     "dates": 3047,
-     "median_diff_pct": 0.198,
+     "dates": 3055,
+     "median_diff_pct": 0.197,
      "p95_diff_pct": 1.53,
-     "within_5pct": 99.7,
+     "within_5pct": 99.71,
      "median_if_shifted_pct": [
       2.74,
       2.7
@@ -1147,7 +1146,7 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1198,
+     "dates": 1206,
      "median_diff_pct": 0.14,
      "p95_diff_pct": 0.57,
      "within_5pct": 99.92,
@@ -1162,13 +1161,13 @@
    },
    "theta": {
     "defillama": {
-     "dates": 3179,
+     "dates": 3187,
      "median_diff_pct": 0.237,
      "p95_diff_pct": 1.81,
      "within_5pct": 99.47,
      "median_if_shifted_pct": [
       3.09,
-      3.07
+      3.06
      ],
      "aligned": true
     },
@@ -1177,19 +1176,19 @@
    },
    "xtz": {
     "defillama": {
-     "dates": 3077,
+     "dates": 3085,
      "median_diff_pct": 0.193,
-     "p95_diff_pct": 1.48,
+     "p95_diff_pct": 1.47,
      "within_5pct": 99.61,
      "median_if_shifted_pct": [
       2.54,
-      2.53
+      2.52
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2697,
-     "median_diff_pct": 0.176,
+     "dates": 2705,
+     "median_diff_pct": 0.177,
      "p95_diff_pct": 0.87,
      "within_5pct": 99.93,
      "median_if_shifted_pct": [
@@ -1203,24 +1202,24 @@
    },
    "mana": {
     "defillama": {
-     "dates": 3274,
-     "median_diff_pct": 0.255,
-     "p95_diff_pct": 3.77,
-     "within_5pct": 96.43,
+     "dates": 3282,
+     "median_diff_pct": 0.254,
+     "p95_diff_pct": 3.75,
+     "within_5pct": 96.44,
      "median_if_shifted_pct": [
-      2.9,
+      2.89,
       2.99
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2074,
+     "dates": 2082,
      "median_diff_pct": 0.162,
      "p95_diff_pct": 0.75,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.54,
-      2.59
+      2.53,
+      2.58
      ],
      "aligned": true
     },
@@ -1229,20 +1228,20 @@
    },
    "sand": {
     "defillama": {
-     "dates": 2293,
+     "dates": 2301,
      "median_diff_pct": 0.181,
      "p95_diff_pct": 1.29,
      "within_5pct": 99.96,
      "median_if_shifted_pct": [
       2.85,
-      2.83
+      2.82
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1673,
+     "dates": 1681,
      "median_diff_pct": 0.134,
-     "p95_diff_pct": 0.61,
+     "p95_diff_pct": 0.63,
      "within_5pct": 99.94,
      "median_if_shifted_pct": [
       2.47,
@@ -1255,18 +1254,18 @@
    },
    "axs": {
     "defillama": {
-     "dates": 2221,
+     "dates": 2229,
      "median_diff_pct": 0.172,
      "p95_diff_pct": 1.13,
-     "within_5pct": 99.77,
+     "within_5pct": 99.78,
      "median_if_shifted_pct": [
-      2.84,
+      2.83,
       2.85
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1960,
+     "dates": 1968,
      "median_diff_pct": 0.176,
      "p95_diff_pct": 0.75,
      "within_5pct": 99.9,
@@ -1281,7 +1280,7 @@
    },
    "gala": {
     "defillama": {
-     "dates": 1953,
+     "dates": 1961,
      "median_diff_pct": 0.152,
      "p95_diff_pct": 0.72,
      "within_5pct": 100.0,
@@ -1307,13 +1306,13 @@
    },
    "enj": {
     "defillama": {
-     "dates": 3311,
+     "dates": 3319,
      "median_diff_pct": 0.237,
      "p95_diff_pct": 1.87,
      "within_5pct": 98.19,
      "median_if_shifted_pct": [
       3.05,
-      3.14
+      3.13
      ],
      "aligned": true
     },
@@ -1333,24 +1332,24 @@
    },
    "chz": {
     "defillama": {
-     "dates": 2616,
+     "dates": 2624,
      "median_diff_pct": 0.203,
-     "p95_diff_pct": 1.59,
+     "p95_diff_pct": 1.58,
      "within_5pct": 99.58,
      "median_if_shifted_pct": [
-      2.77,
-      2.79
+      2.76,
+      2.78
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2016,
+     "dates": 2024,
      "median_diff_pct": 0.188,
      "p95_diff_pct": 0.77,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.61,
-      2.7
+      2.6,
+      2.69
      ],
      "aligned": true
     },
@@ -1359,10 +1358,10 @@
    },
    "bat": {
     "defillama": {
-     "dates": 3336,
-     "median_diff_pct": 0.22,
+     "dates": 3344,
+     "median_diff_pct": 0.219,
      "p95_diff_pct": 2.05,
-     "within_5pct": 97.69,
+     "within_5pct": 97.7,
      "median_if_shifted_pct": [
       2.73,
       2.8
@@ -1370,7 +1369,7 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 2074,
+     "dates": 2082,
      "median_diff_pct": 0.162,
      "p95_diff_pct": 0.73,
      "within_5pct": 100.0,
@@ -1385,20 +1384,20 @@
    },
    "crv": {
     "defillama": {
-     "dates": 2301,
+     "dates": 2309,
      "median_diff_pct": 0.169,
      "p95_diff_pct": 1.02,
      "within_5pct": 99.87,
      "median_if_shifted_pct": [
-      3.28,
+      3.27,
       3.29
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2100,
+     "dates": 2108,
      "median_diff_pct": 0.181,
-     "p95_diff_pct": 0.89,
+     "p95_diff_pct": 0.88,
      "within_5pct": 99.95,
      "median_if_shifted_pct": [
       3.12,
@@ -1411,23 +1410,23 @@
    },
    "comp": {
     "defillama": {
-     "dates": 2360,
+     "dates": 2368,
      "median_diff_pct": 0.132,
-     "p95_diff_pct": 0.74,
+     "p95_diff_pct": 0.73,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.63,
-      2.64
+      2.62,
+      2.63
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2375,
+     "dates": 2383,
      "median_diff_pct": 0.179,
      "p95_diff_pct": 0.85,
      "within_5pct": 99.96,
      "median_if_shifted_pct": [
-      2.59,
+      2.58,
       2.64
      ],
      "aligned": true
@@ -1437,24 +1436,24 @@
    },
    "snx": {
     "defillama": {
-     "dates": 2434,
+     "dates": 2442,
      "median_diff_pct": 0.169,
      "p95_diff_pct": 0.95,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.24,
-      3.26
+      3.23,
+      3.25
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2200,
-     "median_diff_pct": 0.207,
-     "p95_diff_pct": 0.95,
+     "dates": 2208,
+     "median_diff_pct": 0.206,
+     "p95_diff_pct": 0.94,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.18,
-      3.18
+      3.16,
+      3.17
      ],
      "aligned": true
     },
@@ -1463,24 +1462,24 @@
    },
    "yfi": {
     "defillama": {
-     "dates": 2317,
+     "dates": 2325,
      "median_diff_pct": 0.122,
      "p95_diff_pct": 0.95,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
-      2.29,
+      2.28,
       2.28
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2291,
+     "dates": 2299,
      "median_diff_pct": 0.162,
      "p95_diff_pct": 0.83,
      "within_5pct": 99.96,
      "median_if_shifted_pct": [
-      2.21,
-      2.22
+      2.2,
+      2.21
      ],
      "aligned": true
     },
@@ -1489,23 +1488,23 @@
    },
    "sushi": {
     "defillama": {
-     "dates": 2279,
+     "dates": 2287,
      "median_diff_pct": 0.164,
      "p95_diff_pct": 0.94,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
-      3.18,
+      3.17,
       3.2
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2114,
+     "dates": 2122,
      "median_diff_pct": 0.19,
      "p95_diff_pct": 0.91,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
-      3.08,
+      3.07,
       3.08
      ],
      "aligned": true
@@ -1515,12 +1514,12 @@
    },
    "bal": {
     "defillama": {
-     "dates": 2357,
-     "median_diff_pct": 0.188,
-     "p95_diff_pct": 1.07,
-     "within_5pct": 99.87,
+     "dates": 2365,
+     "median_diff_pct": 0.189,
+     "p95_diff_pct": 1.13,
+     "within_5pct": 99.83,
      "median_if_shifted_pct": [
-      2.52,
+      2.5,
       2.5
      ],
      "aligned": true
@@ -1541,24 +1540,24 @@
    },
    "ldo": {
     "defillama": {
-     "dates": 1906,
+     "dates": 1914,
      "median_diff_pct": 0.171,
      "p95_diff_pct": 2.1,
      "within_5pct": 98.22,
      "median_if_shifted_pct": [
-      3.28,
-      3.33
+      3.27,
+      3.32
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1498,
-     "median_diff_pct": 0.166,
+     "dates": 1506,
+     "median_diff_pct": 0.167,
      "p95_diff_pct": 0.73,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.98,
-      3.02
+      2.99
      ],
      "aligned": true
     },
@@ -1567,24 +1566,24 @@
    },
    "1inch": {
     "defillama": {
-     "dates": 2176,
+     "dates": 2184,
      "median_diff_pct": 0.157,
      "p95_diff_pct": 0.84,
      "within_5pct": 99.95,
      "median_if_shifted_pct": [
-      2.6,
+      2.59,
       2.64
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2085,
+     "dates": 2093,
      "median_diff_pct": 0.222,
      "p95_diff_pct": 0.87,
      "within_5pct": 99.95,
      "median_if_shifted_pct": [
       2.56,
-      2.58
+      2.57
      ],
      "aligned": true
     },
@@ -1593,24 +1592,24 @@
    },
    "grt": {
     "defillama": {
-     "dates": 2179,
-     "median_diff_pct": 0.17,
+     "dates": 2187,
+     "median_diff_pct": 0.169,
      "p95_diff_pct": 0.87,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
-      2.92,
+      2.91,
       2.96
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2197,
+     "dates": 2205,
      "median_diff_pct": 0.196,
      "p95_diff_pct": 0.91,
      "within_5pct": 99.95,
      "median_if_shifted_pct": [
-      2.92,
-      3.0
+      2.91,
+      2.99
      ],
      "aligned": true
     },
@@ -1619,24 +1618,24 @@
    },
    "ens": {
     "defillama": {
-     "dates": 1862,
+     "dates": 1870,
      "median_diff_pct": 0.134,
      "p95_diff_pct": 0.61,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.67,
-      2.68
+      2.65,
+      2.67
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1864,
-     "median_diff_pct": 0.177,
+     "dates": 1872,
+     "median_diff_pct": 0.178,
      "p95_diff_pct": 0.77,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.64,
-      2.7
+      2.69
      ],
      "aligned": true
     },
@@ -1645,9 +1644,9 @@
    },
    "rune": {
     "defillama": {
-     "dates": 2029,
-     "median_diff_pct": 0.174,
-     "p95_diff_pct": 0.78,
+     "dates": 2037,
+     "median_diff_pct": 0.175,
+     "p95_diff_pct": 0.79,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.04,
@@ -1660,24 +1659,24 @@
    },
    "inj": {
     "defillama": {
-     "dates": 2213,
+     "dates": 2221,
      "median_diff_pct": 0.165,
      "p95_diff_pct": 0.89,
      "within_5pct": 99.95,
      "median_if_shifted_pct": [
-      3.45,
-      3.48
+      3.44,
+      3.47
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1556,
+     "dates": 1564,
      "median_diff_pct": 0.182,
      "p95_diff_pct": 0.78,
      "within_5pct": 99.94,
      "median_if_shifted_pct": [
-      3.21,
-      3.22
+      3.2,
+      3.2
      ],
      "aligned": true
     },
@@ -1701,24 +1700,24 @@
    },
    "s": {
     "defillama": {
-     "dates": 699,
-     "median_diff_pct": 0.128,
-     "p95_diff_pct": 0.61,
+     "dates": 707,
+     "median_diff_pct": 0.126,
+     "p95_diff_pct": 0.62,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.04,
-      3.0
+      2.98,
+      2.97
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 548,
+     "dates": 556,
      "median_diff_pct": 0.15,
-     "p95_diff_pct": 0.69,
+     "p95_diff_pct": 0.71,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.78,
-      2.84
+      2.75,
+      2.8
      ],
      "aligned": true
     },
@@ -1727,23 +1726,23 @@
    },
    "egld": {
     "defillama": {
-     "dates": 2283,
+     "dates": 2291,
      "median_diff_pct": 0.126,
      "p95_diff_pct": 0.87,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.68,
-      2.71
+      2.72
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1478,
+     "dates": 1486,
      "median_diff_pct": 0.154,
      "p95_diff_pct": 0.83,
      "within_5pct": 99.8,
      "median_if_shifted_pct": [
-      2.28,
+      2.29,
       2.38
      ],
      "aligned": true
@@ -1753,10 +1752,10 @@
    },
    "neo": {
     "defillama": {
-     "dates": 3433,
-     "median_diff_pct": 0.18,
+     "dates": 3441,
+     "median_diff_pct": 0.179,
      "p95_diff_pct": 2.36,
-     "within_5pct": 96.85,
+     "within_5pct": 96.86,
      "median_if_shifted_pct": [
       2.49,
       2.74
@@ -1768,12 +1767,12 @@
    },
    "gas": {
     "defillama": {
-     "dates": 3299,
+     "dates": 3307,
      "median_diff_pct": 0.315,
-     "p95_diff_pct": 2.6,
-     "within_5pct": 97.45,
+     "p95_diff_pct": 2.59,
+     "within_5pct": 97.46,
      "median_if_shifted_pct": [
-      2.49,
+      2.48,
       2.58
      ],
      "aligned": true
@@ -1783,13 +1782,13 @@
    },
    "qtum": {
     "defillama": {
-     "dates": 3419,
-     "median_diff_pct": 0.208,
-     "p95_diff_pct": 2.98,
+     "dates": 3427,
+     "median_diff_pct": 0.207,
+     "p95_diff_pct": 2.97,
      "within_5pct": 96.64,
      "median_if_shifted_pct": [
       2.52,
-      2.71
+      2.69
      ],
      "aligned": true
     },
@@ -1798,24 +1797,24 @@
    },
    "ksm": {
     "defillama": {
-     "dates": 2361,
+     "dates": 2369,
      "median_diff_pct": 0.156,
-     "p95_diff_pct": 1.05,
+     "p95_diff_pct": 1.04,
      "within_5pct": 99.92,
      "median_if_shifted_pct": [
-      2.79,
-      2.89
+      2.78,
+      2.88
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1666,
+     "dates": 1674,
      "median_diff_pct": 0.186,
      "p95_diff_pct": 0.72,
      "within_5pct": 99.7,
      "median_if_shifted_pct": [
-      2.45,
-      2.51
+      2.43,
+      2.5
      ],
      "aligned": true
     },
@@ -1824,24 +1823,24 @@
    },
    "kava": {
     "defillama": {
-     "dates": 2561,
+     "dates": 2569,
      "median_diff_pct": 0.163,
      "p95_diff_pct": 1.17,
      "within_5pct": 99.73,
      "median_if_shifted_pct": [
-      2.61,
+      2.6,
       2.64
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1435,
-     "median_diff_pct": 0.142,
+     "dates": 1443,
+     "median_diff_pct": 0.141,
      "p95_diff_pct": 0.65,
      "within_5pct": 99.58,
      "median_if_shifted_pct": [
       2.1,
-      2.15
+      2.14
      ],
      "aligned": true
     },
@@ -1850,12 +1849,12 @@
    },
    "zil": {
     "defillama": {
-     "dates": 3199,
+     "dates": 3207,
      "median_diff_pct": 0.254,
      "p95_diff_pct": 2.34,
      "within_5pct": 98.66,
      "median_if_shifted_pct": [
-      2.91,
+      2.92,
       2.91
      ],
      "aligned": true
@@ -1865,12 +1864,12 @@
    },
    "ont": {
     "defillama": {
-     "dates": 3171,
+     "dates": 3179,
      "median_diff_pct": 0.208,
      "p95_diff_pct": 1.31,
      "within_5pct": 99.84,
      "median_if_shifted_pct": [
-      2.78,
+      2.77,
       2.75
      ],
      "aligned": true
@@ -1880,12 +1879,12 @@
    },
    "iost": {
     "defillama": {
-     "dates": 3187,
-     "median_diff_pct": 0.238,
+     "dates": 3195,
+     "median_diff_pct": 0.237,
      "p95_diff_pct": 1.61,
-     "within_5pct": 99.65,
+     "within_5pct": 99.66,
      "median_if_shifted_pct": [
-      2.61,
+      2.6,
       2.63
      ],
      "aligned": true
@@ -1895,13 +1894,13 @@
    },
    "miota": {
     "defillama": {
-     "dates": 2621,
+     "dates": 2629,
      "median_diff_pct": 0.188,
      "p95_diff_pct": 1.22,
      "within_5pct": 99.54,
      "median_if_shifted_pct": [
-      2.63,
-      2.58
+      2.62,
+      2.57
      ],
      "aligned": true
     },
@@ -1910,13 +1909,13 @@
    },
    "nano": {
     "defillama": {
-     "dates": 2620,
+     "dates": 2628,
      "median_diff_pct": 0.313,
-     "p95_diff_pct": 5.62,
-     "within_5pct": 94.47,
+     "p95_diff_pct": 5.58,
+     "within_5pct": 94.48,
      "median_if_shifted_pct": [
-      2.78,
-      2.72
+      2.77,
+      2.71
      ],
      "aligned": true
     },
@@ -1925,13 +1924,13 @@
    },
    "dcr": {
     "defillama": {
-     "dates": 3831,
+     "dates": 3839,
      "median_diff_pct": 0.262,
      "p95_diff_pct": 7.35,
-     "within_5pct": 92.85,
+     "within_5pct": 92.86,
      "median_if_shifted_pct": [
-      2.18,
-      2.8
+      2.17,
+      2.79
      ],
      "aligned": true
     },
@@ -1940,10 +1939,10 @@
    },
    "dgb": {
     "defillama": {
-     "dates": 4314,
+     "dates": 4322,
      "median_diff_pct": 0.39,
      "p95_diff_pct": 10.19,
-     "within_5pct": 87.39,
+     "within_5pct": 87.41,
      "median_if_shifted_pct": [
       2.21,
       3.28
@@ -1955,13 +1954,13 @@
    },
    "lsk": {
     "defillama": {
-     "dates": 3839,
-     "median_diff_pct": 0.372,
-     "p95_diff_pct": 7.39,
-     "within_5pct": 92.29,
+     "dates": 3847,
+     "median_diff_pct": 0.371,
+     "p95_diff_pct": 7.38,
+     "within_5pct": 92.31,
      "median_if_shifted_pct": [
-      2.34,
-      2.93
+      2.33,
+      2.92
      ],
      "aligned": true
     },
@@ -1970,7 +1969,7 @@
    },
    "rvn": {
     "defillama": {
-     "dates": 2868,
+     "dates": 2876,
      "median_diff_pct": 0.24,
      "p95_diff_pct": 1.95,
      "within_5pct": 99.41,
@@ -1985,13 +1984,13 @@
    },
    "sc": {
     "defillama": {
-     "dates": 4118,
+     "dates": 4126,
      "median_diff_pct": 0.666,
      "p95_diff_pct": 10.78,
-     "within_5pct": 89.19,
+     "within_5pct": 89.21,
      "median_if_shifted_pct": [
       2.18,
-      3.09
+      3.08
      ],
      "aligned": true
     },
@@ -2000,23 +1999,23 @@
    },
    "zrx": {
     "defillama": {
-     "dates": 3337,
+     "dates": 3345,
      "median_diff_pct": 0.234,
      "p95_diff_pct": 2.0,
-     "within_5pct": 98.08,
+     "within_5pct": 98.09,
      "median_if_shifted_pct": [
-      2.93,
-      2.99
+      2.92,
+      2.98
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2995,
+     "dates": 3003,
      "median_diff_pct": 0.192,
      "p95_diff_pct": 1.0,
      "within_5pct": 99.93,
      "median_if_shifted_pct": [
-      2.82,
+      2.81,
       2.87
      ],
      "aligned": true
@@ -2026,24 +2025,24 @@
    },
    "knc": {
     "defillama": {
-     "dates": 2010,
+     "dates": 2018,
      "median_diff_pct": 0.146,
      "p95_diff_pct": 0.88,
      "within_5pct": 99.7,
      "median_if_shifted_pct": [
-      2.39,
-      2.47
+      2.37,
+      2.45
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2024,
-     "median_diff_pct": 0.195,
+     "dates": 2032,
+     "median_diff_pct": 0.194,
      "p95_diff_pct": 0.94,
      "within_5pct": 99.7,
      "median_if_shifted_pct": [
-      2.41,
-      2.45
+      2.4,
+      2.43
      ],
      "aligned": true
     },
@@ -2052,10 +2051,10 @@
    },
    "lrc": {
     "defillama": {
-     "dates": 3212,
+     "dates": 3220,
      "median_diff_pct": 0.202,
      "p95_diff_pct": 1.88,
-     "within_5pct": 97.91,
+     "within_5pct": 97.92,
      "median_if_shifted_pct": [
       2.92,
       3.0
@@ -2078,13 +2077,13 @@
    },
    "omg": {
     "defillama": {
-     "dates": 3389,
-     "median_diff_pct": 0.282,
+     "dates": 3397,
+     "median_diff_pct": 0.283,
      "p95_diff_pct": 3.62,
      "within_5pct": 96.11,
      "median_if_shifted_pct": [
-      2.41,
-      2.82
+      2.4,
+      2.81
      ],
      "aligned": true
     },
@@ -2104,13 +2103,13 @@
    },
    "storj": {
     "defillama": {
-     "dates": 3269,
-     "median_diff_pct": 0.296,
+     "dates": 3277,
+     "median_diff_pct": 0.297,
      "p95_diff_pct": 2.41,
      "within_5pct": 97.31,
      "median_if_shifted_pct": [
       2.91,
-      3.01
+      3.02
      ],
      "aligned": true
     },
@@ -2130,10 +2129,10 @@
    },
    "ankr": {
     "defillama": {
-     "dates": 2724,
-     "median_diff_pct": 0.289,
+     "dates": 2732,
+     "median_diff_pct": 0.288,
      "p95_diff_pct": 2.93,
-     "within_5pct": 97.5,
+     "within_5pct": 97.51,
      "median_if_shifted_pct": [
       2.84,
       2.9
@@ -2141,13 +2140,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 2100,
+     "dates": 2108,
      "median_diff_pct": 0.193,
      "p95_diff_pct": 0.82,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.52,
-      2.54
+      2.53
      ],
      "aligned": true
     },
@@ -2156,24 +2155,24 @@
    },
    "ocean": {
     "defillama": {
-     "dates": 2687,
+     "dates": 2695,
      "median_diff_pct": 0.244,
      "p95_diff_pct": 1.65,
-     "within_5pct": 99.03,
+     "within_5pct": 99.04,
      "median_if_shifted_pct": [
-      3.17,
-      3.14
+      3.16,
+      3.12
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1568,
-     "median_diff_pct": 0.24,
+     "dates": 1576,
+     "median_diff_pct": 0.241,
      "p95_diff_pct": 1.33,
      "within_5pct": 99.68,
      "median_if_shifted_pct": [
-      2.44,
-      2.47
+      2.42,
+      2.46
      ],
      "aligned": true
     },
@@ -2182,23 +2181,23 @@
    },
    "fet": {
     "defillama": {
-     "dates": 2836,
+     "dates": 2844,
      "median_diff_pct": 0.219,
-     "p95_diff_pct": 1.34,
+     "p95_diff_pct": 1.32,
      "within_5pct": 99.44,
      "median_if_shifted_pct": [
-      3.66,
-      3.62
+      3.65,
+      3.6
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1976,
+     "dates": 1984,
      "median_diff_pct": 0.197,
      "p95_diff_pct": 0.9,
      "within_5pct": 99.9,
      "median_if_shifted_pct": [
-      3.38,
+      3.36,
       3.44
      ],
      "aligned": true
@@ -2208,10 +2207,10 @@
    },
    "rsr": {
     "defillama": {
-     "dates": 2648,
-     "median_diff_pct": 0.192,
+     "dates": 2656,
+     "median_diff_pct": 0.191,
      "p95_diff_pct": 1.69,
-     "within_5pct": 99.58,
+     "within_5pct": 99.59,
      "median_if_shifted_pct": [
       3.61,
       3.53
@@ -2219,13 +2218,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 611,
+     "dates": 619,
      "median_diff_pct": 0.198,
      "p95_diff_pct": 0.82,
      "within_5pct": 99.84,
      "median_if_shifted_pct": [
-      2.96,
-      3.04
+      2.95,
+      3.02
      ],
      "aligned": true
     },
@@ -2234,8 +2233,8 @@
    },
    "band": {
     "defillama": {
-     "dates": 2524,
-     "median_diff_pct": 0.181,
+     "dates": 2532,
+     "median_diff_pct": 0.182,
      "p95_diff_pct": 0.99,
      "within_5pct": 99.88,
      "median_if_shifted_pct": [
@@ -2245,13 +2244,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 2326,
+     "dates": 2334,
      "median_diff_pct": 0.232,
      "p95_diff_pct": 0.99,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
       2.95,
-      2.96
+      2.98
      ],
      "aligned": true
     },
@@ -2260,24 +2259,24 @@
    },
    "uma": {
     "defillama": {
-     "dates": 2286,
+     "dates": 2294,
      "median_diff_pct": 0.183,
      "p95_diff_pct": 0.84,
      "within_5pct": 99.96,
      "median_if_shifted_pct": [
-      2.55,
-      2.53
+      2.54,
+      2.52
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2298,
+     "dates": 2306,
      "median_diff_pct": 0.193,
-     "p95_diff_pct": 0.92,
+     "p95_diff_pct": 0.91,
      "within_5pct": 99.87,
      "median_if_shifted_pct": [
-      2.57,
-      2.58
+      2.55,
+      2.55
      ],
      "aligned": true
     },
@@ -2286,13 +2285,13 @@
    },
    "hot": {
     "defillama": {
-     "dates": 3045,
-     "median_diff_pct": 0.337,
+     "dates": 3053,
+     "median_diff_pct": 0.336,
      "p95_diff_pct": 3.93,
-     "within_5pct": 96.68,
+     "within_5pct": 96.69,
      "median_if_shifted_pct": [
       2.81,
-      2.88
+      2.87
      ],
      "aligned": true
     },
@@ -2301,13 +2300,13 @@
    },
    "celo": {
     "defillama": {
-     "dates": 2293,
-     "median_diff_pct": 0.178,
+     "dates": 2301,
+     "median_diff_pct": 0.179,
      "p95_diff_pct": 0.93,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
-      2.83,
-      2.88
+      2.82,
+      2.87
      ],
      "aligned": true
     },
@@ -2316,13 +2315,13 @@
    },
    "one": {
     "defillama": {
-     "dates": 2629,
-     "median_diff_pct": 0.207,
+     "dates": 2637,
+     "median_diff_pct": 0.208,
      "p95_diff_pct": 1.39,
      "within_5pct": 99.13,
      "median_if_shifted_pct": [
-      3.32,
-      3.31
+      3.31,
+      3.3
      ],
      "aligned": true
     },
@@ -2331,7 +2330,7 @@
    },
    "rose": {
     "defillama": {
-     "dates": 2190,
+     "dates": 2198,
      "median_diff_pct": 0.15,
      "p95_diff_pct": 0.86,
      "within_5pct": 100.0,
@@ -2342,13 +2341,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1703,
-     "median_diff_pct": 0.174,
+     "dates": 1711,
+     "median_diff_pct": 0.175,
      "p95_diff_pct": 0.76,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.87,
-      2.92
+      2.9
      ],
      "aligned": true
     },
@@ -2357,7 +2356,7 @@
    },
    "ar": {
     "defillama": {
-     "dates": 2313,
+     "dates": 2321,
      "median_diff_pct": 0.173,
      "p95_diff_pct": 1.15,
      "within_5pct": 99.78,
@@ -2372,24 +2371,24 @@
    },
    "hnt": {
     "defillama": {
-     "dates": 2286,
+     "dates": 2294,
      "median_diff_pct": 0.22,
-     "p95_diff_pct": 1.29,
+     "p95_diff_pct": 1.31,
      "within_5pct": 99.65,
      "median_if_shifted_pct": [
-      3.27,
+      3.26,
       3.24
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1261,
+     "dates": 1269,
      "median_diff_pct": 0.255,
      "p95_diff_pct": 1.15,
      "within_5pct": 99.84,
      "median_if_shifted_pct": [
-      2.96,
-      2.94
+      2.95,
+      2.92
      ],
      "aligned": true
     },
@@ -2398,20 +2397,20 @@
    },
    "stx": {
     "defillama": {
-     "dates": 2547,
+     "dates": 2555,
      "median_diff_pct": 0.261,
      "p95_diff_pct": 1.74,
      "within_5pct": 99.65,
      "median_if_shifted_pct": [
-      3.03,
+      3.02,
       3.1
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1799,
-     "median_diff_pct": 0.194,
-     "p95_diff_pct": 0.93,
+     "dates": 1807,
+     "median_diff_pct": 0.195,
+     "p95_diff_pct": 0.92,
      "within_5pct": 99.83,
      "median_if_shifted_pct": [
       2.73,
@@ -2424,24 +2423,24 @@
    },
    "flow": {
     "defillama": {
-     "dates": 2132,
+     "dates": 2140,
      "median_diff_pct": 0.194,
      "p95_diff_pct": 1.97,
-     "within_5pct": 98.03,
+     "within_5pct": 98.04,
      "median_if_shifted_pct": [
       2.72,
-      2.68
+      2.67
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1680,
-     "median_diff_pct": 0.189,
+     "dates": 1688,
+     "median_diff_pct": 0.19,
      "p95_diff_pct": 1.08,
-     "within_5pct": 98.81,
+     "within_5pct": 98.82,
      "median_if_shifted_pct": [
       2.5,
-      2.5
+      2.49
      ],
      "aligned": true
     },
@@ -2450,7 +2449,7 @@
    },
    "mina": {
     "defillama": {
-     "dates": 2017,
+     "dates": 2025,
      "median_diff_pct": 0.149,
      "p95_diff_pct": 0.71,
      "within_5pct": 99.95,
@@ -2461,12 +2460,12 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1723,
-     "median_diff_pct": 0.203,
+     "dates": 1731,
+     "median_diff_pct": 0.202,
      "p95_diff_pct": 0.83,
      "within_5pct": 99.77,
      "median_if_shifted_pct": [
-      2.7,
+      2.69,
       2.72
      ],
      "aligned": true
@@ -2476,24 +2475,24 @@
    },
    "imx": {
     "defillama": {
-     "dates": 1867,
+     "dates": 1875,
      "median_diff_pct": 0.146,
      "p95_diff_pct": 0.65,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.14,
-      3.15
+      3.13
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1841,
+     "dates": 1849,
      "median_diff_pct": 0.173,
      "p95_diff_pct": 0.84,
      "within_5pct": 99.89,
      "median_if_shifted_pct": [
       3.08,
-      3.14
+      3.13
      ],
      "aligned": true
     },
@@ -2502,23 +2501,23 @@
    },
    "gmt": {
     "defillama": {
-     "dates": 1641,
+     "dates": 1649,
      "median_diff_pct": 0.134,
      "p95_diff_pct": 0.8,
      "within_5pct": 99.45,
      "median_if_shifted_pct": [
-      2.61,
-      2.6
+      2.6,
+      2.59
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1646,
-     "median_diff_pct": 0.2,
+     "dates": 1654,
+     "median_diff_pct": 0.201,
      "p95_diff_pct": 1.19,
-     "within_5pct": 99.45,
+     "within_5pct": 99.46,
      "median_if_shifted_pct": [
-      2.64,
+      2.63,
       2.65
      ],
      "aligned": true
@@ -2528,24 +2527,24 @@
    },
    "ape": {
     "defillama": {
-     "dates": 1731,
+     "dates": 1739,
      "median_diff_pct": 0.141,
      "p95_diff_pct": 0.61,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.74,
-      2.75
+      2.74
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1735,
+     "dates": 1743,
      "median_diff_pct": 0.183,
      "p95_diff_pct": 0.77,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.77,
-      2.76
+      2.76,
+      2.75
      ],
      "aligned": true
     },
@@ -2554,7 +2553,7 @@
    },
    "jasmy": {
     "defillama": {
-     "dates": 2017,
+     "dates": 2025,
      "median_diff_pct": 0.163,
      "p95_diff_pct": 1.03,
      "within_5pct": 99.85,
@@ -2565,13 +2564,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1904,
+     "dates": 1912,
      "median_diff_pct": 0.206,
      "p95_diff_pct": 1.01,
-     "within_5pct": 99.68,
+     "within_5pct": 99.69,
      "median_if_shifted_pct": [
       3.02,
-      3.14
+      3.13
      ],
      "aligned": true
     },
@@ -2580,24 +2579,24 @@
    },
    "blur": {
     "defillama": {
-     "dates": 1407,
-     "median_diff_pct": 0.128,
+     "dates": 1415,
+     "median_diff_pct": 0.129,
      "p95_diff_pct": 0.57,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.07,
-      3.01
+      3.0
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1409,
+     "dates": 1417,
      "median_diff_pct": 0.21,
      "p95_diff_pct": 1.0,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.03,
-      2.99
+      3.02,
+      2.98
      ],
      "aligned": true
     },
@@ -2606,24 +2605,24 @@
    },
    "pepe": {
     "defillama": {
-     "dates": 1225,
+     "dates": 1233,
      "median_diff_pct": 0.157,
-     "p95_diff_pct": 0.63,
+     "p95_diff_pct": 0.64,
      "within_5pct": 99.92,
      "median_if_shifted_pct": [
       3.23,
-      3.27
+      3.25
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 771,
-     "median_diff_pct": 0.173,
+     "dates": 779,
+     "median_diff_pct": 0.172,
      "p95_diff_pct": 0.7,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.77,
-      2.8
+      2.76
      ],
      "aligned": true
     },
@@ -2632,24 +2631,24 @@
    },
    "bonk": {
     "defillama": {
-     "dates": 1451,
+     "dates": 1459,
      "median_diff_pct": 0.172,
      "p95_diff_pct": 0.78,
      "within_5pct": 99.93,
      "median_if_shifted_pct": [
-      3.7,
-      3.73
+      3.68,
+      3.7
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1106,
-     "median_diff_pct": 0.2,
+     "dates": 1114,
+     "median_diff_pct": 0.199,
      "p95_diff_pct": 0.84,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
-      3.57,
-      3.58
+      3.55,
+      3.54
      ],
      "aligned": true
     },
@@ -2658,24 +2657,24 @@
    },
    "wif": {
     "defillama": {
-     "dates": 1101,
+     "dates": 1109,
      "median_diff_pct": 0.16,
      "p95_diff_pct": 0.78,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
-      3.89,
-      3.87
+      3.87,
+      3.86
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 771,
-     "median_diff_pct": 0.211,
+     "dates": 779,
+     "median_diff_pct": 0.209,
      "p95_diff_pct": 0.78,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.21,
-      3.24
+      3.23
      ],
      "aligned": true
     },
@@ -2684,24 +2683,24 @@
    },
    "floki": {
     "defillama": {
-     "dates": 1801,
+     "dates": 1809,
      "median_diff_pct": 0.152,
-     "p95_diff_pct": 1.04,
+     "p95_diff_pct": 1.03,
      "within_5pct": 99.94,
      "median_if_shifted_pct": [
-      2.99,
-      3.05
+      2.98,
+      3.03
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 763,
-     "median_diff_pct": 0.18,
+     "dates": 771,
+     "median_diff_pct": 0.179,
      "p95_diff_pct": 0.67,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.74,
-      2.72
+      2.72,
+      2.71
      ],
      "aligned": true
     },
@@ -2710,13 +2709,13 @@
    },
    "brett": {
     "defillama": {
-     "dates": 919,
+     "dates": 927,
      "median_diff_pct": 0.184,
      "p95_diff_pct": 0.72,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.71,
-      3.86
+      3.69,
+      3.84
      ],
      "aligned": true
     },
@@ -2725,24 +2724,24 @@
    },
    "popcat": {
     "defillama": {
-     "dates": 918,
-     "median_diff_pct": 0.172,
+     "dates": 926,
+     "median_diff_pct": 0.171,
      "p95_diff_pct": 0.88,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.99,
-      4.01
+      3.96,
+      3.98
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 679,
+     "dates": 687,
      "median_diff_pct": 0.21,
-     "p95_diff_pct": 0.86,
+     "p95_diff_pct": 0.85,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.28,
-      3.29
+      3.27,
+      3.25
      ],
      "aligned": true
     },
@@ -2751,13 +2750,13 @@
    },
    "mog": {
     "defillama": {
-     "dates": 920,
-     "median_diff_pct": 0.242,
-     "p95_diff_pct": 1.05,
+     "dates": 928,
+     "median_diff_pct": 0.241,
+     "p95_diff_pct": 1.02,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.9,
-      3.88
+      3.88,
+      3.8
      ],
      "aligned": true
     },
@@ -2777,24 +2776,24 @@
    },
    "turbo": {
     "defillama": {
-     "dates": 1328,
+     "dates": 1336,
      "median_diff_pct": 0.187,
-     "p95_diff_pct": 1.03,
-     "within_5pct": 99.77,
+     "p95_diff_pct": 1.05,
+     "within_5pct": 99.78,
      "median_if_shifted_pct": [
-      3.87,
-      3.79
+      3.85,
+      3.78
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 743,
+     "dates": 751,
      "median_diff_pct": 0.207,
-     "p95_diff_pct": 0.82,
+     "p95_diff_pct": 0.84,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.1,
-      3.06
+      3.07,
+      3.02
      ],
      "aligned": true
     },
@@ -2803,24 +2802,24 @@
    },
    "pengu": {
     "defillama": {
-     "dates": 699,
-     "median_diff_pct": 0.152,
+     "dates": 707,
+     "median_diff_pct": 0.153,
      "p95_diff_pct": 0.72,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.5,
-      3.57
+      3.49,
+      3.56
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 679,
+     "dates": 687,
      "median_diff_pct": 0.181,
      "p95_diff_pct": 0.76,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.46,
-      3.51
+      3.45,
+      3.49
      ],
      "aligned": true
     },
@@ -2829,24 +2828,24 @@
    },
    "trump": {
     "defillama": {
-     "dates": 705,
-     "median_diff_pct": 0.097,
+     "dates": 713,
+     "median_diff_pct": 0.098,
      "p95_diff_pct": 0.61,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.46,
-      2.38
+      2.36
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 702,
+     "dates": 710,
      "median_diff_pct": 0.162,
      "p95_diff_pct": 0.66,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.42,
-      2.37
+      2.36
      ],
      "aligned": true
     },
@@ -2855,13 +2854,13 @@
    },
    "melania": {
     "defillama": {
-     "dates": 696,
+     "dates": 704,
      "median_diff_pct": 0.137,
-     "p95_diff_pct": 0.56,
+     "p95_diff_pct": 0.55,
      "within_5pct": 99.86,
      "median_if_shifted_pct": [
-      2.39,
-      2.35
+      2.37,
+      2.34
      ],
      "aligned": true
     },
@@ -2870,24 +2869,24 @@
    },
    "fartcoin": {
     "defillama": {
-     "dates": 741,
-     "median_diff_pct": 0.226,
-     "p95_diff_pct": 1.3,
+     "dates": 749,
+     "median_diff_pct": 0.224,
+     "p95_diff_pct": 1.29,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      4.55,
-      4.67
+      4.51,
+      4.6
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 560,
-     "median_diff_pct": 0.222,
-     "p95_diff_pct": 1.15,
+     "dates": 568,
+     "median_diff_pct": 0.221,
+     "p95_diff_pct": 1.14,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.72,
-      3.76
+      3.68,
+      3.75
      ],
      "aligned": true
     },
@@ -2896,39 +2895,39 @@
    },
    "pnut": {
     "defillama": {
-     "dates": 741,
-     "median_diff_pct": 0.129,
-     "p95_diff_pct": 0.66,
-     "within_5pct": 99.33,
+     "dates": 749,
+     "median_diff_pct": 0.131,
+     "p95_diff_pct": 0.78,
+     "within_5pct": 98.4,
      "median_if_shifted_pct": [
-      3.27,
-      3.3
+      3.3,
+      3.33
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 709,
-     "median_diff_pct": 0.2,
-     "p95_diff_pct": 0.99,
-     "within_5pct": 99.15,
+     "dates": 717,
+     "median_diff_pct": 0.201,
+     "p95_diff_pct": 1.13,
+     "within_5pct": 98.05,
      "median_if_shifted_pct": [
-      3.2,
-      3.27
+      3.27,
+      3.29
      ],
      "aligned": true
     },
-    "withheld": 1,
-    "flagged": 0
+    "withheld": 4,
+    "flagged": 2
    },
    "bome": {
     "defillama": {
-     "dates": 1000,
+     "dates": 1008,
      "median_diff_pct": 0.142,
      "p95_diff_pct": 0.61,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.61,
-      3.6
+      3.59
      ],
      "aligned": true
     },
@@ -2937,23 +2936,23 @@
    },
    "spx": {
     "defillama": {
-     "dates": 774,
-     "median_diff_pct": 0.188,
+     "dates": 782,
+     "median_diff_pct": 0.187,
      "p95_diff_pct": 0.81,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      4.16,
-      4.22
+      4.14,
+      4.15
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 471,
-     "median_diff_pct": 0.202,
+     "dates": 479,
+     "median_diff_pct": 0.201,
      "p95_diff_pct": 0.75,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.57,
+      3.56,
       3.52
      ],
      "aligned": true
@@ -2963,23 +2962,23 @@
    },
    "wld": {
     "defillama": {
-     "dates": 1249,
+     "dates": 1257,
      "median_diff_pct": 0.168,
      "p95_diff_pct": 0.62,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.62,
-      3.69
+      3.61,
+      3.67
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 603,
+     "dates": 611,
      "median_diff_pct": 0.175,
      "p95_diff_pct": 0.77,
-     "within_5pct": 99.83,
+     "within_5pct": 99.84,
      "median_if_shifted_pct": [
-      3.21,
+      3.2,
       3.09
      ],
      "aligned": true
@@ -2989,23 +2988,23 @@
    },
    "tia": {
     "defillama": {
-     "dates": 1150,
+     "dates": 1158,
      "median_diff_pct": 0.16,
      "p95_diff_pct": 0.64,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.4,
-      3.38
+      3.39,
+      3.37
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1149,
+     "dates": 1157,
      "median_diff_pct": 0.189,
      "p95_diff_pct": 0.75,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
-      3.38,
+      3.37,
       3.36
      ],
      "aligned": true
@@ -3015,24 +3014,24 @@
    },
    "sei": {
     "defillama": {
-     "dates": 1225,
+     "dates": 1233,
      "median_diff_pct": 0.141,
      "p95_diff_pct": 0.76,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.02,
-      3.05
+      2.99,
+      3.0
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1225,
-     "median_diff_pct": 0.166,
+     "dates": 1233,
+     "median_diff_pct": 0.167,
      "p95_diff_pct": 0.72,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.03,
-      3.09
+      2.97,
+      3.07
      ],
      "aligned": true
     },
@@ -3041,24 +3040,24 @@
    },
    "pyth": {
     "defillama": {
-     "dates": 1128,
+     "dates": 1136,
      "median_diff_pct": 0.139,
      "p95_diff_pct": 0.56,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.24,
-      3.25
+      3.24
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 672,
+     "dates": 680,
      "median_diff_pct": 0.172,
      "p95_diff_pct": 0.65,
      "within_5pct": 99.85,
      "median_if_shifted_pct": [
-      2.93,
-      2.98
+      2.94,
+      2.97
      ],
      "aligned": true
     },
@@ -3067,13 +3066,13 @@
    },
    "jup": {
     "defillama": {
-     "dates": 1057,
+     "dates": 1065,
      "median_diff_pct": 0.126,
-     "p95_diff_pct": 0.57,
+     "p95_diff_pct": 0.56,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.39,
-      3.37
+      3.38,
+      3.35
      ],
      "aligned": true
     },
@@ -3082,24 +3081,24 @@
    },
    "jto": {
     "defillama": {
-     "dates": 1111,
+     "dates": 1119,
      "median_diff_pct": 0.178,
-     "p95_diff_pct": 0.64,
+     "p95_diff_pct": 0.65,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.44,
-      3.49
+      3.45,
+      3.51
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1113,
+     "dates": 1121,
      "median_diff_pct": 0.198,
      "p95_diff_pct": 0.78,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.43,
-      3.44
+      3.44,
+      3.46
      ],
      "aligned": true
     },
@@ -3108,19 +3107,19 @@
    },
    "ray": {
     "defillama": {
-     "dates": 2117,
+     "dates": 2125,
      "median_diff_pct": 0.168,
      "p95_diff_pct": 0.82,
-     "within_5pct": 99.57,
+     "within_5pct": 99.58,
      "median_if_shifted_pct": [
-      3.36,
+      3.35,
       3.41
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 344,
-     "median_diff_pct": 0.289,
+     "dates": 352,
+     "median_diff_pct": 0.285,
      "p95_diff_pct": 1.16,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
@@ -3134,8 +3133,8 @@
    },
    "orca": {
     "defillama": {
-     "dates": 1895,
-     "median_diff_pct": 0.233,
+     "dates": 1903,
+     "median_diff_pct": 0.232,
      "p95_diff_pct": 1.6,
      "within_5pct": 99.74,
      "median_if_shifted_pct": [
@@ -3145,13 +3144,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1787,
-     "median_diff_pct": 0.276,
+     "dates": 1795,
+     "median_diff_pct": 0.275,
      "p95_diff_pct": 1.56,
      "within_5pct": 99.83,
      "median_if_shifted_pct": [
       2.48,
-      2.56
+      2.55
      ],
      "aligned": true
     },
@@ -3160,24 +3159,24 @@
    },
    "w": {
     "defillama": {
-     "dates": 978,
+     "dates": 986,
      "median_diff_pct": 0.145,
      "p95_diff_pct": 0.59,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.38,
-      3.43
+      3.37,
+      3.42
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 540,
-     "median_diff_pct": 0.188,
+     "dates": 548,
+     "median_diff_pct": 0.189,
      "p95_diff_pct": 0.69,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.13,
-      3.27
+      3.18
      ],
      "aligned": true
     },
@@ -3186,24 +3185,24 @@
    },
    "strk": {
     "defillama": {
-     "dates": 1036,
+     "dates": 1044,
      "median_diff_pct": 0.137,
      "p95_diff_pct": 0.6,
      "within_5pct": 99.9,
      "median_if_shifted_pct": [
-      3.36,
-      3.31
+      3.38,
+      3.32
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1037,
-     "median_diff_pct": 0.28,
+     "dates": 1045,
+     "median_diff_pct": 0.277,
      "p95_diff_pct": 1.59,
      "within_5pct": 99.9,
      "median_if_shifted_pct": [
-      3.36,
-      3.41
+      3.39,
+      3.42
      ],
      "aligned": true
     },
@@ -3212,24 +3211,24 @@
    },
    "zk": {
     "defillama": {
-     "dates": 919,
+     "dates": 927,
      "median_diff_pct": 0.136,
      "p95_diff_pct": 0.57,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.18,
-      3.14
+      3.17,
+      3.13
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 820,
+     "dates": 828,
      "median_diff_pct": 0.193,
      "p95_diff_pct": 0.76,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.12,
-      3.16
+      3.11,
+      3.14
      ],
      "aligned": true
     },
@@ -3238,18 +3237,18 @@
    },
    "zro": {
     "defillama": {
-     "dates": 912,
-     "median_diff_pct": 0.167,
+     "dates": 920,
+     "median_diff_pct": 0.166,
      "p95_diff_pct": 0.61,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.33,
-      3.27
+      3.34,
+      3.28
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 912,
+     "dates": 920,
      "median_diff_pct": 0.205,
      "p95_diff_pct": 0.73,
      "within_5pct": 100.0,
@@ -3264,24 +3263,24 @@
    },
    "eigen": {
     "defillama": {
-     "dates": 813,
-     "median_diff_pct": 0.178,
+     "dates": 821,
+     "median_diff_pct": 0.177,
      "p95_diff_pct": 0.65,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.64,
-      3.72
+      3.62,
+      3.68
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 814,
-     "median_diff_pct": 0.218,
-     "p95_diff_pct": 0.85,
+     "dates": 822,
+     "median_diff_pct": 0.219,
+     "p95_diff_pct": 0.84,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.71,
-      3.7
+      3.66,
+      3.69
      ],
      "aligned": true
     },
@@ -3290,24 +3289,24 @@
    },
    "ethfi": {
     "defillama": {
-     "dates": 980,
+     "dates": 988,
      "median_diff_pct": 0.166,
      "p95_diff_pct": 0.7,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.44,
+      3.45,
       3.49
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 686,
+     "dates": 694,
      "median_diff_pct": 0.186,
-     "p95_diff_pct": 0.8,
+     "p95_diff_pct": 0.81,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.15,
-      3.05
+      3.06
      ],
      "aligned": true
     },
@@ -3316,8 +3315,8 @@
    },
    "ena": {
     "defillama": {
-     "dates": 980,
-     "median_diff_pct": 0.159,
+     "dates": 988,
+     "median_diff_pct": 0.158,
      "p95_diff_pct": 0.67,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
@@ -3327,10 +3326,10 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 567,
-     "median_diff_pct": 0.17,
+     "dates": 575,
+     "median_diff_pct": 0.168,
      "p95_diff_pct": 0.73,
-     "within_5pct": 99.82,
+     "within_5pct": 99.83,
      "median_if_shifted_pct": [
       3.45,
       3.39
@@ -3342,24 +3341,24 @@
    },
    "ondo": {
     "defillama": {
-     "dates": 1071,
+     "dates": 1079,
      "median_diff_pct": 0.15,
-     "p95_diff_pct": 0.69,
+     "p95_diff_pct": 0.7,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.03,
+      3.02,
       2.99
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1067,
-     "median_diff_pct": 0.164,
+     "dates": 1075,
+     "median_diff_pct": 0.163,
      "p95_diff_pct": 0.8,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
       3.0,
-      3.03
+      3.02
      ],
      "aligned": true
     },
@@ -3368,23 +3367,23 @@
    },
    "pendle": {
     "defillama": {
-     "dates": 1879,
-     "median_diff_pct": 0.216,
-     "p95_diff_pct": 1.89,
+     "dates": 1887,
+     "median_diff_pct": 0.215,
+     "p95_diff_pct": 1.88,
      "within_5pct": 99.68,
      "median_if_shifted_pct": [
       3.44,
-      3.46
+      3.45
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 637,
-     "median_diff_pct": 0.171,
+     "dates": 645,
+     "median_diff_pct": 0.168,
      "p95_diff_pct": 0.68,
      "within_5pct": 99.84,
      "median_if_shifted_pct": [
-      2.96,
+      2.94,
       3.11
      ],
      "aligned": true
@@ -3394,24 +3393,24 @@
    },
    "render": {
     "defillama": {
-     "dates": 920,
+     "dates": 928,
      "median_diff_pct": 0.159,
-     "p95_diff_pct": 0.73,
+     "p95_diff_pct": 0.72,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.0,
-      2.99
+      2.98,
+      2.98
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 920,
-     "median_diff_pct": 0.186,
+     "dates": 928,
+     "median_diff_pct": 0.185,
      "p95_diff_pct": 0.66,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.94,
-      3.04
+      2.92,
+      3.02
      ],
      "aligned": true
     },
@@ -3420,24 +3419,24 @@
    },
    "tao": {
     "defillama": {
-     "dates": 1392,
+     "dates": 1400,
      "median_diff_pct": 0.182,
      "p95_diff_pct": 1.04,
      "within_5pct": 99.86,
      "median_if_shifted_pct": [
-      3.31,
-      3.13
+      3.3,
+      3.12
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 672,
-     "median_diff_pct": 0.181,
+     "dates": 680,
+     "median_diff_pct": 0.182,
      "p95_diff_pct": 0.76,
-     "within_5pct": 99.4,
+     "within_5pct": 99.41,
      "median_if_shifted_pct": [
-      2.71,
-      2.7
+      2.69,
+      2.69
      ],
      "aligned": true
     },
@@ -3446,7 +3445,7 @@
    },
    "kas": {
     "defillama": {
-     "dates": 1532,
+     "dates": 1540,
      "median_diff_pct": 0.17,
      "p95_diff_pct": 1.16,
      "within_5pct": 99.87,
@@ -3461,24 +3460,24 @@
    },
    "hype": {
     "defillama": {
-     "dates": 740,
+     "dates": 748,
      "median_diff_pct": 0.161,
-     "p95_diff_pct": 0.66,
+     "p95_diff_pct": 0.65,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.06,
-      3.09
+      3.04,
+      3.08
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 322,
-     "median_diff_pct": 0.142,
+     "dates": 330,
+     "median_diff_pct": 0.136,
      "p95_diff_pct": 0.59,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.45,
-      2.43
+      2.43,
+      2.42
      ],
      "aligned": true
     },
@@ -3487,23 +3486,23 @@
    },
    "virtual": {
     "defillama": {
-     "dates": 741,
-     "median_diff_pct": 0.211,
+     "dates": 749,
+     "median_diff_pct": 0.21,
      "p95_diff_pct": 0.92,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.68,
+      3.64,
       3.72
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 239,
+     "dates": 247,
      "median_diff_pct": 0.168,
      "p95_diff_pct": 0.64,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.77,
+      2.76,
       2.66
      ],
      "aligned": true
@@ -3513,24 +3512,24 @@
    },
    "aero": {
     "defillama": {
-     "dates": 980,
+     "dates": 988,
      "median_diff_pct": 0.221,
-     "p95_diff_pct": 0.9,
+     "p95_diff_pct": 0.89,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.51,
-      3.63
+      3.5,
+      3.62
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 980,
-     "median_diff_pct": 0.171,
+     "dates": 988,
+     "median_diff_pct": 0.172,
      "p95_diff_pct": 0.8,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.5,
-      3.57
+      3.54
      ],
      "aligned": true
     },
@@ -3539,24 +3538,24 @@
    },
    "morpho": {
     "defillama": {
-     "dates": 741,
+     "dates": 749,
      "median_diff_pct": 0.147,
      "p95_diff_pct": 0.64,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.73,
-      2.86
+      2.7,
+      2.84
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 665,
-     "median_diff_pct": 0.171,
-     "p95_diff_pct": 0.65,
+     "dates": 673,
+     "median_diff_pct": 0.172,
+     "p95_diff_pct": 0.66,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.66,
-      2.81
+      2.8
      ],
      "aligned": true
     },
@@ -3565,7 +3564,7 @@
    },
    "mnt": {
     "defillama": {
-     "dates": 1225,
+     "dates": 1233,
      "median_diff_pct": 0.094,
      "p95_diff_pct": 0.52,
      "within_5pct": 100.0,
@@ -3580,13 +3579,13 @@
    },
    "okb": {
     "defillama": {
-     "dates": 2405,
+     "dates": 2413,
      "median_diff_pct": 0.118,
      "p95_diff_pct": 0.81,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       1.69,
-      1.71
+      1.72
      ],
      "aligned": true
     },
@@ -3595,13 +3594,13 @@
    },
    "leo": {
     "defillama": {
-     "dates": 1818,
+     "dates": 1826,
      "median_diff_pct": 0.148,
      "p95_diff_pct": 0.84,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       0.76,
-      0.74
+      0.73
      ],
      "aligned": true
     },
@@ -3610,24 +3609,24 @@
    },
    "cro": {
     "defillama": {
-     "dates": 2784,
+     "dates": 2792,
      "median_diff_pct": 0.186,
      "p95_diff_pct": 1.82,
      "within_5pct": 99.03,
      "median_if_shifted_pct": [
-      2.1,
-      2.11
+      2.09,
+      2.1
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1877,
-     "median_diff_pct": 0.169,
+     "dates": 1885,
+     "median_diff_pct": 0.168,
      "p95_diff_pct": 0.7,
      "within_5pct": 99.84,
      "median_if_shifted_pct": [
-      1.95,
-      1.95
+      1.94,
+      1.93
      ],
      "aligned": true
     },
@@ -3636,13 +3635,13 @@
    },
    "gt": {
     "defillama": {
-     "dates": 2671,
+     "dates": 2679,
      "median_diff_pct": 0.147,
      "p95_diff_pct": 0.86,
      "within_5pct": 99.96,
      "median_if_shifted_pct": [
-      1.42,
-      1.42
+      1.41,
+      1.41
      ],
      "aligned": true
     },
@@ -3651,9 +3650,9 @@
    },
    "ftt": {
     "defillama": {
-     "dates": 2581,
+     "dates": 2589,
      "median_diff_pct": 0.171,
-     "p95_diff_pct": 0.82,
+     "p95_diff_pct": 0.81,
      "within_5pct": 99.88,
      "median_if_shifted_pct": [
       2.54,
@@ -3666,13 +3665,13 @@
    },
    "cel": {
     "defillama": {
-     "dates": 2440,
-     "median_diff_pct": 0.362,
+     "dates": 2448,
+     "median_diff_pct": 0.363,
      "p95_diff_pct": 3.09,
-     "within_5pct": 98.32,
+     "within_5pct": 98.33,
      "median_if_shifted_pct": [
-      3.1,
-      3.07
+      3.09,
+      3.06
      ],
      "aligned": true
     },
@@ -3681,9 +3680,9 @@
    },
    "lunc": {
     "defillama": {
-     "dates": 2431,
+     "dates": 2439,
      "median_diff_pct": 0.191,
-     "p95_diff_pct": 1.32,
+     "p95_diff_pct": 1.34,
      "within_5pct": 99.1,
      "median_if_shifted_pct": [
       2.76,
@@ -3700,7 +3699,7 @@
    },
    "cake": {
     "defillama": {
-     "dates": 2122,
+     "dates": 2130,
      "median_diff_pct": 0.131,
      "p95_diff_pct": 0.54,
      "within_5pct": 99.95,
@@ -3711,13 +3710,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 560,
-     "median_diff_pct": 0.14,
-     "p95_diff_pct": 0.62,
+     "dates": 568,
+     "median_diff_pct": 0.139,
+     "p95_diff_pct": 0.6,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.05,
-      2.01
+      2.03,
+      2.0
      ],
      "aligned": true
     },
@@ -3726,12 +3725,12 @@
    },
    "twt": {
     "defillama": {
-     "dates": 1636,
-     "median_diff_pct": 0.122,
+     "dates": 1644,
+     "median_diff_pct": 0.121,
      "p95_diff_pct": 0.51,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      1.97,
+      1.96,
       1.96
      ],
      "aligned": true
@@ -3741,13 +3740,13 @@
    },
    "woo": {
     "defillama": {
-     "dates": 2222,
-     "median_diff_pct": 0.153,
+     "dates": 2230,
+     "median_diff_pct": 0.152,
      "p95_diff_pct": 1.16,
      "within_5pct": 99.46,
      "median_if_shifted_pct": [
-      3.53,
-      3.55
+      3.51,
+      3.53
      ],
      "aligned": true
     },
@@ -3756,23 +3755,23 @@
    },
    "gno": {
     "defillama": {
-     "dates": 3494,
+     "dates": 3502,
      "median_diff_pct": 0.281,
-     "p95_diff_pct": 4.89,
-     "within_5pct": 95.13,
+     "p95_diff_pct": 4.88,
+     "within_5pct": 95.15,
      "median_if_shifted_pct": [
       2.11,
-      2.37
+      2.36
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1617,
-     "median_diff_pct": 0.303,
+     "dates": 1625,
+     "median_diff_pct": 0.305,
      "p95_diff_pct": 1.38,
-     "within_5pct": 99.81,
+     "within_5pct": 99.82,
      "median_if_shifted_pct": [
-      1.81,
+      1.8,
       1.86
      ],
      "aligned": true
@@ -3782,24 +3781,24 @@
    },
    "lpt": {
     "defillama": {
-     "dates": 2843,
+     "dates": 2851,
      "median_diff_pct": 0.246,
      "p95_diff_pct": 3.94,
-     "within_5pct": 96.34,
+     "within_5pct": 96.35,
      "median_if_shifted_pct": [
-      3.12,
-      3.2
+      3.11,
+      3.19
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2009,
+     "dates": 2017,
      "median_diff_pct": 0.227,
-     "p95_diff_pct": 0.95,
+     "p95_diff_pct": 0.99,
      "within_5pct": 99.8,
      "median_if_shifted_pct": [
-      2.84,
-      2.86
+      2.82,
+      2.84
      ],
      "aligned": true
     },
@@ -3808,24 +3807,24 @@
    },
    "mask": {
     "defillama": {
-     "dates": 2106,
+     "dates": 2114,
      "median_diff_pct": 0.164,
      "p95_diff_pct": 0.87,
      "within_5pct": 99.86,
      "median_if_shifted_pct": [
       2.79,
-      2.8
+      2.79
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1988,
-     "median_diff_pct": 0.266,
+     "dates": 1996,
+     "median_diff_pct": 0.265,
      "p95_diff_pct": 1.34,
      "within_5pct": 99.75,
      "median_if_shifted_pct": [
       2.76,
-      2.79
+      2.78
      ],
      "aligned": true
     },
@@ -3834,66 +3833,10 @@
    },
    "ssv": {
     "defillama": {
-     "dates": 1886,
+     "dates": 1894,
      "median_diff_pct": 0.169,
      "p95_diff_pct": 0.87,
      "within_5pct": 100.0,
-     "median_if_shifted_pct": [
-      3.25,
-      3.23
-     ],
-     "aligned": true
-    },
-    "withheld": 0,
-    "flagged": 0
-   },
-   "rpl": {
-    "defillama": {
-     "dates": 1538,
-     "median_diff_pct": 0.137,
-     "p95_diff_pct": 1.37,
-     "within_5pct": 99.35,
-     "median_if_shifted_pct": [
-      2.68,
-      2.73
-     ],
-     "aligned": true
-    },
-    "coinbase": {
-     "dates": 1475,
-     "median_diff_pct": 0.237,
-     "p95_diff_pct": 1.12,
-     "within_5pct": 100.0,
-     "median_if_shifted_pct": [
-      2.71,
-      2.71
-     ],
-     "aligned": true
-    },
-    "withheld": 0,
-    "flagged": 1
-   },
-   "ordi": {
-    "defillama": {
-     "dates": 1324,
-     "median_diff_pct": 0.154,
-     "p95_diff_pct": 0.65,
-     "within_5pct": 99.85,
-     "median_if_shifted_pct": [
-      3.28,
-      3.29
-     ],
-     "aligned": true
-    },
-    "withheld": 0,
-    "flagged": 0
-   },
-   "sats": {
-    "defillama": {
-     "dates": 1139,
-     "median_diff_pct": 0.165,
-     "p95_diff_pct": 0.73,
-     "within_5pct": 99.91,
      "median_if_shifted_pct": [
       3.24,
       3.22
@@ -3903,14 +3846,70 @@
     "withheld": 0,
     "flagged": 0
    },
+   "rpl": {
+    "defillama": {
+     "dates": 1546,
+     "median_diff_pct": 0.137,
+     "p95_diff_pct": 1.31,
+     "within_5pct": 99.35,
+     "median_if_shifted_pct": [
+      2.67,
+      2.7
+     ],
+     "aligned": true
+    },
+    "coinbase": {
+     "dates": 1483,
+     "median_diff_pct": 0.236,
+     "p95_diff_pct": 1.12,
+     "within_5pct": 100.0,
+     "median_if_shifted_pct": [
+      2.69,
+      2.7
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 1
+   },
+   "ordi": {
+    "defillama": {
+     "dates": 1332,
+     "median_diff_pct": 0.154,
+     "p95_diff_pct": 0.65,
+     "within_5pct": 99.85,
+     "median_if_shifted_pct": [
+      3.26,
+      3.26
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
+   "sats": {
+    "defillama": {
+     "dates": 1147,
+     "median_diff_pct": 0.165,
+     "p95_diff_pct": 0.73,
+     "within_5pct": 99.91,
+     "median_if_shifted_pct": [
+      3.22,
+      3.19
+     ],
+     "aligned": true
+    },
+    "withheld": 0,
+    "flagged": 0
+   },
    "not": {
     "defillama": {
-     "dates": 918,
+     "dates": 926,
      "median_diff_pct": 0.141,
      "p95_diff_pct": 0.59,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.82,
+      2.83,
       2.88
      ],
      "aligned": true
@@ -3920,13 +3919,13 @@
    },
    "ip": {
     "defillama": {
-     "dates": 635,
-     "median_diff_pct": 0.163,
+     "dates": 643,
+     "median_diff_pct": 0.164,
      "p95_diff_pct": 0.87,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.91,
-      2.91
+      2.87,
+      2.89
      ],
      "aligned": true
     },
@@ -3946,24 +3945,24 @@
    },
    "bera": {
     "defillama": {
-     "dates": 635,
+     "dates": 643,
      "median_diff_pct": 0.149,
      "p95_diff_pct": 0.61,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.3,
-      3.28
+      3.25
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 636,
-     "median_diff_pct": 0.198,
+     "dates": 644,
+     "median_diff_pct": 0.197,
      "p95_diff_pct": 0.73,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.3,
-      3.26
+      3.25
      ],
      "aligned": true
     },
@@ -3972,24 +3971,24 @@
    },
    "kaito": {
     "defillama": {
-     "dates": 636,
+     "dates": 644,
      "median_diff_pct": 0.142,
-     "p95_diff_pct": 0.67,
+     "p95_diff_pct": 0.66,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.1,
-      3.12
+      3.09,
+      3.06
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 636,
+     "dates": 644,
      "median_diff_pct": 0.191,
      "p95_diff_pct": 0.74,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.12,
-      3.14
+      3.1,
+      3.06
      ],
      "aligned": true
     },
@@ -3998,12 +3997,12 @@
    },
    "move": {
     "defillama": {
-     "dates": 740,
-     "median_diff_pct": 0.15,
+     "dates": 748,
+     "median_diff_pct": 0.151,
      "p95_diff_pct": 0.64,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.97,
+      2.98,
       2.89
      ],
      "aligned": true
@@ -4024,24 +4023,24 @@
    },
    "wal": {
     "defillama": {
-     "dates": 588,
+     "dates": 596,
      "median_diff_pct": 0.13,
-     "p95_diff_pct": 0.48,
+     "p95_diff_pct": 0.5,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.79,
-      2.84
+      2.78,
+      2.81
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 316,
-     "median_diff_pct": 0.286,
+     "dates": 324,
+     "median_diff_pct": 0.285,
      "p95_diff_pct": 1.36,
-     "within_5pct": 99.68,
+     "within_5pct": 99.69,
      "median_if_shifted_pct": [
-      2.65,
-      2.71
+      2.59,
+      2.64
      ],
      "aligned": true
     },
@@ -4050,24 +4049,24 @@
    },
    "pump": {
     "defillama": {
-     "dates": 528,
-     "median_diff_pct": 0.21,
+     "dates": 536,
+     "median_diff_pct": 0.208,
      "p95_diff_pct": 0.82,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      4.35,
-      4.25
+      4.33,
+      4.24
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 527,
-     "median_diff_pct": 0.224,
+     "dates": 535,
+     "median_diff_pct": 0.22,
      "p95_diff_pct": 0.97,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       4.34,
-      4.25
+      4.23
      ],
      "aligned": true
     },
@@ -4076,19 +4075,19 @@
    },
    "xpl": {
     "defillama": {
-     "dates": 455,
-     "median_diff_pct": 0.176,
-     "p95_diff_pct": 0.77,
+     "dates": 463,
+     "median_diff_pct": 0.177,
+     "p95_diff_pct": 0.74,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.76,
-      3.94
+      3.92
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 387,
-     "median_diff_pct": 0.185,
+     "dates": 395,
+     "median_diff_pct": 0.187,
      "p95_diff_pct": 0.77,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
@@ -4102,24 +4101,24 @@
    },
    "wlfi": {
     "defillama": {
-     "dates": 479,
+     "dates": 487,
      "median_diff_pct": 0.11,
      "p95_diff_pct": 0.49,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       1.83,
-      1.89
+      1.9
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 479,
-     "median_diff_pct": 0.141,
-     "p95_diff_pct": 0.63,
+     "dates": 487,
+     "median_diff_pct": 0.143,
+     "p95_diff_pct": 0.6,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      1.88,
-      1.92
+      1.9,
+      1.93
      ],
      "aligned": true
     },
@@ -4128,24 +4127,24 @@
    },
    "mon": {
     "defillama": {
-     "dates": 395,
-     "median_diff_pct": 0.173,
+     "dates": 403,
+     "median_diff_pct": 0.17,
      "p95_diff_pct": 0.84,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.36,
-      3.48
+      3.46
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 395,
+     "dates": 403,
      "median_diff_pct": 0.182,
-     "p95_diff_pct": 1.03,
+     "p95_diff_pct": 1.01,
      "within_5pct": 99.75,
      "median_if_shifted_pct": [
       3.36,
-      3.52
+      3.51
      ],
      "aligned": true
     },
@@ -4154,24 +4153,24 @@
    },
    "aster": {
     "defillama": {
-     "dates": 454,
+     "dates": 462,
      "median_diff_pct": 0.108,
-     "p95_diff_pct": 0.56,
+     "p95_diff_pct": 0.54,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      1.82,
-      1.78
+      1.7,
+      1.75
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 399,
+     "dates": 407,
      "median_diff_pct": 0.135,
-     "p95_diff_pct": 0.52,
+     "p95_diff_pct": 0.5,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      1.41,
-      1.58
+      1.4,
+      1.52
      ],
      "aligned": true
     },
@@ -4180,24 +4179,24 @@
    },
    "zora": {
     "defillama": {
-     "dates": 588,
-     "median_diff_pct": 0.14,
+     "dates": 596,
+     "median_diff_pct": 0.139,
      "p95_diff_pct": 0.83,
      "within_5pct": 99.83,
      "median_if_shifted_pct": [
-      3.12,
+      3.11,
       3.13
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 589,
+     "dates": 597,
      "median_diff_pct": 0.209,
      "p95_diff_pct": 1.24,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.1,
-      3.16
+      3.09,
+      3.15
      ],
      "aligned": true
     },
@@ -4206,24 +4205,24 @@
    },
    "vvv": {
     "defillama": {
-     "dates": 635,
-     "median_diff_pct": 0.192,
+     "dates": 643,
+     "median_diff_pct": 0.189,
      "p95_diff_pct": 0.73,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.74,
-      3.76
+      3.7,
+      3.74
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 636,
-     "median_diff_pct": 0.278,
-     "p95_diff_pct": 1.03,
+     "dates": 644,
+     "median_diff_pct": 0.277,
+     "p95_diff_pct": 1.0,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.76,
-      3.78
+      3.74,
+      3.77
      ],
      "aligned": true
     },
@@ -4232,13 +4231,13 @@
    },
    "snt": {
     "defillama": {
-     "dates": 3324,
-     "median_diff_pct": 0.499,
+     "dates": 3332,
+     "median_diff_pct": 0.498,
      "p95_diff_pct": 4.38,
-     "within_5pct": 95.79,
+     "within_5pct": 95.8,
      "median_if_shifted_pct": [
-      2.52,
-      2.63
+      2.51,
+      2.62
      ],
      "aligned": true
     },
@@ -4258,23 +4257,23 @@
    },
    "bnt": {
     "defillama": {
-     "dates": 3397,
+     "dates": 3405,
      "median_diff_pct": 0.23,
-     "p95_diff_pct": 3.8,
-     "within_5pct": 96.29,
+     "p95_diff_pct": 3.73,
+     "within_5pct": 96.3,
      "median_if_shifted_pct": [
-      2.32,
-      2.54
+      2.31,
+      2.53
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2200,
+     "dates": 2208,
      "median_diff_pct": 0.21,
      "p95_diff_pct": 0.8,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
-      2.21,
+      2.2,
       2.21
      ],
      "aligned": true
@@ -4284,24 +4283,24 @@
    },
    "cvc": {
     "defillama": {
-     "dates": 3328,
-     "median_diff_pct": 0.368,
+     "dates": 3336,
+     "median_diff_pct": 0.366,
      "p95_diff_pct": 3.42,
-     "within_5pct": 96.78,
+     "within_5pct": 96.79,
      "median_if_shifted_pct": [
-      2.71,
-      2.95
+      2.7,
+      2.94
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1877,
-     "median_diff_pct": 0.218,
+     "dates": 1885,
+     "median_diff_pct": 0.217,
      "p95_diff_pct": 0.89,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.35,
-      2.39
+      2.34,
+      2.37
      ],
      "aligned": true
     },
@@ -4310,10 +4309,10 @@
    },
    "powr": {
     "defillama": {
-     "dates": 3274,
+     "dates": 3282,
      "median_diff_pct": 0.326,
      "p95_diff_pct": 3.06,
-     "within_5pct": 97.34,
+     "within_5pct": 97.35,
      "median_if_shifted_pct": [
       2.67,
       2.78
@@ -4321,12 +4320,12 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1861,
+     "dates": 1869,
      "median_diff_pct": 0.205,
      "p95_diff_pct": 1.04,
      "within_5pct": 99.84,
      "median_if_shifted_pct": [
-      2.33,
+      2.34,
       2.41
      ],
      "aligned": true
@@ -4336,12 +4335,12 @@
    },
    "ron": {
     "defillama": {
-     "dates": 1776,
+     "dates": 1784,
      "median_diff_pct": 0.188,
      "p95_diff_pct": 1.06,
      "within_5pct": 99.94,
      "median_if_shifted_pct": [
-      2.67,
+      2.66,
       2.63
      ],
      "aligned": true
@@ -4351,13 +4350,13 @@
    },
    "slp": {
     "defillama": {
-     "dates": 2207,
-     "median_diff_pct": 0.21,
+     "dates": 2215,
+     "median_diff_pct": 0.211,
      "p95_diff_pct": 1.28,
      "within_5pct": 99.23,
      "median_if_shifted_pct": [
       2.84,
-      2.83
+      2.82
      ],
      "aligned": true
     },
@@ -4366,24 +4365,24 @@
    },
    "ilv": {
     "defillama": {
-     "dates": 2085,
-     "median_diff_pct": 0.144,
+     "dates": 2093,
+     "median_diff_pct": 0.145,
      "p95_diff_pct": 1.18,
      "within_5pct": 99.47,
      "median_if_shifted_pct": [
-      2.8,
-      2.85
+      2.79,
+      2.84
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1533,
-     "median_diff_pct": 0.185,
+     "dates": 1541,
+     "median_diff_pct": 0.186,
      "p95_diff_pct": 0.75,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.64,
-      2.64
+      2.62,
+      2.63
      ],
      "aligned": true
     },
@@ -4392,13 +4391,13 @@
    },
    "ygg": {
     "defillama": {
-     "dates": 1964,
+     "dates": 1972,
      "median_diff_pct": 0.152,
      "p95_diff_pct": 0.77,
      "within_5pct": 99.75,
      "median_if_shifted_pct": [
       3.46,
-      3.51
+      3.5
      ],
      "aligned": true
     },
@@ -4407,24 +4406,24 @@
    },
    "super": {
     "defillama": {
-     "dates": 2118,
+     "dates": 2126,
      "median_diff_pct": 0.156,
      "p95_diff_pct": 0.99,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
       3.27,
-      3.22
+      3.23
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1843,
+     "dates": 1851,
      "median_diff_pct": 0.21,
      "p95_diff_pct": 1.0,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.0,
-      2.97
+      2.98
      ],
      "aligned": true
     },
@@ -4433,24 +4432,24 @@
    },
    "trb": {
     "defillama": {
-     "dates": 2276,
-     "median_diff_pct": 0.164,
+     "dates": 2284,
+     "median_diff_pct": 0.163,
      "p95_diff_pct": 1.03,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
       3.19,
-      3.23
+      3.22
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2058,
+     "dates": 2066,
      "median_diff_pct": 0.194,
      "p95_diff_pct": 0.9,
      "within_5pct": 99.76,
      "median_if_shifted_pct": [
       2.98,
-      3.0
+      2.99
      ],
      "aligned": true
     },
@@ -4459,24 +4458,24 @@
    },
    "api3": {
     "defillama": {
-     "dates": 2192,
+     "dates": 2200,
      "median_diff_pct": 0.176,
      "p95_diff_pct": 1.12,
      "within_5pct": 99.86,
      "median_if_shifted_pct": [
       3.17,
-      3.14
+      3.13
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1841,
+     "dates": 1849,
      "median_diff_pct": 0.204,
-     "p95_diff_pct": 0.93,
+     "p95_diff_pct": 0.91,
      "within_5pct": 99.73,
      "median_if_shifted_pct": [
       2.87,
-      2.91
+      2.9
      ],
      "aligned": true
     },
@@ -4485,24 +4484,24 @@
    },
    "skl": {
     "defillama": {
-     "dates": 2184,
+     "dates": 2192,
      "median_diff_pct": 0.165,
      "p95_diff_pct": 0.98,
      "within_5pct": 99.95,
      "median_if_shifted_pct": [
-      3.06,
-      3.06
+      3.04,
+      3.05
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2114,
+     "dates": 2122,
      "median_diff_pct": 0.269,
-     "p95_diff_pct": 1.2,
+     "p95_diff_pct": 1.19,
      "within_5pct": 99.95,
      "median_if_shifted_pct": [
-      3.02,
-      3.09
+      3.0,
+      3.08
      ],
      "aligned": true
     },
@@ -4511,24 +4510,24 @@
    },
    "glm": {
     "defillama": {
-     "dates": 2195,
+     "dates": 2203,
      "median_diff_pct": 0.262,
-     "p95_diff_pct": 2.25,
-     "within_5pct": 99.45,
+     "p95_diff_pct": 2.23,
+     "within_5pct": 99.46,
      "median_if_shifted_pct": [
-      2.46,
-      2.45
+      2.45,
+      2.44
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1751,
-     "median_diff_pct": 0.219,
+     "dates": 1759,
+     "median_diff_pct": 0.217,
      "p95_diff_pct": 0.94,
      "within_5pct": 99.83,
      "median_if_shifted_pct": [
-      2.15,
-      2.2
+      2.14,
+      2.19
      ],
      "aligned": true
     },
@@ -4537,13 +4536,13 @@
    },
    "xdc": {
     "defillama": {
-     "dates": 2206,
+     "dates": 2214,
      "median_diff_pct": 0.216,
      "p95_diff_pct": 2.81,
-     "within_5pct": 98.73,
+     "within_5pct": 98.74,
      "median_if_shifted_pct": [
       2.03,
-      2.0
+      1.99
      ],
      "aligned": true
     },
@@ -4552,24 +4551,24 @@
    },
    "qnt": {
     "defillama": {
-     "dates": 2797,
+     "dates": 2805,
      "median_diff_pct": 0.191,
      "p95_diff_pct": 3.7,
-     "within_5pct": 97.35,
+     "within_5pct": 97.36,
      "median_if_shifted_pct": [
       2.71,
-      2.64
+      2.63
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 2009,
+     "dates": 2017,
      "median_diff_pct": 0.167,
      "p95_diff_pct": 0.83,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.28,
-      2.3
+      2.29
      ],
      "aligned": true
     },
@@ -4578,7 +4577,7 @@
    },
    "flr": {
     "defillama": {
-     "dates": 1439,
+     "dates": 1447,
      "median_diff_pct": 0.116,
      "p95_diff_pct": 0.82,
      "within_5pct": 100.0,
@@ -4589,8 +4588,8 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1350,
-     "median_diff_pct": 0.152,
+     "dates": 1358,
+     "median_diff_pct": 0.151,
      "p95_diff_pct": 0.67,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
@@ -4604,7 +4603,7 @@
    },
    "astr": {
     "defillama": {
-     "dates": 1641,
+     "dates": 1649,
      "median_diff_pct": 0.115,
      "p95_diff_pct": 0.51,
      "within_5pct": 100.0,
@@ -4619,13 +4618,13 @@
    },
    "glmr": {
     "defillama": {
-     "dates": 1636,
+     "dates": 1644,
      "median_diff_pct": 0.132,
-     "p95_diff_pct": 0.61,
+     "p95_diff_pct": 0.62,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       2.74,
-      2.72
+      2.73
      ],
      "aligned": true
     },
@@ -4634,10 +4633,10 @@
    },
    "xch": {
     "defillama": {
-     "dates": 1638,
-     "median_diff_pct": 0.172,
+     "dates": 1646,
+     "median_diff_pct": 0.173,
      "p95_diff_pct": 1.02,
-     "within_5pct": 99.69,
+     "within_5pct": 99.7,
      "median_if_shifted_pct": [
       2.0,
       1.97
@@ -4649,13 +4648,13 @@
    },
    "nexo": {
     "defillama": {
-     "dates": 2719,
-     "median_diff_pct": 0.201,
-     "p95_diff_pct": 1.4,
+     "dates": 2727,
+     "median_diff_pct": 0.2,
+     "p95_diff_pct": 1.39,
      "within_5pct": 99.74,
      "median_if_shifted_pct": [
-      1.87,
-      1.89
+      1.86,
+      1.88
      ],
      "aligned": true
     },
@@ -4664,10 +4663,10 @@
    },
    "cvx": {
     "defillama": {
-     "dates": 2005,
+     "dates": 2013,
      "median_diff_pct": 0.159,
      "p95_diff_pct": 1.9,
-     "within_5pct": 98.9,
+     "within_5pct": 98.91,
      "median_if_shifted_pct": [
       3.25,
       3.24
@@ -4675,12 +4674,12 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1568,
-     "median_diff_pct": 0.198,
+     "dates": 1576,
+     "median_diff_pct": 0.197,
      "p95_diff_pct": 0.75,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.86,
+      2.85,
       2.89
      ],
      "aligned": true
@@ -4690,12 +4689,12 @@
    },
    "fxs": {
     "defillama": {
-     "dates": 2175,
+     "dates": 2183,
      "median_diff_pct": 0.195,
-     "p95_diff_pct": 2.27,
-     "within_5pct": 98.39,
+     "p95_diff_pct": 2.29,
+     "within_5pct": 98.4,
      "median_if_shifted_pct": [
-      3.03,
+      3.04,
       3.12
      ],
      "aligned": true
@@ -4705,24 +4704,24 @@
    },
    "spell": {
     "defillama": {
-     "dates": 1903,
-     "median_diff_pct": 0.169,
+     "dates": 1911,
+     "median_diff_pct": 0.168,
      "p95_diff_pct": 0.96,
      "within_5pct": 99.74,
      "median_if_shifted_pct": [
-      2.39,
-      2.46
+      2.38,
+      2.45
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1843,
-     "median_diff_pct": 0.163,
+     "dates": 1851,
+     "median_diff_pct": 0.164,
      "p95_diff_pct": 0.77,
      "within_5pct": 99.95,
      "median_if_shifted_pct": [
-      2.29,
-      2.31
+      2.28,
+      2.3
      ],
      "aligned": true
     },
@@ -4731,24 +4730,24 @@
    },
    "perp": {
     "defillama": {
-     "dates": 2121,
+     "dates": 2129,
      "median_diff_pct": 0.194,
      "p95_diff_pct": 1.11,
      "within_5pct": 99.91,
      "median_if_shifted_pct": [
-      3.04,
-      3.05
+      3.03,
+      3.04
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1892,
+     "dates": 1900,
      "median_diff_pct": 0.234,
      "p95_diff_pct": 1.35,
      "within_5pct": 99.84,
      "median_if_shifted_pct": [
       2.8,
-      2.87
+      2.86
      ],
      "aligned": true
     },
@@ -4757,23 +4756,23 @@
    },
    "audio": {
     "defillama": {
-     "dates": 2234,
-     "median_diff_pct": 0.179,
+     "dates": 2242,
+     "median_diff_pct": 0.178,
      "p95_diff_pct": 1.1,
      "within_5pct": 99.96,
      "median_if_shifted_pct": [
-      2.65,
+      2.63,
       2.63
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1428,
-     "median_diff_pct": 0.199,
+     "dates": 1436,
+     "median_diff_pct": 0.198,
      "p95_diff_pct": 0.84,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.06,
+      2.05,
       2.1
      ],
      "aligned": true
@@ -4783,7 +4782,7 @@
    },
    "jst": {
     "defillama": {
-     "dates": 2292,
+     "dates": 2300,
      "median_diff_pct": 0.121,
      "p95_diff_pct": 1.02,
      "within_5pct": 100.0,
@@ -4798,13 +4797,13 @@
    },
    "sun": {
     "defillama": {
-     "dates": 2003,
-     "median_diff_pct": 0.091,
+     "dates": 2011,
+     "median_diff_pct": 0.09,
      "p95_diff_pct": 0.54,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      1.57,
-      1.58
+      1.56,
+      1.55
      ],
      "aligned": true
     },
@@ -4813,7 +4812,7 @@
    },
    "win": {
     "defillama": {
-     "dates": 2649,
+     "dates": 2657,
      "median_diff_pct": 0.152,
      "p95_diff_pct": 1.07,
      "within_5pct": 99.28,
@@ -4828,12 +4827,12 @@
    },
    "bttc": {
     "defillama": {
-     "dates": 1786,
-     "median_diff_pct": 0.208,
-     "p95_diff_pct": 1.06,
+     "dates": 1794,
+     "median_diff_pct": 0.209,
+     "p95_diff_pct": 1.09,
      "within_5pct": 99.78,
      "median_if_shifted_pct": [
-      1.49,
+      1.48,
       1.44
      ],
      "aligned": true
@@ -4843,13 +4842,13 @@
    },
    "core": {
     "defillama": {
-     "dates": 1413,
-     "median_diff_pct": 0.149,
-     "p95_diff_pct": 0.71,
+     "dates": 1421,
+     "median_diff_pct": 0.15,
+     "p95_diff_pct": 0.72,
      "within_5pct": 99.79,
      "median_if_shifted_pct": [
-      2.66,
-      2.66
+      2.67,
+      2.69
      ],
      "aligned": true
     },
@@ -4858,24 +4857,24 @@
    },
    "metis": {
     "defillama": {
-     "dates": 1635,
-     "median_diff_pct": 0.156,
+     "dates": 1643,
+     "median_diff_pct": 0.157,
      "p95_diff_pct": 0.66,
      "within_5pct": 99.94,
      "median_if_shifted_pct": [
-      2.93,
+      2.91,
       2.93
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1640,
-     "median_diff_pct": 0.259,
-     "p95_diff_pct": 1.32,
+     "dates": 1648,
+     "median_diff_pct": 0.26,
+     "p95_diff_pct": 1.34,
      "within_5pct": 99.76,
      "median_if_shifted_pct": [
       2.96,
-      2.96
+      2.94
      ],
      "aligned": true
     },
@@ -4884,9 +4883,9 @@
    },
    "akt": {
     "defillama": {
-     "dates": 2095,
+     "dates": 2103,
      "median_diff_pct": 0.25,
-     "p95_diff_pct": 1.35,
+     "p95_diff_pct": 1.34,
      "within_5pct": 99.95,
      "median_if_shifted_pct": [
       3.15,
@@ -4895,13 +4894,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1010,
+     "dates": 1018,
      "median_diff_pct": 0.207,
      "p95_diff_pct": 0.86,
      "within_5pct": 99.9,
      "median_if_shifted_pct": [
-      3.13,
-      3.19
+      3.12,
+      3.18
      ],
      "aligned": true
     },
@@ -4910,7 +4909,7 @@
    },
    "ath": {
     "defillama": {
-     "dates": 882,
+     "dates": 890,
      "median_diff_pct": 0.152,
      "p95_diff_pct": 0.74,
      "within_5pct": 100.0,
@@ -4921,8 +4920,8 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 651,
-     "median_diff_pct": 0.226,
+     "dates": 659,
+     "median_diff_pct": 0.225,
      "p95_diff_pct": 0.89,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
@@ -4936,7 +4935,7 @@
    },
    "syrup": {
     "defillama": {
-     "dates": 697,
+     "dates": 705,
      "median_diff_pct": 0.148,
      "p95_diff_pct": 0.62,
      "within_5pct": 100.0,
@@ -4947,9 +4946,9 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 651,
+     "dates": 659,
      "median_diff_pct": 0.189,
-     "p95_diff_pct": 0.74,
+     "p95_diff_pct": 0.75,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.01,
@@ -4962,24 +4961,24 @@
    },
    "lqty": {
     "defillama": {
-     "dates": 1808,
-     "median_diff_pct": 0.192,
+     "dates": 1816,
+     "median_diff_pct": 0.191,
      "p95_diff_pct": 1.23,
      "within_5pct": 99.39,
      "median_if_shifted_pct": [
-      2.79,
-      2.78
+      2.78,
+      2.77
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1806,
-     "median_diff_pct": 0.243,
+     "dates": 1814,
+     "median_diff_pct": 0.242,
      "p95_diff_pct": 1.31,
      "within_5pct": 99.72,
      "median_if_shifted_pct": [
-      2.77,
-      2.68
+      2.76,
+      2.67
      ],
      "aligned": true
     },
@@ -4988,8 +4987,8 @@
    },
    "flux": {
     "defillama": {
-     "dates": 2035,
-     "median_diff_pct": 0.152,
+     "dates": 2043,
+     "median_diff_pct": 0.153,
      "p95_diff_pct": 1.1,
      "within_5pct": 99.66,
      "median_if_shifted_pct": [
@@ -5003,8 +5002,8 @@
    },
    "zen": {
     "defillama": {
-     "dates": 2699,
-     "median_diff_pct": 0.179,
+     "dates": 2707,
+     "median_diff_pct": 0.178,
      "p95_diff_pct": 1.07,
      "within_5pct": 99.89,
      "median_if_shifted_pct": [
@@ -5014,13 +5013,13 @@
      "aligned": true
     },
     "coinbase": {
-     "dates": 1914,
+     "dates": 1922,
      "median_diff_pct": 0.212,
      "p95_diff_pct": 0.95,
      "within_5pct": 99.79,
      "median_if_shifted_pct": [
       2.68,
-      2.62
+      2.61
      ],
      "aligned": true
     },
@@ -5029,13 +5028,13 @@
    },
    "dent": {
     "defillama": {
-     "dates": 3292,
+     "dates": 3300,
      "median_diff_pct": 0.335,
      "p95_diff_pct": 4.17,
-     "within_5pct": 96.05,
+     "within_5pct": 96.06,
      "median_if_shifted_pct": [
-      3.17,
-      3.18
+      3.18,
+      3.19
      ],
      "aligned": true
     },
@@ -5044,13 +5043,13 @@
    },
    "xvg": {
     "defillama": {
-     "dates": 3354,
+     "dates": 3362,
      "median_diff_pct": 0.291,
-     "p95_diff_pct": 2.13,
+     "p95_diff_pct": 2.11,
      "within_5pct": 97.56,
      "median_if_shifted_pct": [
-      3.07,
-      3.23
+      3.06,
+      3.22
      ],
      "aligned": true
     },
@@ -5059,10 +5058,10 @@
    },
    "steem": {
     "defillama": {
-     "dates": 3676,
-     "median_diff_pct": 0.488,
+     "dates": 3684,
+     "median_diff_pct": 0.486,
      "p95_diff_pct": 9.81,
-     "within_5pct": 89.31,
+     "within_5pct": 89.33,
      "median_if_shifted_pct": [
       2.26,
       2.86
@@ -5074,12 +5073,12 @@
    },
    "hive": {
     "defillama": {
-     "dates": 2390,
-     "median_diff_pct": 0.286,
+     "dates": 2398,
+     "median_diff_pct": 0.285,
      "p95_diff_pct": 2.57,
-     "within_5pct": 98.24,
+     "within_5pct": 98.25,
      "median_if_shifted_pct": [
-      2.28,
+      2.27,
       2.36
      ],
      "aligned": true
@@ -5141,12 +5140,12 @@
    },
    "joe": {
     "defillama": {
-     "dates": 1924,
+     "dates": 1932,
      "median_diff_pct": 0.156,
      "p95_diff_pct": 0.92,
      "within_5pct": 99.69,
      "median_if_shifted_pct": [
-      3.18,
+      3.19,
       3.21
      ],
      "aligned": true
@@ -5156,24 +5155,24 @@
    },
    "qi": {
     "defillama": {
-     "dates": 1932,
+     "dates": 1940,
      "median_diff_pct": 0.143,
      "p95_diff_pct": 1.08,
-     "within_5pct": 98.86,
+     "within_5pct": 98.87,
      "median_if_shifted_pct": [
-      3.06,
-      3.02
+      3.03,
+      3.01
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 1492,
-     "median_diff_pct": 0.202,
+     "dates": 1500,
+     "median_diff_pct": 0.203,
      "p95_diff_pct": 0.94,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      2.83,
-      2.69
+      2.82,
+      2.68
      ],
      "aligned": true
     },
@@ -5182,13 +5181,13 @@
    },
    "gmx": {
     "defillama": {
-     "dates": 1742,
+     "dates": 1750,
      "median_diff_pct": 0.136,
      "p95_diff_pct": 1.1,
      "within_5pct": 99.89,
      "median_if_shifted_pct": [
       2.73,
-      2.74
+      2.73
      ],
      "aligned": true
     },
@@ -5201,13 +5200,13 @@
    },
    "gun": {
     "defillama": {
-     "dates": 587,
-     "median_diff_pct": 0.14,
+     "dates": 595,
+     "median_diff_pct": 0.142,
      "p95_diff_pct": 0.68,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
-      3.28,
-      3.33
+      3.26,
+      3.31
      ],
      "aligned": true
     },
@@ -5216,24 +5215,24 @@
    },
    "beam": {
     "defillama": {
-     "dates": 1152,
-     "median_diff_pct": 0.127,
+     "dates": 1160,
+     "median_diff_pct": 0.129,
      "p95_diff_pct": 0.63,
      "within_5pct": 100.0,
      "median_if_shifted_pct": [
       3.24,
-      3.31
+      3.3
      ],
      "aligned": true
     },
     "coinbase": {
-     "dates": 373,
-     "median_diff_pct": 0.305,
+     "dates": 381,
+     "median_diff_pct": 0.303,
      "p95_diff_pct": 1.5,
-     "within_5pct": 99.73,
+     "within_5pct": 99.74,
      "median_if_shifted_pct": [
-      2.53,
-      2.4
+      2.48,
+      2.39
      ],
      "aligned": true
     },
