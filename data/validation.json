@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T11:31:17Z",
- "last_close": "2026-12-31",
+ "generated": "2027-01-02T09:18:43Z",
+ "last_close": "2027-01-01",
  "tolerance": {
   "flag": "10 percent against the second source",
   "withhold": "25 percent, unless Coinbase backs the primary source within 10 percent"
@@ -38,13 +38,13 @@
   },
   {
    "id": "fresh",
-   "name": "At least 95 percent of tracked coins have a close for 2026-12-31",
+   "name": "At least 95 percent of tracked coins have a close for 2027-01-01",
    "status": "pass",
-   "detail": "missing: pnut, alot"
+   "detail": "missing: yak"
   },
   {
    "id": "core",
-   "name": "BTC, ETH, SOL and AVAX have a close for 2026-12-31",
+   "name": "BTC, ETH, SOL and AVAX have a close for 2027-01-01",
    "status": "pass",
    "detail": "[]"
   },
@@ -58,44 +58,45 @@
    "id": "forward",
    "name": "The data never moves backwards",
    "status": "pass",
-   "detail": "2026-12-31 to 2026-12-31"
+   "detail": "2026-12-31 to 2027-01-01"
   },
   {
    "id": "shift",
-   "name": "Every coin fits its second source best with no date shift",
+   "name": "Closes for 2027-01-01 match the second source for the same day, not the day before",
    "status": "pass",
-   "detail": "[]"
+   "detail": "median gap 0.18% on the same day, 3.04% one day off"
   },
   {
-   "id": "mapping",
-   "name": "Every Coin Metrics series has a median gap under 1 percent to its DefiLlama id (right token)",
+   "id": "sample",
+   "name": "Random sample of published closes agrees with DefiLlama (95 percent within 5 percent)",
    "status": "pass",
-   "detail": ""
+   "detail": "478 closes, 100.0% within 5 percent"
   }
  ],
  "daily_sample": {
-  "date": "2026-12-31",
-  "checked": 475,
-  "median_diff_pct": 0.171,
-  "within_5pct": 99.37,
+  "date": "2027-01-01",
+  "checked": 478,
+  "median_diff_pct": 0.188,
+  "within_5pct": 100.0,
   "worst": [
    {
-    "coin": "crv",
-    "date": "2021-01-14",
-    "diff_pct": 9.1
+    "coin": "rose",
+    "date": "2021-11-03",
+    "diff_pct": 4.5
    },
    {
-    "coin": "xdc",
-    "date": "2020-12-21",
-    "diff_pct": 6.3
+    "coin": "snt",
+    "date": "2018-11-23",
+    "diff_pct": 3.8
    },
    {
-    "coin": "link",
-    "date": "2018-12-02",
-    "diff_pct": 5.3
+    "coin": "render",
+    "date": "2024-06-23",
+    "diff_pct": 2.8
    }
   ]
  },
+ "revised_by_source": 0,
  "onchain": {
   "date": "2026-12-24",
   "coins": {
